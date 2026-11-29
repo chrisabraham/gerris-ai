@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KSHZ35VB');</script>
+<!-- End Google Tag Manager -->
+<!-- Google Analytics (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PKWTJ2ER1K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PKWTJ2ER1K');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Three Switches: What Do Google's AI Controls Actually Do?</title>
+<meta name="description" content="Google offers three controls for AI use of a site's content—the Search Console generative AI setting, the Google-Extended token, and the snippet controls—and they govern three different things. What each one does, what it does not do, and the settings for a business that wants to be cited.">
+<link rel="canonical" href="https://gerris.ai/guides/the-three-switches/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Gerris">
+<meta property="og:title" content="The three switches: what do Google's AI controls actually do?">
+<meta property="og:description" content="Google offers three controls for AI use of a site's content—the Search Console generative AI setting, the Google-Extended token, and the snippet controls—and they govern three different things. What each one does, what it does not do, and the settings for a business that wants to be cited.">
+<meta property="og:url" content="https://gerris.ai/guides/the-three-switches/">
+<meta property="og:image" content="https://gerris.ai/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gerris: AI search visibility. AEO, GEO, and SEO.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The three switches: what do Google's AI controls actually do?">
+<meta name="twitter:description" content="Google offers three controls for AI use of a site's content—the Search Console generative AI setting, the Google-Extended token, and the snippet controls—and they govern three different things. What each one does, what it does not do, and the settings for a business that wants to be cited.">
+<meta name="twitter:image" content="https://gerris.ai/social-card.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#c75000">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://gerris.ai/guides/the-three-switches/#article",
+  "headline": "The three switches: what do Google's AI controls actually do?",
+  "description": "Google offers three controls for AI use of a site's content—the Search Console generative AI setting, the Google-Extended token, and the snippet controls—and they govern three different things. What each one does, what it does not do, and the settings for a business that wants to be cited.",
+  "url": "https://gerris.ai/guides/the-three-switches/",
+  "mainEntityOfPage": "https://gerris.ai/guides/the-three-switches/",
+  "datePublished": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "inLanguage": "en",
+  "image": "https://gerris.ai/social-card.png",
+  "author": {
+    "@id": "https://gerris.ai/#chris-abraham"
+  },
+  "publisher": {
+    "@id": "https://gerris.ai/#organization"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does blocking Google-Extended remove my site from AI Overviews?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Google states that Google-Extended does not impact a site's inclusion in Google Search and is not a ranking signal, and the control that governs Search's AI features is the Search generative AI setting in Search Console. Blocking Google-Extended limits training and grounding in the Gemini app and Vertex AI. It changes nothing in AI Overviews or AI Mode, in either direction."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I be in AI Overviews but out of AI training?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The controls are independent by design. Leave the Search Console generative AI setting on Include, and disallow Google-Extended in robots.txt. Your pages stay eligible to be cited in AI Overviews and AI Mode while your content is withheld from Gemini model training and non-Search grounding. The trade is stated plainly: grounding in the Gemini app is a visibility surface too, and opting out of it is a real cost, not a free refusal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "My site ranks but never appears in AI Overviews. Why?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check the three switches before anything else. The Search Console generative AI setting may say Exclude. A money page may carry a nosnippet tag or a max-snippet of zero, left by a theme, a plugin, or a staging migration. Or the page may be indexed without being snippet-eligible. Any one of the three zeroes out citations while ordinary rankings look healthy, which is why the audit reads all three first."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do these controls affect ChatGPT, Perplexity, or Claude?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. These are Google's controls for Google's uses. The other engines have their own crawlers and their own robots.txt tokens, covered agent by agent in the crawler guide. A settings change made for Google changes nothing anywhere else, which is why each engine's posture is set deliberately, in writing, instead of inherited from a plugin default."
+      }
+    }
+  ]
+}
+</script>
+  <link rel="alternate" type="application/rss+xml" title="Gerris AI — Guides and Blog RSS" href="https://gerris.ai/feed.xml">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KSHZ35VB"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap hwrap">
+    <a href="/" aria-label="Gerris home"><svg width="34" height="34" viewBox="0 0 100 100" role="img" aria-label="Gerris logo"><circle cx="30" cy="32" r="15" fill="#b0dde3"/><circle cx="66" cy="24" r="11" fill="#1e9cd5"/><circle cx="52" cy="62" r="17" fill="#f3b842"/><path d="M30 32 Q48 12 66 24 M40 46 Q46 58 52 62" stroke="#211f1e" stroke-width="4" fill="none" stroke-linecap="round"/></svg></a>
+    <a class="brand" href="/"><span class="brandname">Gerris AI</span><small>AI search visibility, AEO, GEO, and SEO</small></a>
+    <nav class="site" aria-label="Main">
+      <ul>
+        <li><a href="/services/">Services</a></li>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/blog/">Blog</a></li>
+          <li><a href="/briefing/">The AI Search Briefing</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+        <li><a class="cta" href="https://calendly.com/chrisabraham/30">Book a call</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+    <article class="page">
+      <p class="crumbs"><a href="/">Home</a> &#8250; <a href="/guides/">Guides</a> &#8250; The three switches: what do Google's AI controls actually do?</p>
+      <h1>The three switches: what do Google's AI controls actually do?</h1>
+      <p><strong>Google offers three controls for AI use of a site's content, and they govern three different things: whether the site appears in Search's AI features, whether its content trains Google's models and grounds its other AI products, and how much of its text may be shown.</strong> Almost every settings mistake in this market comes from treating the three as one switch. A business blocks the training token expecting to leave AI Overviews and stays exactly where it was. Another leaves a plugin's nosnippet tag on its money pages and never learns why it is not cited. This guide sets out each control from Google's own documentation—what it governs, what it does not do, and the combination a business that wants to be cited should run.</p>
+
+      <h2>What is the first switch: the Search generative AI control?</h2>
+      <p>It lives in Search Console settings, and it is the only control that governs Search's AI features. In Google's words, it "manages whether content from your site is used for grounding or displayed (including links) in generative AI features on Google Search and Discover, such as AI Overviews and AI Mode." The owner's choices are Include, which is the default, or "Exclude my site's links and content from Search generative AI features." A sub-property can instead inherit the parent property's setting. The control reached all websites worldwide on August 31, 2026, after a United Kingdom-first rollout, so most site owners have never opened it. Two limits define it. It does not affect generative AI model training. And it is not a ranking or inclusion signal for the rest of Search: a site set to Exclude keeps its ordinary rankings and loses only the AI features. That is what makes it dangerous in silence. A site can be indexed, ranking, and snippet-eligible, and earn zero AI citations, because this one setting says Exclude—and nothing on the public results page reports the difference. It is the first thing the Gerris audit reads.</p>
+
+      <h2>What is the second switch: Google-Extended?</h2>
+      <p>A token in robots.txt, and the most misunderstood line in the file. Google-Extended has no crawler of its own and no user-agent string in your logs; it is a policy token Google reads against pages it has already crawled. It "limits how your content is used to train and ground certain commercially available generative AI products and services"—the Gemini app and Vertex AI. Google's crawler documentation states the boundary in terms: Google-Extended "does not impact a site's inclusion in Google Search nor is it used as a ranking signal in Google Search." Blocking it cannot remove a site from AI Overviews or AI Mode. Allowing it earns nothing there. What it does govern is real: whether your content trains future Gemini models and whether it grounds answers in Google's AI products outside Search. That is a decision a business should make on purpose, knowing the Gemini app is itself a surface where buyers ask questions—not a decision to make by accident while reaching for a different switch.</p>
+
+      <h2>What is the third switch: the snippet controls?</h2>
+      <p>Tags on the page itself: the robots meta tag's nosnippet and max-snippet directives, the data-nosnippet attribute on a passage, and the same directives delivered in the X-Robots-Tag header. They govern how text snippets, images, and previews of your content appear in Google Search results, including in AI Overviews and AI Mode. Google adds the consequence most owners miss: nosnippet and max-snippet "also give you the option to prevent your content from being used as a direct input for AI Overviews and AI Mode." The switch cuts in both directions. Left on by accident—a theme default, a plugin, a staging migration that reached production—it disqualifies the page from citation one page at a time, usually the money pages, because those are the pages themes and plugins touch most. Used deliberately, it is the surgical tool: a price under negotiation or a superseded specification wrapped in data-nosnippet stays out of answers while the page around it stays in. The audit reads the snippet posture of every money page and compares it against the owner's intent, because the gap between the two is where citations quietly die.</p>
+
+      <h2>What are the other two controls on Google's list?</h2>
+      <p>Google's controls page lists five, not three. GoogleOther blocks Google's generic crawler for non-Search research crawls and does not affect Search. A noindex rule removes a page from Search entirely, AI features included. Neither is an AI-citation lever. Both belong in the audit read, so the full control set is on paper and nothing on the site surprises its owner later.</p>
+
+      <h2>Which combination should a business that wants citations run?</h2>
+      <p>Google's own combinations, restated. Everything open: Googlebot unimpeded, Google-Extended not disallowed, the Search Console control on Include. Search without its AI features: the Search Console control set to Exclude, Google-Extended left alone. In Search's AI features but out of training and non-Search grounding: Include in Search Console, Google-Extended disallowed—at the stated cost of Gemini-app grounding. Out of both: Exclude, and Google-Extended disallowed. Gerris runs the first combination on its own properties and recommends it to clients who want citations: every control set deliberately to welcome crawling, indexing, and citation, on the reasoning that the businesses in Google's good graces will be the ones who adopted its stated rules early and completely. Whatever a client chooses, the choice is stated to the client in plain words before anything changes, because each exclusion is a real trade.</p>
+
+      <h2>How do you audit your own three switches?</h2>
+      <p>Three reads, in order. First, in Search Console, open Settings, then Search generative AI, for the domain property and for every URL-prefix property actually in use, and record the setting and the inheritance chain for each. Second, fetch robots.txt from the live site, not from a staging copy, and record the Google-Extended group verbatim, along with any AI-crawler rules that touch Googlebot by mistake. Third, crawl the money pages and extract every robots meta directive and X-Robots-Tag header, flagging any nosnippet, any max-snippet below a working length, and any data-nosnippet wrapped around prices, specifications, or the direct answers. File the record with dates. Settings drift—plugins update, agencies come and go—and the next audit starts from this sheet. The <a href="/services/#audit">AI Visibility Audit</a> ships this record as a named section, because a citation problem that is actually a settings problem should be diagnosed as one.</p>
+
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details><summary>Does blocking Google-Extended remove my site from AI Overviews?</summary><p>No. Google states that Google-Extended does not impact a site's inclusion in Google Search and is not a ranking signal, and the control that governs Search's AI features is the Search generative AI setting in Search Console. Blocking Google-Extended limits training and grounding in the Gemini app and Vertex AI. It changes nothing in AI Overviews or AI Mode, in either direction.</p></details>
+        <details><summary>Can I be in AI Overviews but out of AI training?</summary><p>Yes. The controls are independent by design. Leave the Search Console generative AI setting on Include, and disallow Google-Extended in robots.txt. Your pages stay eligible to be cited in AI Overviews and AI Mode while your content is withheld from Gemini model training and non-Search grounding. The trade is stated plainly: grounding in the Gemini app is a visibility surface too, and opting out of it is a real cost, not a free refusal.</p></details>
+        <details><summary>My site ranks but never appears in AI Overviews. Why?</summary><p>Check the three switches before anything else. The Search Console generative AI setting may say Exclude. A money page may carry a nosnippet tag or a max-snippet of zero, left by a theme, a plugin, or a staging migration. Or the page may be indexed without being snippet-eligible. Any one of the three zeroes out citations while ordinary rankings look healthy, which is why the audit reads all three first.</p></details>
+        <details><summary>Do these controls affect ChatGPT, Perplexity, or Claude?</summary><p>No. These are Google's controls for Google's uses. The other engines have their own crawlers and their own robots.txt tokens, covered agent by agent in the crawler guide. A settings change made for Google changes nothing anywhere else, which is why each engine's posture is set deliberately, in writing, instead of inherited from a plugin default.</p></details>
+      </div>
+
+      <p><strong>Read next:</strong> <a href="/guides/which-ai-crawlers-should-you-allow/">Which AI crawlers should your robots.txt allow?</a> and <a href="/guides/google-ai-overviews-sources/">How do Google AI Overviews and AI Mode pick their sources?</a></p>
+    </article>
+  </div>
+  <div class="cta-band">
+    <div class="wrap">
+      <h2>Ask an AI engine about your business.</h2>
+      <p>Then book the call and tell us what it said. Fixing that answer is the work.</p>
+      <p><a class="btn primary" href="https://calendly.com/chrisabraham/30">Book a 30-minute call</a></p>
+    </div>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>Gerris AI</h3>
+        <ul>
+          <li><a href="/services/">Services</a></li>
+          <li><a href="/guides/">Guides</a></li>
+        <li><a href="/blog/">Blog</a></li>
+          <li><a href="/about/">About Chris Abraham</a></li>
+          <li><a href="/llms.txt">llms.txt</a></li>
+          <li><a href="/sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:chris@gerris.ai">chris@gerris.ai</a></li>
+          <li><a href="tel:+12023525051">+1 202-352-5051</a></li>
+          <li><a href="https://calendly.com/chrisabraham/30">Book a call</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Elsewhere</h3>
+        <ul>
+          <li><a href="https://gerriscorp.com/">gerriscorp.com</a></li>
+          <li><a href="https://christopherabraham.com/">christopherabraham.com</a></li>
+          <li><a href="https://www.linkedin.com/in/chrisabraham">LinkedIn</a></li>
+          <li><a href="https://github.com/chrisabraham">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">&#169; 2026 Gerris Corp, Arlington, Virginia. Gerris is led by Chris Abraham. This site is a static build on GitHub Pages: no database, no plugin stack, nothing between the page and the reader.</p>
+  </div>
+</footer>
+</body>
+</html>
