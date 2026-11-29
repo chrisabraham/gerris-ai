@@ -168,6 +168,27 @@
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
+    <loc>https://gerris.ai/guides/search-generative-ai-setting/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gerris.ai/guides/how-to-update-an-ai-optimized-website/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gerris.ai/guides/what-is-query-fan-out/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://gerris.ai/guides/how-do-reviews-affect-ai-answers/</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>

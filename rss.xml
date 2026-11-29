@@ -5,8 +5,32 @@
 <link>https://gerris.ai/</link>
 <description>Gerris makes AI answers name your business: the $750 AI Visibility Audit, AEO and GEO work, indexing repair, and technical SEO, led by Chris Abraham. Arlington, Virginia.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 28 Nov 2026 14:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 14:00:00 GMT</lastBuildDate>
 <atom:link href="https://gerris.ai/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>How do I find the Search generative AI setting in Search Console?</title>
+<link>https://gerris.ai/guides/search-generative-ai-setting/</link>
+<guid isPermaLink="true">https://gerris.ai/guides/search-generative-ai-setting/</guid>
+<pubDate>Sun, 29 Nov 2026 14:00:00 GMT</pubDate>
+<category>Guides</category>
+<description>The Search Console setting that decides whether your site can appear in AI Overviews and AI Mode hides in Settings, and most owners have never seen it. The exact click path, and how to confirm it is set to Include.</description>
+</item>
+<item>
+<title>How do I update a website that was already optimized for AI search?</title>
+<link>https://gerris.ai/guides/how-to-update-an-ai-optimized-website/</link>
+<guid isPermaLink="true">https://gerris.ai/guides/how-to-update-an-ai-optimized-website/</guid>
+<pubDate>Sun, 29 Nov 2026 14:00:00 GMT</pubDate>
+<category>Guides</category>
+<description>Google's November 2026 documentation states in writing what the folklore era's AI optimization is worth. What to keep, what to correct, and what to remove, in order.</description>
+</item>
+<item>
+<title>What is query fan-out?</title>
+<link>https://gerris.ai/guides/what-is-query-fan-out/</link>
+<guid isPermaLink="true">https://gerris.ai/guides/what-is-query-fan-out/</guid>
+<pubDate>Sun, 29 Nov 2026 14:00:00 GMT</pubDate>
+<category>Guides</category>
+<description>Google's AI runs related searches of its own behind every answer and cites the pages that support each claim. How query fan-out works, and what it asks of a business's pages.</description>
+</item>
 <item>
 <title>The three switches: what do Google's AI controls actually do?</title>
 <link>https://gerris.ai/guides/the-three-switches/</link>

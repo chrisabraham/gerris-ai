@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KSHZ35VB');</script>
+<!-- End Google Tag Manager -->
+<!-- Google Analytics (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PKWTJ2ER1K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PKWTJ2ER1K');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Find the Search Generative AI Setting in Search Console</title>
+<meta name="description" content="The Search Console setting that decides whether your site can appear in Google AI Overviews and AI Mode hides in Settings, and most owners have never seen it. The exact click path, for domain and URL-prefix properties, and how to confirm it is set to Include.">
+<link rel="canonical" href="https://gerris.ai/guides/search-generative-ai-setting/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Gerris">
+<meta property="og:title" content="How do I find the Search generative AI setting in Search Console?">
+<meta property="og:description" content="The Search Console setting that decides whether your site can appear in Google AI Overviews and AI Mode hides in Settings, and most owners have never seen it. The exact click path, for domain and URL-prefix properties, and how to confirm it is set to Include.">
+<meta property="og:url" content="https://gerris.ai/guides/search-generative-ai-setting/">
+<meta property="og:image" content="https://gerris.ai/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gerris: AI search visibility. AEO, GEO, and SEO.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How do I find the Search generative AI setting in Search Console?">
+<meta name="twitter:description" content="The Search Console setting that decides whether your site can appear in Google AI Overviews and AI Mode hides in Settings, and most owners have never seen it. The exact click path, for domain and URL-prefix properties, and how to confirm it is set to Include.">
+<meta name="twitter:image" content="https://gerris.ai/social-card.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#c75000">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://gerris.ai/guides/search-generative-ai-setting/#article",
+  "headline": "How do I find the Search generative AI setting in Search Console?",
+  "description": "The Search Console setting that decides whether your site can appear in Google AI Overviews and AI Mode hides in Settings, and most owners have never seen it. The exact click path, for domain and URL-prefix properties, and how to confirm it is set to Include.",
+  "url": "https://gerris.ai/guides/search-generative-ai-setting/",
+  "mainEntityOfPage": "https://gerris.ai/guides/search-generative-ai-setting/",
+  "datePublished": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "inLanguage": "en",
+  "image": "https://gerris.ai/social-card.png",
+  "author": {
+    "@id": "https://gerris.ai/#chris-abraham"
+  },
+  "publisher": {
+    "@id": "https://gerris.ai/#organization"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Where exactly is the Search generative AI setting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In Google Search Console: select the property, open Settings in the left-hand navigation, then open Search generative AI. The page shows whether your site is included in Search's generative AI features or excluded from them, and it is where the choice is changed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does setting Include guarantee my site appears in AI Overviews?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Include makes the site eligible, and eligibility is a gate, not a promise. The page must also be indexed and eligible to be shown with a snippet, and the citations themselves follow the rankings and the pages that corroborate each claim. A site can pass the gate and still have the ordinary work ahead of it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "I changed the setting and nothing happened. Why?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Changes to this control generally apply within a few days, so allow that time before testing. If the days have passed and the site still never appears, read the other two gates: the page's index state in the Pages report, and its snippet posture, since a nosnippet tag or a max-snippet of zero disqualifies a page from citation on its own."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does this setting affect ChatGPT, Perplexity, or Claude?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It is Google's control for Google's features. The other engines run their own crawlers with their own robots.txt tokens and their own rules, and a change made for Google changes nothing anywhere else. Each engine's posture has to be set deliberately, in its own place."
+      }
+    }
+  ]
+}
+</script>
+  <link rel="alternate" type="application/rss+xml" title="Gerris AI — Guides and Blog RSS" href="https://gerris.ai/feed.xml">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KSHZ35VB"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap hwrap">
+    <a href="/" aria-label="Gerris home"><svg width="34" height="34" viewBox="0 0 100 100" role="img" aria-label="Gerris logo"><circle cx="30" cy="32" r="15" fill="#b0dde3"/><circle cx="66" cy="24" r="11" fill="#1e9cd5"/><circle cx="52" cy="62" r="17" fill="#f3b842"/><path d="M30 32 Q48 12 66 24 M40 46 Q46 58 52 62" stroke="#211f1e" stroke-width="4" fill="none" stroke-linecap="round"/></svg></a>
+    <a class="brand" href="/"><span class="brandname">Gerris AI</span><small>AI search visibility, AEO, GEO, and SEO</small></a>
+    <nav class="site" aria-label="Main">
+      <ul>
+        <li><a href="/services/">Services</a></li>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/blog/">Blog</a></li>
+          <li><a href="/briefing/">The AI Search Briefing</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+        <li><a class="cta" href="https://calendly.com/chrisabraham/30">Book a call</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+    <article class="page">
+      <p class="crumbs"><a href="/">Home</a> &#8250; <a href="/guides/">Guides</a> &#8250; How do I find the Search generative AI setting in Search Console?</p>
+      <h1>How do I find the Search generative AI setting in Search Console?</h1>
+      <p><strong>There is a setting in Google Search Console that decides whether your website is allowed to appear in AI Overviews and AI Mode at all, and most site owners have never seen it.</strong> It is not in the Performance report. It is not in the Pages report. It sits in Settings, it takes about a minute to check, and if it says Exclude, your site earns zero AI citations while its ordinary rankings look perfectly healthy. This guide gives the whole thing away: what the setting is, why you have never seen it, the exact clicks for both kinds of Search Console property, and how to confirm the change took. The consultant publishing it is in Search Console every day and only learned this setting existed this morning, which is the honest reason the page exists. If it can hide from him, it can hide from anyone.</p>
+
+      <h2>What does the Search generative AI setting do?</h2>
+      <p>It governs one thing: whether Google may use your site's content in its AI answers on Search. In Google's words, the control "manages whether content from your site is used for grounding or displayed (including links) in generative AI features on Google Search and Discover, such as AI Overviews and AI Mode." Grounding is the lookup behind the answer; display is the citation link under it. The owner's choices are Include, which is the default, and "Exclude my site's links and content from Search generative AI features." Two things the setting does not do are as important as the one thing it does. It does not govern AI training: whether your content teaches Google's models is a separate decision, made in robots.txt. And it is not a ranking signal: Google states it is not used for inclusion or ranking in the rest of Search. A site set to Exclude keeps every blue link it has earned and loses only the AI features.</p>
+
+      <h2>Why have most site owners never seen it?</h2>
+      <p>Because it is new, and it arrived quietly. The control reached all websites worldwide on August 31, 2026, after a first rollout in the United Kingdom under the Competition and Markets Authority's requirements. Nothing in the Performance report points at it. No email announced it to most owners. It simply appeared one day inside Settings, a page most owners visit once when they verify the property and never open again. An owner can work in Search Console daily—reading queries, checking coverage, inspecting URLs—and never pass the one screen that decides whether the site may appear in the AI answers at all. That is not carelessness. It is a control that shipped without a signpost, and the fix is a signpost: this page, and the minute it takes to follow it.</p>
+
+      <h2>How do you find it, step by step?</h2>
+      <ol>
+        <li>Open Google Search Console and select the property you actually use. If you have a domain property, start there; it covers every subdomain and protocol at once.</li>
+        <li>In the left-hand navigation, open <strong>Settings</strong>. It sits at the bottom of the menu, below the reports.</li>
+        <li>Inside Settings, open <strong>Search generative AI</strong>.</li>
+        <li>Read what the page says today. It will show your site as included, or it will offer the exclusion: "Exclude my site's links and content from Search generative AI features."</li>
+        <li>If the site is excluded and you want your pages eligible to be cited in AI Overviews and AI Mode, choose <strong>Include</strong> and confirm.</li>
+        <li>Repeat the read for every other property in real use. A site verified years ago may carry several URL-prefix properties—https with www, https without, an old http variant—and each one is read on its own screen.</li>
+      </ol>
+      <p>That is the entire job. No code, no file uploads, no developer. The setting is a switch Google put in the owner's hands, and the only way to get it wrong is never to look at it.</p>
+
+      <h2>What should you check on domain properties and URL-prefix properties?</h2>
+      <p>Search Console holds two kinds of property, and the setting behaves slightly differently across them. A domain property covers the whole domain: every subdomain, both protocols, one record. A URL-prefix property covers exactly one prefix, so a business that verified https://www.example.com years ago may have no record at all for the non-www version its customers also reach. Check each property you actually use, in the order you use them. One more line on the settings page deserves a read: a sub-property can be set to inherit the parent property's choice instead of carrying its own. Inheritance is tidy when it is deliberate and a trap when it is not, because the screen you are looking at may be reporting a decision made one level up. Note, for each property, whether the setting is its own or inherited, and from where. The record takes two minutes to write down and settles every future argument about what was set, where, and when.</p>
+
+      <h2>How do you confirm the change took?</h2>
+      <p>Three confirmations, in order. First, re-open Settings, then Search generative AI, and read the setting back. The screen in front of you is the record; a confirmation message you saw once is not. Second, allow the time Google allows: changes to this control generally apply within a few days, so a test run the same afternoon proves nothing either way. Third, watch the instrument Google built for exactly this: the Generative AI performance report in Search Console shows how your content surfaces in Google's generative AI features. When your pages begin appearing there, the setting, the index, and the answers agree. One honest limit belongs here. Include makes your site eligible; it does not promise a citation. The page still has to be indexed and allowed to show a snippet, and citations then follow the rankings and the corroboration, as the <a href="/guides/google-ai-overviews-sources/">sources guide</a> sets out. Eligibility is the gate. This setting is the gatekeeper. Everything else is the work on the other side of it.</p>
+
+      <h2>What does Exclude actually cost?</h2>
+      <p>Everything in the AI answers and nothing anywhere else, which is exactly why it goes unnoticed. Rankings: untouched. Traffic from ordinary results: untouched. The site looks healthy in every report an owner habitually reads. Meanwhile the answers that buyers increasingly read first are assembled from competitors, because your pages are not permitted to be among their sources. No warning banner reports this. No standard report has a line for it. The failure is invisible from inside the ordinary instruments, and it persists for exactly as long as nobody opens the one screen that shows it. If your site ranks, earns ordinary traffic, and never appears in AI Overviews or AI Mode, read this setting before you buy anything, hire anyone, or rebuild a single page. The <a href="/guides/the-three-switches/">three switches guide</a> covers the other two settings that can produce the same silence, one page at a time.</p>
+
+      <h2>Is this the same switch as Google-Extended in robots.txt?</h2>
+      <p>No, and confusing the two is the most common settings mistake in this market. Google-Extended is a token in robots.txt. It governs whether your content may be used to train Google's Gemini models and to ground answers in Google's AI products outside Search, such as the Gemini app and Vertex AI. Google states in terms that it does not impact a site's inclusion in Google Search and is not a ranking signal. Blocking it changes nothing in AI Overviews or AI Mode, in either direction. The Search Console setting on this page governs Search's own AI features and nothing else. Two switches, two jobs, two different rooms of the house. The three switches guide walks all of them, including the snippet controls, with the combinations a business that wants to be cited should run.</p>
+
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details><summary>Where exactly is the Search generative AI setting?</summary><p>In Google Search Console: select the property, open Settings in the left-hand navigation, then open Search generative AI. The page shows whether your site is included in Search's generative AI features or excluded from them, and it is where the choice is changed.</p></details>
+        <details><summary>Does setting Include guarantee my site appears in AI Overviews?</summary><p>No. Include makes the site eligible, and eligibility is a gate, not a promise. The page must also be indexed and eligible to be shown with a snippet, and the citations themselves follow the rankings and the pages that corroborate each claim. A site can pass the gate and still have the ordinary work ahead of it.</p></details>
+        <details><summary>I changed the setting and nothing happened. Why?</summary><p>Changes to this control generally apply within a few days, so allow that time before testing. If the days have passed and the site still never appears, read the other two gates: the page's index state in the Pages report, and its snippet posture, since a nosnippet tag or a max-snippet of zero disqualifies a page from citation on its own.</p></details>
+        <details><summary>Does this setting affect ChatGPT, Perplexity, or Claude?</summary><p>No. It is Google's control for Google's features. The other engines run their own crawlers with their own robots.txt tokens and their own rules, and a change made for Google changes nothing anywhere else. Each engine's posture has to be set deliberately, in its own place.</p></details>
+      </div>
+
+      <p><strong>Read next:</strong> <a href="/guides/the-three-switches/">The three switches: what do Google's AI controls actually do?</a> and <a href="/guides/search-console-for-ai-search/">How do you read Google Search Console for AI search?</a></p>
+    </article>
+  </div>
+  <div class="cta-band">
+    <div class="wrap">
+      <h2>Ask an AI engine about your business.</h2>
+      <p>Then book the call and tell us what it said. Fixing that answer is the work.</p>
+      <p><a class="btn primary" href="https://calendly.com/chrisabraham/30">Book a 30-minute call</a></p>
+    </div>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>Gerris AI</h3>
+        <ul>
+          <li><a href="/services/">Services</a></li>
+          <li><a href="/guides/">Guides</a></li>
+        <li><a href="/blog/">Blog</a></li>
+          <li><a href="/about/">About Chris Abraham</a></li>
+          <li><a href="/llms.txt">llms.txt</a></li>
+          <li><a href="/sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:chris@gerris.ai">chris@gerris.ai</a></li>
+          <li><a href="tel:+12023525051">+1 202-352-5051</a></li>
+          <li><a href="https://calendly.com/chrisabraham/30">Book a call</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Elsewhere</h3>
+        <ul>
+          <li><a href="https://gerriscorp.com/">gerriscorp.com</a></li>
+          <li><a href="https://christopherabraham.com/">christopherabraham.com</a></li>
+          <li><a href="https://www.linkedin.com/in/chrisabraham">LinkedIn</a></li>
+          <li><a href="https://github.com/chrisabraham">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">&#169; 2026 Gerris Corp, Arlington, Virginia. Gerris is led by Chris Abraham. This site is a static build on GitHub Pages: no database, no plugin stack, nothing between the page and the reader.</p>
+  </div>
+</footer>
+</body>
+</html>
