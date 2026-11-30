@@ -177,7 +177,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <main id="main">
   <div class="wrap">
     <article class="page">
-      <p class="crumbs"><a href="/">Home</a> &#8250; <a href="/guides/">Guides</a> &#8250; IndexNow</p>
+      <p class="crumbs"><a href="/">Home</a> &#8250; <a href="/guides/">Guides</a> &#8250; <a href="https://gerriscorp.com/guides/indexnow-ai-search/">IndexNow</a></p>
       <h1>What is IndexNow, and does it help AI search?</h1>
       <p><strong>IndexNow is an open protocol a website uses to tell search engines the moment a URL is added, updated, or deleted.</strong> The IndexNow site lists Microsoft Bing, Naver, Seznam.cz, Yandex, and Yep as supporters, and a URL submitted to one participating engine is shared automatically with all the others. For AI search, the reason to use it is Bing. Microsoft says IndexNow helps keep information fresh across search and AI experiences, and the Bing index feeds Microsoft Copilot and the AI summaries in Bing.</p>
 
@@ -224,7 +224,7 @@ Content-Type: application/json; charset=utf-8
         <li><strong>Send them:</strong> one POST to an IndexNow endpoint with the host, the key, the key location, and the list.</li>
         <li><strong>Read the response:</strong> a 200 or 202 is the receipt; a 403 means the key file is missing or wrong, and a 422 means a URL in the list belongs to another host.</li>
       </ul>
-      <p>For a static site in git, the whole step fits in a few lines of shell run after each deploy, with example values:</p>
+      <p>For a <a href="https://christopherabraham.com/services/static-sites/">static site</a> in git, the whole step fits in a few lines of shell run after each deploy, with example values:</p>
       <pre><code>KEY=3f8a2c9d41e0b7a6
 HOST=www.example.com
 URLS=$(git diff --name-only HEAD~1 HEAD -- '*.html' \
@@ -237,7 +237,7 @@ curl -s -o /dev/null -w '%{http_code}\n' \
       <p>The script prints the response code, which goes into the publish log beside the commit. That log, read against Bing Webmaster Tools, is the record of which fixes reached the engine and when.</p>
 
       <h2>Does Google use IndexNow?</h2>
-      <p>Google is absent from the list of participating engines on the IndexNow site. Google learns about changed pages through its own crawling, sitemaps with accurate lastmod dates, and the URL Inspection tool in Search Console, which can request that a single page be recrawled. Since Google AI Overviews and AI Mode draw on the Google Search index, a fact corrected on the website reaches them on Google's crawl schedule. The <a href="/guides/why-is-my-website-not-indexed/">indexing guide</a> covers the Google side.</p>
+      <p>Google is absent from the list of participating engines on the IndexNow site. Google learns about changed pages through its own crawling, sitemaps with accurate lastmod dates, and the URL Inspection tool in <a href="https://christopherabraham.com/services/search-console/">Search Console</a>, which can request that a single page be recrawled. Since Google <a href="https://christopherabraham.com/guides/missing-from-ai-overviews/">AI Overviews</a> and AI Mode draw on the Google Search index, a fact corrected on the website reaches them on Google's crawl schedule. The <a href="/guides/why-is-my-website-not-indexed/">indexing guide</a> covers the Google side.</p>
       <p>The practical answer is to run both. A sitemap and Search Console for Google, IndexNow for Bing and the engines that share its notifications, and one source of truth on the website for all of them.</p>
 
       <h2>What does IndexNow leave out?</h2>

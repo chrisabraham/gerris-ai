@@ -178,9 +178,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <main id="main">
   <div class="wrap">
     <article class="page">
-      <p class="crumbs"><a href="/">Home</a> &#8250; <a href="/guides/">Guides</a> &#8250; Search Console for AI search</p>
+      <p class="crumbs"><a href="/">Home</a> &#8250; <a href="/guides/">Guides</a> &#8250; <a href="https://christopherabraham.com/services/search-console/">Search Console</a> for AI search</p>
       <h1>How do you read Google Search Console for AI search?</h1>
-      <p><strong>Google counts traffic from AI Overviews and AI Mode inside the ordinary Performance report in Search Console, under the Web search type, with no separate filter.</strong> The AI answers are in the numbers, mixed with the classic results. Reading Search Console for AI search means pulling the question-shaped queries, the long conversational queries, and the pages that answer them out of that mix, and reading them month over month against a log of what changed on the site.</p>
+      <p><strong>Google counts traffic from <a href="https://christopherabraham.com/guides/missing-from-ai-overviews/">AI Overviews</a> and AI Mode inside the ordinary Performance report in Search Console, under the Web search type, with no separate filter.</strong> The AI answers are in the numbers, mixed with the classic results. Reading Search Console for AI search means pulling the question-shaped queries, the long conversational queries, and the pages that answer them out of that mix, and reading them month over month against a log of what changed on the site.</p>
 
       <h2>Where does AI search traffic appear in Search Console?</h2>
       <p>In the Performance report for search results. Google says sites appearing in its AI features are included in the overall search traffic in Search Console, reported within the Web search type. The report's search type filter now splits Web in two:</p>
@@ -195,7 +195,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p>With the regular expression filter. Google added regex filters to the Performance report in April 2021 and a does-not-match option in June 2021. In the report, add a Query filter, choose Custom (regex), and paste a pattern. Search Console uses RE2 syntax, matches anywhere in the query unless the pattern is anchored with ^ or $, and ignores case by default; (?-i) at the start makes a pattern case-sensitive.</p>
       <p>Two patterns do most of the work. The first pulls questions, the queries an answer engine answers in sentences:</p>
       <pre><code>^(who|what|when|where|why|how|which|is|are|can|does|do|should|best)\b</code></pre>
-      <p>The second pulls long queries, eight words or more, the conversational form AI Mode invites and query fan-out breaks into pieces:</p>
+      <p>The second pulls long queries, eight words or more, the conversational form AI Mode invites and <a href="https://gerris.ai/guides/what-is-query-fan-out/">query fan-out</a> breaks into pieces:</p>
       <pre><code>([^ ]+ ){7,}[^ ]+</code></pre>
       <p>Run each one against the last three months and sort by impressions. The list that comes back is the set of questions Google already associates with your site. Read it for the questions your money pages should answer and do not, and for the questions a weak page answers by accident.</p>
 
@@ -217,12 +217,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li><strong>Totals:</strong> compare the last 28 days with the previous 28 days in comparison mode, for the whole site and for the question filter.</li>
         <li><strong>Question queries:</strong> list the question queries that gained or lost impressions, and mark the ones that belong to a service you sell.</li>
         <li><strong>Pages:</strong> list the pages behind those queries, and check each against the page you want named for it.</li>
-        <li><strong>Changes:</strong> read the movement against the dated log of every edit to the website, the Google Business Profile, and the listings.</li>
+        <li><strong>Changes:</strong> read the movement against the dated log of every edit to the website, the <a href="https://gerriscorp.com/services/google-business-profile/">Google Business Profile</a>, and the listings.</li>
       </ul>
       <p>A rise on the pages you fixed, for the questions you answered, is the result of the fix. A rise across unrelated pages and queries at once points to a change on Google's side. Either way, the log is what makes the difference readable.</p>
 
       <h2>What does Search Console leave out?</h2>
-      <p>Two things every reader of these reports needs to hold. Search Console has no view that separates AI Overviews or AI Mode from the classic results, so a click from an AI Overview and a click from the tenth blue link arrive in the same total. And it counts Google only. Bing Webmaster Tools reports Copilot and Bing AI citations directly, as the <a href="/guides/bing-ai-performance-report/">Bing AI Performance guide</a> explains, and visits from ChatGPT, Perplexity, Claude, and Gemini show up in Google Analytics 4, as <a href="/guides/ai-referral-traffic-ga4/">the AI referral traffic guide</a> covers.</p>
+      <p>Two things every reader of these reports needs to hold. Search Console has no view that separates AI Overviews or AI Mode from the classic results, so a click from an AI Overview and a click from the tenth blue link arrive in the same total. And it counts Google only. Bing Webmaster Tools reports Copilot and Bing <a href="https://gerris.ai/guides/how-to-write-content-for-ai-citations/">AI citations</a> directly, as the <a href="/guides/bing-ai-performance-report/">Bing AI Performance guide</a> explains, and visits from ChatGPT, Perplexity, Claude, and Gemini show up in Google Analytics 4, as <a href="/guides/ai-referral-traffic-ga4/">the AI referral traffic guide</a> covers.</p>
       <p>The direct record of what the answers say is the one Search Console cannot keep: the money questions, put to Google AI Overviews and AI Mode in the buyer's words, with the named businesses written down. Search Console shows what that presence produced in impressions and clicks. The <a href="/services/#presence">monthly measurement</a> keeps both records side by side.</p>
 
       <section class="faq">
