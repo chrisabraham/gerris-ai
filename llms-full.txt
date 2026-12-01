@@ -203,6 +203,9 @@ Home › Guides › How do AI answers choose which businesses to name? How do AI
 Home › Blog
 Blog: field notes on AI search, written from the work
 The Gerris blog carries the working notes behind the practice: how the answer engines read a business, how they summarize it, and what earns a name inside the answer. The guides to answer engine optimization and generative engine optimization state the method in full. The blog works the same ground one rule, one failure, and one fix at a time, at the length each subject needs, in the plain register the guides use.
+Write Like They Search: The Page That Gets Named Is Written the Way the Customer Asks
+Customers find the page written in the words they search with. Most business copy is written in the business's own words, and the engines name a competitor instead. The discipline of writing the page in the customer's sentence, trade by trade.
+Read the post
 How AI engines read your business: literal words, mandatory summaries, consistent facts
 The three working rules behind every Gerris engagement, expanded: engines take your words at face value, the summary of your business gets written with or without you, and consistency across your site, profile, and listings decides whose facts the answer repeats.
 Read the post
@@ -213,6 +216,93 @@ Chris Abraham, who leads Gerris. Websites since 1994, SEO since 1998, and the la
 Ask an AI engine about your business.
 Then book the call and tell us what it said. Fixing that answer is the work.
 Book a 30-minute call
+
+---
+
+# Blog: Write Like They Search: The Page That Gets Named Is Written the Way the Customer Asks: https://gerris.ai/blog/write-like-they-search/
+
+Home › Blog › Write Like They Search
+Write Like They Search: The Page That Gets Named Is Written the Way the Customer Asks
+By Chris Abraham, Gerris AI. Published Tuesday, December 1, 2026.
+The page that gets named in an AI answer is the page written the way the customer asks. A buyer puts a question to Google, to ChatGPT, to Perplexity in the words that buyer actually uses—plain nouns, home grammar, near me and how much does it cost—and the engines go looking for pages that contain those words, attached to a name, a place, and facts that agree with the rest of the record. The business that wrote its pages in the searcher's words gets named. The business that wrote its pages in its own words gets passed over for a competitor whose copy was easier to match.
+
+That is the whole discipline, and it runs against the grain of how business copy gets made. Copy is commissioned to express the business: its history, its standards, its voice. The search box runs the other way. The search box is the customer expressing himself, in his own sentence, and the engines grade every page against that sentence. A page can be accurate, handsome, and expensive, and still fail the only test the buyer ever sets, because the buyer's words appear nowhere on it.
+
+WHAT IS THE DIFFERENCE BETWEEN BEING FINDABLE AND BEING NAMED?
+
+An exchange on Bluesky this week put the distinction cleanly, and the distinction is where the money moved. Findable is a property of a list. Named is a property of an answer. Under the old results page, a business needed to be findable: ten blue links, a title, a line of text, and the buyer did the choosing from there. Ranking fifth was a living. Ranking tenth was a living.
+
+The answer layer ended that arrangement. A buyer asks ChatGPT or Google AI Mode who to hire, and the engine answers in sentences, with one name in the sentence, or two, or three. The choosing happens inside the answer, before the buyer sees a list at all. A business ranked fifth for a money question and absent from the answer has been demoted by the format itself: findable everywhere, named nowhere. The guide to how AI answers choose which businesses to name (https://gerris.ai/guides/how-ai-answers-choose-businesses/) walks through that selection, and wording is the first gate in it, because the engine builds the answer from sources it could match to the question as asked.
+
+Being named is the standard now, and the standard is set by the customer's sentence. The engine repeats what it can lift. A page whose heading is the customer's question, answered directly underneath in the customer's words, hands the engine a sentence that fits the answer it is writing. A page written in the firm's private vocabulary hands the engine raw material it has to translate, and translation is where names get dropped.
+
+WHY DOES MOST BUSINESS COPY MISS THE SEARCHER'S WORDS?
+
+Because the writer wants to be highfalutin, and the business hired him to be. Writing is a credentialed trade, and its practitioners are trained to elevate: to reach for the Latinate noun, the graceful synonym, the sentence that sounds like a magazine. The owner reads the result and hears a firm that sounds established. The customer searches in the words of the kitchen table and finds a competitor.
+
+The audits meet the same mismatch in trade after trade. The dentist's website offers endodontic therapy; the patient with the throbbing molar searches how much does a root canal cost. The lawyer's site discusses residential tenancy disputes; the tenant types can my landlord keep my security deposit. The therapist's page lists modalities for emotional wellness; the patient searches therapist near me who takes Blue Cross. The roofer sells premium exterior systems; the homeowner with water coming through the ceiling searches roof leak repair near me. The plumber provides comprehensive residential solutions; the man standing in his flooded kitchen searches emergency plumber open Saturday.
+
+Every pair is the same failure wearing a different uniform. The business answered a question nobody asked, in words nobody typed, and filed the answer on a page the engines cannot match to the question that carries the money. The expertise in those businesses is real. Their dentistry, their law, their roofing would survive any inspection. The failure is clerical, and it happens at the level of the sentence: the record contains the firm's words, and the buyer is searching with his.
+
+Brand voice guidelines harden the failure into policy. A style guide that forbids the word cheap in favor of accessible, that trades fix for restore and price for investment, is a list of the customer's words the firm has agreed never to use. The customer keeps using them. He searches cheap, he searches fix, he searches price, and each search is a small referendum the style guide loses.
+
+WHAT DOES A SEARCH ENGINE DO ALL DAY, IN PLAIN TERMS?
+
+Picture the counter at a good hardware store. A customer comes in holding a corroded fitting and says the pipe under his sink is dripping where it bends. The counterman who has worked the store for twenty years says: that bend is a trap, you want the one in aisle six, take the wrench on the end cap and a roll of tape while you're at it. The sale is made in the customer's vocabulary. The customer described a symptom; the counterman named the part in words the customer could carry home.
+
+The same store, staffed by the catalogue department, answers differently. The fitting is a 1.5-inch tubular P-trap assembly, J-bend configuration, available in the plumbing systems section. Every word is correct. The customer leaves with the correctness ringing in his ears and buys the part at the store down the road, where the clerk spoke the way he did.
+
+A search engine is the counterman with a perfect memory and a literal mind. It holds every shelf label in every store at once, and it can only work from the labels. A buyer's query is the customer at the counter, describing the part in his hand. The engine walks the aisles looking for a label written in the customer's words, and the AI answer is the engine telling the next customer which store carries it and what the store is called. Your pages are your shelf labels. A label written in catalogue language describes your inventory to your staff. A label written the way the customer asks describes it to everyone who will ever buy it.
+
+The engines reward the second label for a plain reason: it costs them the least. An answer engine under pressure to respond quickly and defensibly reaches for the source whose sentences already fit the question. The three rules of how AI engines read a business (https://gerris.ai/blog/how-ai-engines-read-your-business/) start from the same place: the reading is literal, the summary is mandatory, and the facts that agree are the facts that get repeated. Wording decides whether your facts are in the pile the engine reads at all.
+
+WHERE DO THE SEARCHER'S WORDS COME FROM?
+
+They are on file, in the business's own records, in four places. The first is the queries report in Google Search Console, which lists the actual sentences people typed before a page appeared in their results or was passed over. Owners who open that report for the first time meet their customers' real vocabulary in a single column: shorter than the firm's copy, plainer, full of prices, places, and the word near. The second source is the telephone. The first ten seconds of a sales call are the customer's query spoken aloud, before politeness and the salesperson's vocabulary sand it down. The third is the inbox, where prospects ask their questions in writing, unedited. The fourth is the reviews, where customers describe the business in their own grammar—what they bought, what it cost them in time and money, what they would tell a neighbor.
+
+Those four sources agree with each other, and they disagree with the website. The phrases that recur across calls, emails, queries, and reviews are the customer's vocabulary, and the vocabulary is remarkably stable: how much, near me, open on, who fixes, can I, how long does it take, do you take. A business that writes its headings from that list is writing in a language its buyers are guaranteed to speak, because the buyers supplied it. The guide to writing content AI engines cite (https://gerris.ai/guides/how-to-write-content-for-ai-citations/) covers the form those pages take once the wording is settled: the question as the heading, the answer at the top, the facts stated so they can be lifted whole.
+
+HOW DO YOU WRITE A PAGE THE WAY THE CUSTOMER ASKS?
+
+The working method behind every Gerris engagement follows from the records above:
+
+- Take the heading from the query: the customer's sentence becomes the heading, question form and all—How much does a root canal cost in Fort Worth?—with the business's name and place attached to the answer.
+- Answer in the first lines, in the same words: the direct answer sits at the top of the section, in the asker's vocabulary, carrying the price, the timeframe, and the conditions. Detail and qualification follow underneath, where a reader who wants them will find them.
+- Let the plain words carry the question and the expertise fill the answer: credentials, method, statute, and outcome belong in the body of the answer, where they persuade the human reader. The heading's job is matching, and matching runs on the asker's grammar.
+- Mine the record on a schedule: Search Console queries, call notes, the inbox, and the reviews, reviewed quarterly. Phrases that recur get pages and headings. Phrases only the business uses get retired from headings, however fond of them the firm remains.
+- State the category plainly on one canonical page: what the business is, what it sells, where it works, and what it charges where prices are public, in the words buyers use for the category. The guide to why a website goes unindexed (https://gerris.ai/guides/why-is-my-website-not-indexed/) covers the technical half of being found; wording is the half that decides whether being found pays.
+
+None of this asks the business to write badly. It asks the business to write bilingually: fluent in its own expertise, and fluent in the customer's errand. The customer arrives mid-errand, with a leak, a toothache, a deposit in dispute. His sentence is an errand sentence. The page that meets him in that sentence gets read, gets matched, gets named.
+
+DOES PLAIN WORDING CHEAPEN A PROFESSIONAL FIRM?
+
+This is the objection every professional firm raises, and it deserves a straight answer. The fear is that a page headed Can my landlord keep my security deposit? makes the law firm sound like a bus bench. Read the page as the client reads it. The client arrives with that exact question, finds the firm that asked it in his words, and then judges the firm on the answer: the statute cited, the deadline stated, the exception handled, the outcome described in cases the firm actually won. The expertise was always in the answer. The heading is a door, and a door lettered in the visitor's language gets opened.
+
+The firms with the most to lose from sounding common already write this way. Hospital systems publish pages headed with the patient's question. National firms answer the tenant's question in the tenant's words. Their marketing departments read the same query reports everyone else can open, and they reached the same conclusion: the reader forgives plain words instantly and punishes irrelevance forever. A page the customer cannot find makes no impression at all, and an impression is the thing the firm was protecting.
+
+HOW DOES GERRIS TEST WHETHER YOUR WORDS MATCH YOUR BUYERS'?
+
+You ask the engines, in the buyers' words, and you write down what they say. Gerris sells that test, run properly, as the AI Visibility Audit (https://gerris.ai/services/#audit): 24 buyer questions—the money questions for the business's category and city—asked across ChatGPT, Perplexity, Google AI Overviews, and Google AI Mode, with every answer recorded. The audit sets the answers beside the business's own website, profile, and listings, and the gap between the customers' questions and the firm's vocabulary comes out as a fix list in priority order. The guide to measuring AI search visibility (https://gerris.ai/guides/how-to-measure-ai-search-visibility/) sets out the method for owners who want to run a first pass themselves.
+
+The fix list is usually short, and it is usually embarrassing, because the raw material was sitting in the business's own records the whole time. The customers had been writing the copy for years—in the search box, on the phone, in the reviews. The work is copying it back to them with the firm's name, facts, and answers attached.
+
+FREQUENTLY ASKED QUESTIONS
+
+Should my pages use the exact words customers type into Google?
+Yes, in the headings and in the first lines of the answer under each heading. A search system matches the words in the buyer's question against words it can find in its sources, and the answer engines build on that matching. The customer's sentence at the top of the section, answered in the customer's words with your name, your place, and your facts attached, is the unit an engine can lift and name.
+
+Does writing the way customers search cheapen a professional firm?
+The plain words carry the question; the expertise fills the answer. A patient judges a dentist by the accuracy of the answer about root canals, and a client judges a lawyer by whether the page states the actual rule that governs a security deposit. Credentials, method, and precision belong in the body of the answer, where they persuade. The heading's job is to be findable, and findability runs on the asker's grammar.
+
+How do I find the words my customers actually use?
+Start with the queries report in Google Search Console, which lists what people typed before your pages appeared or were passed over. Add the first ten seconds of your sales calls, the questions in your inbox, and your reviews, where customers describe your business in their own grammar. The phrases that recur across those sources are your customers' vocabulary. Build headings from them.
+
+Do AI answers reward the same wording as classic search results?
+The answer engines build on retrieved sources, and retrieval runs on the same matching. An answer is assembled from sentences the engine could find, verify, and lift, and a page written in the asker's words gives it sentences that fit the question as asked. Gerris measures the result directly, asking the same money questions across ChatGPT, Perplexity, Google AI Overviews, and Google AI Mode and recording which businesses get named.
+
+Your customers are already writing your copy. They write it in the search box, one question at a time, in the only vocabulary that has ever converted. Write like they search, and the answer will carry your name.
+
+Read next: How do AI answers choose which businesses to name? (https://gerris.ai/guides/how-ai-answers-choose-businesses/) and How to write content for AI citations (https://gerris.ai/guides/how-to-write-content-for-ai-citations/)
 
 ---
 
