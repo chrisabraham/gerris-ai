@@ -8,6 +8,14 @@
 <lastBuildDate>Tue, 01 Dec 2026 14:00:00 GMT</lastBuildDate>
 <atom:link href="https://gerris.ai/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Don't Spook Google: Why AI Search Rewards the Website That Never Moved</title>
+<link>https://gerris.ai/guides/dont-spook-google/</link>
+<guid isPermaLink="true">https://gerris.ai/guides/dont-spook-google/</guid>
+<pubDate>Tue, 01 Dec 2026 14:00:00 GMT</pubDate>
+<category>Guides</category>
+<description>AI search raised the value of an old, stable website: every citation lives at a URL, and a migration restarts that URL's record. What not to change, what each change costs, and what to do with the site you already have.</description>
+</item>
+<item>
 <title>Write Like They Search: The Page That Gets Named Is Written the Way the Customer Asks</title>
 <link>https://gerris.ai/blog/write-like-they-search/</link>
 <guid isPermaLink="true">https://gerris.ai/blog/write-like-they-search/</guid>

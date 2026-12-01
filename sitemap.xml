@@ -176,6 +176,13 @@
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
+    <loc>https://gerris.ai/guides/dont-spook-google/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://gerris.ai/guides/dont-spook-google/card.png</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://gerris.ai/guides/search-generative-ai-setting/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
