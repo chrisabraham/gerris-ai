@@ -280,4 +280,25 @@
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
+<url>
+    <loc>https://gerris.ai/guides/search-generative-ai-include-or-exclude/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
+  </url>
+<url>
+    <loc>https://gerris.ai/guides/knowledge-panels-are-an-ai-source/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
+  </url>
+<url>
+    <loc>https://gerris.ai/guides/sentiment-in-ai-answers/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
+  </url>
 </urlset>
