@@ -203,6 +203,9 @@ Home › Guides › How do AI answers choose which businesses to name? How do AI
 Home › Blog
 Blog: field notes on AI search, written from the work
 The Gerris blog carries the working notes behind the practice: how the answer engines read a business, how they summarize it, and what earns a name inside the answer. The guides to answer engine optimization and generative engine optimization state the method in full. The blog works the same ground one rule, one failure, and one fix at a time, at the length each subject needs, in the plain register the guides use.
+Why Gerris is called Gerris: the name is the method
+Gerris is named for Gerris lacustris, the water strider. Chris Abraham on the pond skater, the Potomac, and why the bug's way of moving is the firm's method.
+Read the post
 Happy Holidays from Gerris: Booking Now for the New Year
 A Christmas note from Chris Abraham at Gerris: thank you for this year, a strong 2027 ahead, and Gerris is booking search and reputation work for the new year.
 Read the post
@@ -231,6 +234,30 @@ Merry Christmas, Happy Hanukkah, and happy holidays.
 I hope you and yours are well. Thanks for everything this year, and I wish you a strong 2027. I hope we talk in the new year.
 Gerris is booking for the new year—search, AI search, and reputation work. If any of that is on your list, write me here.
 Cheers, Chris
+
+# Blog: Why Gerris Is Called Gerris: The Name Is the Method: https://gerris.ai/blog/why-gerris-is-called-gerris/
+
+Home › Blog › Why Gerris is called Gerris
+Why Gerris is called Gerris: the name is the method
+By Chris Abraham, Gerris AI. Published Monday, December 7, 2026.
+Gerris is the name of a bug, and the bug is the method this firm works by. Gerris lacustris, the common pond skater, spends its life on the surface of the water. It reads the surface with its legs, hunts what lands on it, and crosses it at a hundred body lengths a second, and it never breaks through. Search is a surface business now. A customer meets your company in a results page, on a map, in a business profile, or inside an AI answer, long before he meets you. This firm is named for the animal that lives exactly there.
+Where the name came from
+I row on the Potomac, sculling out of Washington, and a carbon fiber double at full pressure is a pond strider at scale: long, light, and running on the surface film. The striders were always in the still water along the banks, skating beside the boat. I named my Hudson Boat Works shell Gerris first. The name went onto my Honda XR650L after that, and when Dan Krueger and I set up the firm, it went onto the company. After we incorporated, my friend Oliver Uberti drew the logo, and my affection for his drawing ended any thought of renaming the place.
+A strider is not a mascot. It is a predator. It takes mosquito larvae and whatever falls onto the water, and it finds them by feeling the ripples through its front legs. What I took from the animal, years before the firm existed, was its lightness of being: all that competence carried on a film of surface tension, the weight spread so evenly that the water never closes over it.
+Live on the surface
+Everything a strider needs arrives on the surface, so the surface is where it lives, and it never goes under. A business meets its next customer the same way, on surfaces the business does not own: the search results, the map, the profile, and now the AI answer that names two or three firms and stops. The work of this practice is done on those surfaces, on your record as the engines present it.
+The depth underneath still matters. A strider's legs rest on water, and an answer rests on the record beneath it: the website, the profile, the listings, the reviews. When that record is thin or contradicts itself, the surface will not hold the business's weight, and the answer names somebody else. The guides on this site state the repair work in full.
+Feel the ripples first
+A strider knows something has landed on the water before it can see it. Its front legs are instruments, tuned to vibrations in the film, and it hunts by that reading. The practice works the same way. Before anything gets fixed, we listen: the questions buyers actually type, the answers the engines actually give, and the names those answers settle on instead of yours. That listening is the AI Visibility Audit, and it repeats monthly, in writing, because the surface changes under you. Engines change how they answer. Competitors publish. Reviews land. Every one of those is a ripple, and the firm that feels them early moves while the moving is cheap.
+Light, fast, and never break through
+A strider's legs carry fifteen times its weight, not by strength but by spreading the load across the surface, and it moves at a hundred body lengths a second on the same principle. Light is not the animal's weakness. It is the whole design. This firm is built to match: one senior practitioner, plain static websites with no plugin stack underneath them, written deliverables, and prices stated in the open. Nothing heavy sits between the work and the client.
+The design comes with the strider's own rule: never break through the surface. A strider that breaks the film goes under, and climbing back out is the hardest work it ever does. The search version is exact. Spam, bought links, fake reviews, and pages built to trick an engine are ways of breaking the surface, and the penalty matches: the record sinks, and resurfacing takes longer than the trick ever saved. Gerris does the work that floats.
+When the water dries up, grow wings
+A pond is not permanent, and the strider is built for that too. When the water dries, the animal grows wings, flies to new water, and scouts the surface before it lands. I have practiced SEO since 1998, through directories, links, content, mobile, and now the answer engines. Every one of those regimes ended. The firms that drowned were the ones built for a single pond: one trick, one loophole, one platform's passing habit. A method built on reading the surface travels, because every new surface is read the same way: what lands on it, what the ripples say, and who gets named.
+Genus first, species second
+The house style is taxonomy. In honor of the genus, the practices are named the way biologists name: the genus capitalized, the species in lowercase. Gerris digital. Gerris search. Gerris outreach. Gerris engagement. Gerris social. All of them under the parent company, Gerris corp. It is a small discipline and a useful one: one animal, named species, and no mystery about which one you have hired.
+One note for the record. A Potomac strider has been reclassified since I started watching them: Gerris remigis now answers to Aquarius remigis. I have considered renaming the firm to match and declined. I am quadruple Pisces, and this company is not becoming Aquarius Corp.
+That is the whole of it. The name is a bug, the bug is a way of working, and the way of working is what a client buys: a firm that lives on the surface where his customers meet him, feels the ripples early, travels light, and never breaks through. If that is the animal you want on your side of the water, book a call or write to chris@gerris.ai.
 
 # Blog: Write Like They Search: The Page That Gets Named Is Written the Way the Customer Asks: https://gerris.ai/blog/write-like-they-search/
 
