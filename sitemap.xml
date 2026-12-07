@@ -91,11 +91,20 @@
   </url>
   <url>
     <loc>https://gerris.ai/blog/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gerris.ai/blog/happy-holidays/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  
+    <image:image><image:loc>https://gerris.ai/blog/happy-holidays/happy-holidays-still-life.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gerris.ai/blog/happy-holidays/happy-holidays-study.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/blog/write-like-they-search/</loc>
