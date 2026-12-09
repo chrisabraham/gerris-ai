@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KSHZ35VB');</script>
+<!-- End Google Tag Manager -->
+<!-- Google Analytics (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PKWTJ2ER1K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PKWTJ2ER1K');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Are Pages in My Sitemap Not Indexed by Google?</title>
+<meta name="description" content="A sitemap lists URLs; it does not link them or admit them to Google's index. This guide shows what a sitemap cannot do, what a crawl of one large site found, and the fixes that get sitemap pages indexed.">
+<link rel="canonical" href="https://gerris.ai/guides/why-are-pages-in-my-sitemap-not-indexed/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Gerris">
+<meta property="og:title" content="Why Are Pages in My Sitemap Not Indexed by Google?">
+<meta property="og:description" content="A sitemap lists URLs; it does not link them or admit them to Google's index. This guide shows what a sitemap cannot do, what a crawl of one large site found, and the fixes that get sitemap pages indexed.">
+<meta property="og:url" content="https://gerris.ai/guides/why-are-pages-in-my-sitemap-not-indexed/">
+<meta property="og:image" content="https://gerris.ai/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gerris: AI search visibility. AEO, GEO, and SEO.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Why Are Pages in My Sitemap Not Indexed by Google?">
+<meta name="twitter:description" content="A sitemap lists URLs; it does not link them or admit them to Google's index. This guide shows what a sitemap cannot do, what a crawl of one large site found, and the fixes that get sitemap pages indexed.">
+<meta name="twitter:image" content="https://gerris.ai/social-card.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#c75000">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://gerris.ai/guides/why-are-pages-in-my-sitemap-not-indexed/#article",
+  "headline": "Why are pages in my sitemap not indexed by Google?",
+  "description": "A sitemap lists URLs; it does not link them or admit them to Google's index. This guide shows what a sitemap cannot do, what a crawl of one large site found, and the fixes that get sitemap pages indexed.",
+  "url": "https://gerris.ai/guides/why-are-pages-in-my-sitemap-not-indexed/",
+  "mainEntityOfPage": "https://gerris.ai/guides/why-are-pages-in-my-sitemap-not-indexed/",
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08",
+  "inLanguage": "en",
+  "image": "https://gerris.ai/social-card.png",
+  "author": {
+    "@id": "https://gerris.ai/#chris-abraham"
+  },
+  "publisher": {
+    "@id": "https://gerris.ai/#organization"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does submitting a sitemap guarantee Google will index the pages in it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. A sitemap is a list of URLs offered to Google, not an instruction and not a link. Google decides which listed pages to crawl and which crawled pages to store. Pages with no internal links, pages that duplicate stronger pages, and pages the site itself marks noindex are declined from sitemaps every day."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should noindex pages be listed in a sitemap?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. A sitemap entry asks Google to consider a page for the index; a noindex directive orders it kept out. Listing both sends the two instructions at once, and the noindex wins while the sitemap entry wastes crawl attention. The sitemap should list only canonical, indexable URLs the site wants found."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I find sitemap pages that have no internal links?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Crawl the site starting from the homepage and following links, then compare the crawled URL set against the sitemap's URL set. Every sitemap URL missing from the crawl is a page the link graph does not reach. Crawl tools report this directly as orphan or sitemap-only pages, and Search Console's Page indexing report shows the 'Discovered - currently not indexed' queue where those pages wait."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does it cost to fix a sitemap and indexing problem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Gerris prices indexing repair in the open. A one-problem repair is $500 flat and a whole-site repair is $750 flat, each scoped in writing before work begins. The diagnosis comes from the crawl and Search Console's own reports, so the scope names the exact pages and the exact causes before anyone pays for the fix."
+      }
+    }
+  ]
+}
+</script>
+  <link rel="alternate" type="application/rss+xml" title="Gerris AI — Guides and Blog RSS" href="https://gerris.ai/feed.xml">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KSHZ35VB"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap hwrap">
+    <a href="/" aria-label="Gerris home"><svg width="34" height="34" viewBox="0 0 100 100" role="img" aria-label="Gerris logo"><circle cx="30" cy="32" r="15" fill="#b0dde3"/><circle cx="66" cy="24" r="11" fill="#1e9cd5"/><circle cx="52" cy="62" r="17" fill="#f3b842"/><path d="M30 32 Q48 12 66 24 M40 46 Q46 58 52 62" stroke="#211f1e" stroke-width="4" fill="none" stroke-linecap="round"/></svg></a>
+    <a class="brand" href="/"><span class="brandname">Gerris AI</span><small>AI search visibility, AEO, GEO, and SEO</small></a>
+    <nav class="site" aria-label="Main">
+      <ul>
+        <li><a href="/services/">Services</a></li>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/blog/">Blog</a></li>
+          <li><a href="/briefing/">The AI Search Briefing</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+        <li><a class="cta" href="https://calendly.com/chrisabraham/30">Book a call</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+    <article class="page">
+      <p class="crumbs"><a href="/">Home</a> &#8250; <a href="/guides/">Guides</a> &#8250; Why are pages in my sitemap not indexed by Google?</p>
+      <h1>Why are pages in my sitemap not indexed by Google?</h1>
+      <p><strong>A sitemap is a list of URLs handed to Google. It is not a set of links, and it is not an admission ticket to the index.</strong> A page listed in a sitemap still has to be discovered, crawled, and judged worth storing, and each of those steps can fail on its own. The failure owners find hardest to believe is the first one: on large sites, most sitemap pages have no internal links at all, so the sitemap is the only path Google has to them, and a list is the weakest path a crawler follows. This guide covers what a sitemap actually does, what a full crawl of one large site found when the sitemap and the link graph were compared, and the order of fixes that gets listed pages into the index.</p>
+
+      <h2>What does a sitemap actually do?</h2>
+      <p>A sitemap tells Google which URLs exist and when each one last changed. That is the whole of its power. It does not pass the signal an internal link passes, because a link is the site voting for a page with its own structure: this page matters, it sits here, other pages point at it. A sitemap entry is the site mentioning a page in a document the public never reads. Google uses the file as one discovery input among several, weighs it against the crawl attention the site has earned, and remains free to skip a listed URL for months or to crawl it and decline it. Owners treat submission as the finish line because Search Console accepts the file and reports it read. Read is not indexed. The two states are separated by the entire indexing decision, and the <a href="/guides/why-is-my-website-not-indexed/">guide to why a website goes unindexed</a> works through that decision state by state.</p>
+
+      <h2>What did a full crawl of one large site find?</h2>
+      <p>In December 2026 the desk audited a large directory site and compared its sitemap against a full crawl of its internal links. The sitemap held 25,288 unique URLs. The crawl, following links from page to page, touched 64,581 internal URLs. Only 6,805 of the sitemap URLs appeared in the link crawl at all. For the remaining 18,483 listed pages, the sitemap was the only discovery path the site offered: no category page, no listing page, and no article linked to them. The indexable picture was narrower still. Of 49,783 HTML pages on the site, 9,807 were indexable, while about 39,900 carried a noindex directive, a small indexable tier running beside a much larger noindex tier in every section of the site. The sitemap listed URLs from both tiers, asking Google to consider pages the site itself had ordered kept out.</p>
+      <p>The diagnosis the numbers support is plain. The site had not failed to tell Google its pages existed. It had failed to link them, failed to separate the pages it wanted indexed from the pages it had marked out, and filled much of the listed tier with imported text that duplicated the same text on other sites, which Google filters as near-duplicate. The sitemap was accurate. Everything around the sitemap was the problem.</p>
+
+      <h2>Why does Google leave sitemap pages out?</h2>
+      <p>Four causes account for most of the gap between a sitemap and an index:</p>
+      <ul>
+        <li><strong>No internal links:</strong> a page nothing links to gives the crawler no path except the sitemap and gives the index no evidence the site values the page. These pages collect in Search Console as "Discovered - currently not indexed" and wait behind pages the site actually connects.</li>
+        <li><strong>A noindex tier inside the sitemap:</strong> pages carrying a noindex directive are excluded by instruction, however often the sitemap lists them. On sites that generate pages from templates and feeds, the noindex tier quietly grows larger than the tier the business means to publish.</li>
+        <li><strong>Duplication at scale:</strong> pages built from imported text, a supplier's descriptions, a publisher's listings, the same words on thousands of other sites, are crawled and declined as near-duplicates. The <a href="/guides/how-to-audit-a-website-for-duplicate-pages/">duplicate-page audit guide</a> covers how that audit is run and what separated pages have to meet.</li>
+        <li><strong>Crawl attention spent elsewhere:</strong> a crawler working through tens of thousands of low-value URLs spends its visit before it reaches the pages that matter. A sitemap swollen with disowned and duplicate URLs spends the site's own crawl attention against itself.</li>
+      </ul>
+
+      <h2>How do you check whether your sitemap and your link graph agree?</h2>
+      <p>Three comparisons, in order. First, crawl the site from the homepage, following links only, and set the crawled URL list beside the sitemap's URL list. The sitemap URLs missing from the crawl are the orphan tier, and its size is the headline number. Second, count the sitemap's URLs by index directive: how many are indexable, how many carry noindex, how many redirect or return errors. A healthy sitemap lists only canonical URLs that return success and invite indexing. Third, open the Page indexing report in Search Console and read the two queues where sitemap pages collect, "Discovered - currently not indexed" and "Crawled - currently not indexed," and note which of the four causes above each queue is describing. The desk runs these three before it recommends anything, because the fix for an orphan page and the fix for a duplicate page are different jobs.</p>
+
+      <h2>What gets sitemap pages indexed?</h2>
+      <p>Link first. Every page the business wants indexed gets internal links from pages that are already indexed and already crawled, in body text, with anchor text that names what the page is. One link from a strong section page outweighs the sitemap entry the page already has. Second, prune the sitemap to the indexable tier: canonical URLs only, no noindex pages, no redirects, no errors, so the file states the site's real inventory and stops spending crawl attention on pages the site disowns. Third, fix the duplication where it is the cause: pages that earn a place in the index carry text the site wrote for that page, and pages that cannot be made distinct come out of the sitemap and out of the index on purpose. Fourth, request indexing in Search Console for the money pages once the links and the file agree, as a notification, not a lever. Then verify in the same reports the diagnosis came from. That sequence across a whole site is the indexing repair on the Gerris <a href="/services/#repairs">services page</a>: a one-problem repair is $500 flat, and a whole-site repair is $750 flat, each scoped in writing before it begins.</p>
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details><summary>Does submitting a sitemap guarantee Google will index the pages in it?</summary><p>No. A sitemap is a list of URLs offered to Google, not an instruction and not a link. Google decides which listed pages to crawl and which crawled pages to store. Pages with no internal links, pages that duplicate stronger pages, and pages the site itself marks noindex are declined from sitemaps every day.</p></details>
+        <details><summary>Should noindex pages be listed in a sitemap?</summary><p>No. A sitemap entry asks Google to consider a page for the index; a noindex directive orders it kept out. Listing both sends the two instructions at once, and the noindex wins while the sitemap entry wastes crawl attention. The sitemap should list only canonical, indexable URLs the site wants found.</p></details>
+        <details><summary>How do I find sitemap pages that have no internal links?</summary><p>Crawl the site starting from the homepage and following links, then compare the crawled URL set against the sitemap's URL set. Every sitemap URL missing from the crawl is a page the link graph does not reach. Crawl tools report this directly as orphan or sitemap-only pages, and Search Console's Page indexing report shows the "Discovered - currently not indexed" queue where those pages wait.</p></details>
+        <details><summary>How much does it cost to fix a sitemap and indexing problem?</summary><p>Gerris prices indexing repair in the open. A one-problem repair is $500 flat and a whole-site repair is $750 flat, each scoped in writing before work begins. The diagnosis comes from the crawl and Search Console's own reports, so the scope names the exact pages and the exact causes before anyone pays for the fix.</p></details>
+      </div>
+
+      <p><strong>Read next:</strong> <a href="/guides/why-is-my-website-not-indexed/">Why is my website not indexed by Google?</a> and <a href="/guides/technical-seo-for-ai-search/">How do you make a website easier for AI search to understand?</a></p>
+    </article>
+  </div>
+  <div class="cta-band">
+    <div class="wrap">
+      <h2>Ask an AI engine about your business.</h2>
+      <p>Then book the call and tell us what it said. Fixing that answer is the work.</p>
+      <p><a class="btn primary" href="https://calendly.com/chrisabraham/30">Book a 30-minute call</a></p>
+    </div>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>Gerris AI</h3>
+        <ul>
+          <li><a href="/services/">Services</a></li>
+          <li><a href="/guides/">Guides</a></li>
+        <li><a href="/blog/">Blog</a></li>
+          <li><a href="/about/">About Chris Abraham</a></li>
+          <li><a href="/llms.txt">llms.txt</a></li>
+          <li><a href="/sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:chris@gerris.ai">chris@gerris.ai</a></li>
+          <li><a href="tel:+12023525051">+1 202-352-5051</a></li>
+          <li><a href="https://calendly.com/chrisabraham/30">Book a call</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Elsewhere</h3>
+        <ul>
+          <li><a href="https://gerriscorp.com/">gerriscorp.com</a></li>
+          <li><a href="https://christopherabraham.com/">christopherabraham.com</a></li>
+          <li><a href="https://www.linkedin.com/in/chrisabraham">LinkedIn</a></li>
+          <li><a href="https://github.com/chrisabraham">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">&#169; 2026 Gerris Corp, Arlington, Virginia. Gerris is led by Chris Abraham. This site is a static build on GitHub Pages: no database, no plugin stack, nothing between the page and the reader.</p>
+  </div>
+</footer>
+</body>
+</html>
