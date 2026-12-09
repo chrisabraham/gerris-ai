@@ -7,6 +7,9 @@
 - [Home](https://gerris.ai/): The home page of gerris.ai in HTML. Full text of every page is in llms-full.txt.
 - [Services](https://gerris.ai/services/): The services page of gerris.ai in HTML. Full text of every page is in llms-full.txt.
 - [GitHub Pages Websites](https://gerris.ai/services/github-pages-websites/): Fast static websites designed and built by Gerris on GitHub Pages, handed to the owner outright, with the claim layer for AI search built in from the first page.
+- [Case Studies](https://gerris.ai/case-studies/): Two Gerris engagements reported with the numbers the record holds and the limits the record sets; the clients are not named.
+- [Theatre Ticketing Page Optimization](https://gerris.ai/case-studies/theatre-ticketing-page-optimization/): A theatre ticketing platform's new pages earned citations in AI answers, mostly for its own name. Two page-optimization documents targeted the questions it was absent from.
+- [Foundation Repair AI Baseline](https://gerris.ai/case-studies/foundation-repair-ai-baseline/): Eight buyer questions, four AI engines, 24 answers: a Dallas-Fort Worth foundation repair company was named in 3. The baseline is the deliverable, and it is reported as one.
 - [About](https://gerris.ai/about/): The about page of gerris.ai in HTML. Full text of every page is in llms-full.txt.
 - [CV and résumé of Chris Abraham](https://gerris.ai/about/cv/): Career record, teaching and speaking, and education, with a PDF download.
 
