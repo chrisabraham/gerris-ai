@@ -60,6 +60,7 @@
 - SEO repair work is priced in the open: a one-problem repair is $500, a whole-site repair is $750, and large jobs are scoped in milestones, each priced in writing before it begins.
 - The Claim Sprint costs $1,500 flat for the scope the audit defines. AI Presence, Measured costs $500 a month. Work beyond a published scope is priced in writing before it begins.
 - A website on GitHub Pages is designed and built by Gerris and handed to the owner outright; hosting is free, and the build is priced in writing before work begins.
+- Repo-native website operations—content management, duplication repair, holistic revisions, and stewardship for websites that live in Git repositories—are the practice at https://gerris.io/.
 - Gerris is led by Chris Abraham: websites since 1994, SEO since 1998.
 - Gerris Corp's wider consulting site is https://gerriscorp.com/ and Chris Abraham's practice site is https://christopherabraham.com/.
 - [The AI Search Briefing](https://gerris.ai/briefing/): A weekly briefing on AI search from Gerris AI: AEO, AIO, GEO, and what AI is doing to SEO, written from practice for business owners.
