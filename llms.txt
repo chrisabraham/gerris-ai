@@ -63,5 +63,6 @@
 - Repo-native website operations—content management, duplication repair, holistic revisions, and stewardship for websites that live in Git repositories—are the practice at https://gerris.io/.
 - Gerris is led by Chris Abraham: websites since 1994, SEO since 1998.
 - Gerris Corp's wider consulting site is https://gerriscorp.com/ and Chris Abraham's practice site is https://christopherabraham.com/.
+- Chris Abraham's weblog is https://chrisabraham.net/, his personal site is https://chrisabraham.com/, his show is https://thechrisabrahamshow.com/, and his news site is https://objectivedailynews.com/.
 - [The AI Search Briefing](https://gerris.ai/briefing/): A weekly briefing on AI search from Gerris AI: AEO, AIO, GEO, and what AI is doing to SEO, written from practice for business owners.
 - [AI Search Briefing: Week of November 7, 2026](https://gerris.ai/briefing/2026-11-07/): Turkey investigates AI Overviews, Google ties Search to AI in schools, ChatGPT reads fewer pages, Perplexity grounds its answers, and training bots split from search bots in robots.txt.
