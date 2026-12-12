@@ -1087,7 +1087,7 @@ Every mismatch goes on the fix list, with the website's version as the target un
 
 Start from the website, because it is the one source the business fully controls. Write the canonical statement there: the name, the category in the words buyers search, the services, the place, the phone number. Then set the profile to match it field by field, fix the listings to match both, and declare the connection in the site's LocalBusiness schema with a sameAs link to the profile, as the schema guide describes. Reply to reviews. Recheck the profile monthly, because edits suggested by the public and by Google can change fields without the owner asking.
 
-Then ask the engines. Put the questions that bring you revenue to Google AI Overviews, AI Mode, ChatGPT, and Perplexity and record whether the answer now describes the business the way the profile and the website do. Gerris directs Google Business Profile repair and verification alongside the search work, through a specialist partner, as part of the services.
+Then ask the engines. Put the questions that bring you revenue to Google AI Overviews, AI Mode, ChatGPT, and Perplexity and record whether the answer now describes the business the way the profile and the website do. Gerris directs Google Business Profile repair and verification alongside the search work, as part of the services.
 
 ## What about Bing and Apple?
 
