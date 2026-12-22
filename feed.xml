@@ -3,7 +3,7 @@
 <channel>
 <title>Gerris AI — Guides and Blog</title>
 <link>https://gerris.ai/</link>
-<description>Gerris makes AI answers name your business: the $750 AI Visibility Audit, AEO and GEO work, indexing repair, and technical SEO, led by Chris Abraham. Arlington, Virginia.</description>
+<description>Gerris makes AI answers name your business: the $750 AI Visibility Audit, AEO and GEO work, and technical SEO, led by Chris Abraham. Arlington, Virginia.</description>
 <language>en-us</language>
 <lastBuildDate>Wed, 09 Dec 2026 14:00:00 GMT</lastBuildDate>
 <atom:link href="https://gerris.ai/feed.xml" rel="self" type="application/rss+xml"/>
@@ -32,7 +32,7 @@
 <description>A Christmas note from Chris Abraham at Gerris: thank you for this year, a strong 2027 ahead, and Gerris is booking search and reputation work for the new year.</description>
 </item>
 <item>
-<title>Don't Spook Google: Why AI Search Rewards the Website That Never Moved</title>
+<title>Don't Spook Google: AI Search Rewards the Unmoved Website</title>
 <link>https://gerris.ai/guides/dont-spook-google/</link>
 <guid isPermaLink="true">https://gerris.ai/guides/dont-spook-google/</guid>
 <pubDate>Tue, 01 Dec 2026 14:00:00 GMT</pubDate>
@@ -45,7 +45,7 @@
 <guid isPermaLink="true">https://gerris.ai/blog/write-like-they-search/</guid>
 <pubDate>Tue, 01 Dec 2026 14:00:00 GMT</pubDate>
 <category>Blog</category>
-<description>Customers find the page written in the words they search with. Most business copy is written in the business's own words, and the engines name a competitor instead.</description>
+<description>Customers find the page written in the words they search with. Most business copy is written in the business's own words, and the engines name a competitor.</description>
 </item>
 <item>
 <title>How do I find the Search generative AI setting in Search Console?</title>
@@ -120,20 +120,20 @@
 <description>Understand entity SEO for AI search: consistent business identity, structured data, authoritative profiles, and disambiguation.</description>
 </item>
 <item>
-<title>How Do Reviews Affect What AI Answers Say About Your Business?</title>
+<title>How Do Reviews Affect What AI Answers Say About a Business?</title>
 <link>https://gerris.ai/guides/how-do-reviews-affect-ai-answers/</link>
 <guid isPermaLink="true">https://gerris.ai/guides/how-do-reviews-affect-ai-answers/</guid>
 <pubDate>Wed, 25 Nov 2026 14:00:00 GMT</pubDate>
 <category>Guides</category>
-<description>AI answers treat reviews as evidence: the rating, the themes, and the specifics buyers wrote. This guide explains what engines take from reviews and what holds up.</description>
+<description>AI answers treat reviews as evidence: the rating, the themes, and the specifics buyers wrote. What engines take from reviews and what holds up.</description>
 </item>
 <item>
-<title>How Do You Fix Wrong Information About Your Business in AI Answers?</title>
+<title>Fixing Wrong Information About Your Business in AI Answers</title>
 <link>https://gerris.ai/guides/how-to-fix-wrong-information-in-ai-answers/</link>
 <guid isPermaLink="true">https://gerris.ai/guides/how-to-fix-wrong-information-in-ai-answers/</guid>
 <pubDate>Wed, 25 Nov 2026 14:00:00 GMT</pubDate>
 <category>Guides</category>
-<description>An AI answer repeats wrong facts from a source. This guide gives the correction sequence: record the error, fix it at every source, and verify the answer changed.</description>
+<description>An AI answer repeats wrong facts from a source. The correction sequence: record the error, fix it at every source, and verify the answer changed.</description>
 </item>
 <item>
 <title>How do you measure AI search visibility?</title>
@@ -160,7 +160,7 @@
 <description>Schema markup states a page's facts in machine-readable form. This guide covers the types answer engines rely on, what schema does, and where it stops working.</description>
 </item>
 <item>
-<title>How do you make a website easier for AI search to understand?</title>
+<title>How to Make a Website Easier for AI Search to Understand</title>
 <link>https://gerris.ai/guides/technical-seo-for-ai-search/</link>
 <guid isPermaLink="true">https://gerris.ai/guides/technical-seo-for-ai-search/</guid>
 <pubDate>Wed, 25 Nov 2026 14:00:00 GMT</pubDate>
@@ -181,7 +181,7 @@
 <guid isPermaLink="true">https://gerris.ai/guides/which-ai-crawlers-should-you-allow/</guid>
 <pubDate>Wed, 25 Nov 2026 14:00:00 GMT</pubDate>
 <category>Guides</category>
-<description>AI crawlers do three different jobs: search, training, and fetching on request. This guide names them, explains the split, and states which ones a business needs.</description>
+<description>AI crawlers do three jobs: search, training, and fetching on request. This guide names them, explains the split, and states which a business needs.</description>
 </item>
 <item>
 <title>Why doesn't ChatGPT recommend my business?</title>
@@ -229,7 +229,7 @@
 <guid isPermaLink="true">https://gerris.ai/blog/how-ai-engines-read-your-business/</guid>
 <pubDate>Tue, 17 Nov 2026 14:00:00 GMT</pubDate>
 <category>Blog</category>
-<description>AI engines read a business literally, summarize it whether the business takes part or not, and repeat the facts that agree across sources. The three rules, in full.</description>
+<description>AI engines read a business literally, summarize it whether the business takes part or not, and repeat the facts that agree across sources. The three rules.</description>
 </item>
 <item>
 <title>How Do AI Answers Choose Which Businesses to Name?</title>
