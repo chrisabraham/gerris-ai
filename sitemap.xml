@@ -333,6 +333,20 @@
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
+<url>
+    <loc>https://gerris.ai/guides/after-the-holidays-check-what-ai-answers-say-about-you/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
+  </url>
+<url>
+    <loc>https://gerris.ai/guides/seasonal-businesses-in-ai-search/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
+  </url>
   <url>
     <loc>https://gerris.ai/case-studies/</loc>
     <lastmod>2026-12-08</lastmod>
