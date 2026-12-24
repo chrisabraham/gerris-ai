@@ -14,6 +14,10 @@
 - [CV and résumé of Chris Abraham](https://gerris.ai/about/cv/): Career record, teaching and speaking, and education, with a PDF download.
 
 - [Guides](https://gerris.ai/guides/): Plain language guides to AI search: the categories, the machinery, and the selection behind every AI answer.
+- [The SEO Guide](https://gerris.ai/guides/the-seo-guide/): SEO earns rankings and clicks, and every AI answer is built from the same index SEO feeds. The crawl, the index, and the page work that make a business findable.
+- [The GEO Guide](https://gerris.ai/guides/the-geo-guide/): GEO earns citations in AI answers with original research, expert insight, and detailed guides. What engines cite, why comparisons carry weight, and where a smaller brand starts.
+- [The AEO Guide](https://gerris.ai/guides/the-aeo-guide/): AEO puts direct answers up front: pricing, comparisons, and how it works, stated where buyers ask. How answers get built to be lifted whole.
+- [The LLMO Guide](https://gerris.ai/guides/the-llmo-guide/): LLMO keeps AI describing your brand accurately and consistently in every engine. Where the description comes from, what goes wrong, and how a wrong one gets corrected.
 - [What is answer engine optimization (AEO)?](https://gerris.ai/guides/what-is-answer-engine-optimization/): The category explainer: what AEO is, what it changes on a website and off it, how it differs from SEO, and how to measure it.
 - [What is generative engine optimization (GEO)?](https://gerris.ai/guides/what-is-generative-engine-optimization/): How generative AI systems find, understand, verify, and cite a business, and what GEO changes in practice.
 - [How do AI answers choose which businesses to name?](https://gerris.ai/guides/how-ai-answers-choose-businesses/): The entity record, the consistency check, and the citability test behind every name an AI answer gives, and the audit that measures them.
