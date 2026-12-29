@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KSHZ35VB');</script>
+<!-- End Google Tag Manager -->
+<!-- Google Analytics (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PKWTJ2ER1K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PKWTJ2ER1K');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bing Webmaster Tools Setup for AI Search: Import and Sitemaps</title>
+<meta name="description" content="Import every site from Search Console, confirm the sitemaps, add a second verification, and turn on IndexNow so Copilot and Bing-fed answers can find you.">
+<link rel="canonical" href="https://gerris.ai/guides/bing-webmaster-tools-setup/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Gerris">
+<meta property="og:title" content="Bing Webmaster Tools Setup for AI Search: Import and Sitemaps">
+<meta property="og:description" content="Import every site from Search Console, confirm the sitemaps, add a second verification, and turn on IndexNow so Copilot and Bing-fed answers can find you.">
+<meta property="og:url" content="https://gerris.ai/guides/bing-webmaster-tools-setup/">
+<meta property="og:image" content="https://gerris.ai/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gerris: AI search visibility. AEO, GEO, and SEO.">
+<meta property="article:published_time" content="2026-12-29">
+<meta property="article:modified_time" content="2026-12-29">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bing Webmaster Tools Setup for AI Search: Import and Sitemaps">
+<meta name="twitter:description" content="Import every site from Search Console, confirm the sitemaps, add a second verification, and turn on IndexNow so Copilot and Bing-fed answers can find you.">
+<meta name="twitter:image" content="https://gerris.ai/social-card.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#c75000">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://gerris.ai/guides/bing-webmaster-tools-setup/#article",
+   "headline": "How do you set up Bing Webmaster Tools for AI search?",
+   "description": "Import every site from Search Console, confirm the sitemaps, add a second verification, and turn on IndexNow so Copilot and Bing-fed answers can find you.",
+   "url": "https://gerris.ai/guides/bing-webmaster-tools-setup/",
+   "mainEntityOfPage": "https://gerris.ai/guides/bing-webmaster-tools-setup/",
+   "datePublished": "2026-12-29",
+   "dateModified": "2026-12-29",
+   "inLanguage": "en",
+   "image": "https://gerris.ai/social-card.png",
+   "author": {
+    "@id": "https://gerris.ai/#chris-abraham"
+   },
+   "publisher": {
+    "@id": "https://gerris.ai/#organization"
+   },
+   "isPartOf": {
+    "@id": "https://gerris.ai/#website"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Bing Webmaster Tools",
+     "sameAs": "https://en.wikipedia.org/wiki/Bing_Webmaster_Tools"
+    },
+    {
+     "@type": "Thing",
+     "name": "Microsoft Bing",
+     "sameAs": "https://en.wikipedia.org/wiki/Microsoft_Bing"
+    },
+    {
+     "@type": "Thing",
+     "name": "Google Search Console",
+     "sameAs": "https://en.wikipedia.org/wiki/Google_Search_Console"
+    }
+   ],
+   "citation": [
+    "https://blogs.bing.com/webmaster/september-2019/Import-sites-from-Search-Console-to-Bing-Webmaster-Tools",
+    "https://blogs.bing.com/webmaster/january-2018/Introducing-Social-Login-for-Bing-Webmaster-Tools",
+    "https://blogs.bing.com/webmaster/september-2023/Announcing-new-options-for-webmasters-to-control-usage-of-their-content-in-Bing-Chat",
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/manage-public-web-access",
+    "https://learn.microsoft.com/en-us/lifecycle/announcements/bing-search-api-retirement",
+    "https://help.openai.com/en/articles/9237897",
+    "https://help.openai.com/en/articles/12627856",
+    "https://www.cnbc.com/2023/05/23/microsoft-says-bing-can-be-default-search-engine-for-chatgpt-users.html",
+    "https://duckduckgo.com/duckduckgo-help-pages/results/sources",
+    "https://www.searchenginejournal.com/bing-adds-geo-to-official-guidelines-expands-ai-abuse-definitions/568442/"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://gerris.ai/guides/bing-webmaster-tools-setup/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does Bing Webmaster Tools cost anything?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Bing Webmaster Tools is free, and so are the Search Console import, sitemap submission, URL Inspection, and the AI Performance report."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the Search Console import bring over my sitemaps?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Bing imports the verified sites and the sitemaps you submitted in Search Console. A sitemap that was only listed in robots.txt and never submitted to Google has to be added in Bing by hand."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why did my imported sites become unverified?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Bing periodically rechecks imported sites against Search Console. If access to that Search Console account is revoked, the sites stop being verified through the import. Rerun the import, and add a meta tag, XML file, or DNS record to the sites you depend on."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Bing still worth it if most of my traffic comes from Google?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Microsoft Copilot answers from the Bing search service, DuckDuckGo sources most of its links from Bing, and ChatGPT search partners with outside search providers. The setup takes minutes and covers answers that Google's tools never report."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://gerris.ai/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://gerris.ai/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Bing Webmaster Tools",
+     "item": "https://gerris.ai/guides/bing-webmaster-tools-setup/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KSHZ35VB"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap hwrap">
+    <a href="/" aria-label="Gerris home"><svg width="34" height="34" viewBox="0 0 100 100" role="img" aria-label="Gerris logo"><circle cx="30" cy="32" r="15" fill="#b0dde3"/><circle cx="66" cy="24" r="11" fill="#1e9cd5"/><circle cx="52" cy="62" r="17" fill="#f3b842"/><path d="M30 32 Q48 12 66 24 M40 46 Q46 58 52 62" stroke="#211f1e" stroke-width="4" fill="none" stroke-linecap="round"/></svg></a>
+    <a class="brand" href="/"><span class="brandname">Gerris AI</span><small>AI search visibility, AEO, GEO, and SEO</small></a>
+    <nav class="site" aria-label="Main">
+      <ul>
+        <li><a href="/services/">Services</a></li>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/blog/">Blog</a></li>
+          <li><a href="/briefing/">The AI Search Briefing</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+        <li><a class="cta" href="https://calendly.com/chrisabraham/30">Book a call</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+    <article class="page">
+      <p class="crumbs"><a href="/">Home</a> &#8250; <a href="/guides/">Guides</a> &#8250; <a href="/guides/bing-webmaster-tools-setup/">Bing Webmaster Tools</a></p>
+      <h1>How do you set up Bing Webmaster Tools for AI search?</h1>
+      <p><strong>Set up Bing Webmaster Tools by importing your sites from Google Search Console, confirming every sitemap came across, giving the important sites a second verification, and turning on IndexNow.</strong> It takes about fifteen minutes for a business that already uses Search Console. The reason to do it for AI search is that Microsoft Copilot answers from the Bing search service, Microsoft made Bing the default search engine in ChatGPT in 2023 and OpenAI still says ChatGPT search partners with outside search providers, and DuckDuckGo sources most of its ordinary links from Bing. A site that Bing hasn't indexed is invisible to all of them.</p>
+
+      <h2>Which AI answers read Bing?</h2>
+      <p>Microsoft's documentation on web search in Copilot says that when web search is on, Copilot "may fetch information from the Bing search service." Copilot turns the prompt into a short query, sends it to Bing, and grounds its answer in the results. Since Microsoft retired the public Bing Search APIs on August 11, 2025, developers who build assistants on Azure get Bing through Grounding with Bing Search, so every one of those assistants reads Bing too.</p>
+      <p>ChatGPT is a mix. OpenAI says ChatGPT search "sometimes partners with other search providers" and also runs its own crawler, OAI-SearchBot. Being indexed by Bing covers the partner side; allowing OAI-SearchBot in robots.txt covers the other. Google's AI Overviews and AI Mode read Google's index, which is why Search Console and Bing Webmaster Tools belong side by side.</p>
+
+      <h2>How do you get into Bing Webmaster Tools?</h2>
+      <p>Sign in at Bing Webmaster Tools with a Microsoft, Google, or Facebook account; Bing has accepted all three since 2018. Use the account you already have open. If the business uses Google Workspace, signing in with that Google account keeps the next step to a single authorization.</p>
+      <p>Before you add anything, check whether someone at the company already set up Bing. An existing dashboard under a former employee's or an old agency's account is common. Ask for access to it rather than creating a second owner nobody tracks.</p>
+
+      <h2>How does the Search Console import work?</h2>
+      <p>Choose to add a site, then pick the import from Google Search Console. Bing sends you to Google to authorize read access, then lists every property that Google account can see, with your role and the number of sitemaps on each. Select the ones you want and confirm.</p>
+      <p>Bing's announcement of the import sets the terms:</p>
+      <ul>
+        <li>Imported sites are verified automatically, with no tag, file, or DNS record.</li>
+        <li>The sitemaps you submitted in Search Console come across with them.</li>
+        <li>You can import up to 100 sites at a time and repeat the import, up to 1,000 sites per account.</li>
+        <li>Data can take up to 48 hours to appear for a newly verified site.</li>
+      </ul>
+      <p>For a business with one site, that is one click. For an agency or a company with a dozen brands, it is the difference between an afternoon of verification files and a few minutes.</p>
+
+      <h2>What should you check after the import?</h2>
+      <p>Work through each imported site in this order:</p>
+      <ol>
+        <li><strong>The site address.</strong> It should match the address your canonical tags use: https, with or without www, exactly as the canonical says. If Search Console only had the other version, add the canonical one by hand.</li>
+        <li><strong>The sitemap list.</strong> Every sitemap should show a status and a URL count. A site that relied on robots.txt for sitemap discovery arrives with an empty list, because Search Console had no submitted sitemap to hand over. Submit it in Bing.</li>
+        <li><strong>Sitemap health.</strong> A sitemap that reads zero URLs after a day points to a redirect on the sitemap address, a blocked fetch, or an index file listing child sitemaps that no longer exist.</li>
+        <li><strong>Duplicates.</strong> Leave one entry per sitemap file. A second copy of a sitemap that is already succeeding adds nothing.</li>
+        <li><strong>URL Inspection.</strong> Inspect the homepage and your most important service page. The live test tells you whether Bing can fetch the current page; if the page loads in your browser but the live test fails, look at the firewall or bot protection, which can turn Bingbot away even when robots.txt allows it.</li>
+      </ol>
+
+      <h2>Why add a second verification?</h2>
+      <p>Imported verification lasts only as long as the link to Search Console. Bing says it periodically validates imported sites against Search Console, and if access to that account is revoked, the sites are no longer validated through it. A changed password, a removed user, or an expired authorization can turn every imported site unverified at the same time.</p>
+      <p>For every site you depend on, add one manual method as a second anchor:</p>
+      <ul>
+        <li><strong>XML file:</strong> the BingSiteAuth.xml file Bing gives you, uploaded to the site root.</li>
+        <li><strong>Meta tag:</strong> the msvalidate.01 tag Bing gives you, in the homepage head.</li>
+        <li><strong>DNS:</strong> the CNAME record Bing gives you, at your DNS host.</li>
+      </ul>
+      <p>If a batch of sites ever drops to unverified overnight, rerun the import first. That restores everything still in Search Console, and the manual methods cover the rest.</p>
+
+      <h2>Where does IndexNow fit?</h2>
+      <p>The sitemap tells Bing what exists. IndexNow tells Bing, and every engine that shares its submissions, the moment a page is added, changed, or deleted, so a corrected fact reaches the answer sooner. The <a href="/guides/what-is-indexnow/">IndexNow guide</a> covers the key, the key file, the request format, and the response codes. The short version for this setup: publish the key file, turn on IndexNow in your CMS, CDN, or deploy, then edit one page and confirm the URL appears on the IndexNow page in Bing Webmaster Tools within the hour.</p>
+
+      <h2>Which settings quietly block AI answers?</h2>
+      <p>Two meta tags carry special meaning at Bing. In September 2023 Bing said content tagged NOARCHIVE will not be included in its chat answers, and content tagged NOCACHE may be included with only the URL, title, and snippet. Search Engine Journal reported in February 2026 that Bing's rewritten webmaster guidelines apply the same rules to Copilot responses and grounding results. Many templates carry a leftover noarchive tag from an old caching concern. Remove it from every page you want cited.</p>
+      <p>Then check robots.txt for Bingbot and OAI-SearchBot, and look for a blanket rule in your firewall that challenges crawlers it doesn't recognize.</p>
+
+      <h2>What will Bing tell you once you're in?</h2>
+      <p>The <a href="/guides/bing-ai-performance-report/">AI Performance report</a> counts how often Copilot and Bing's AI summaries cite your pages, with sampled grounding queries. Bing Webmaster Tools also reports crawl errors, index coverage, and its own recommendations, which flag problems Google tolerates. Read it beside <a href="/guides/search-console-for-ai-search/">Search Console</a>: Google for its demand and clicks, Bing for its citations.</p>
+
+      <h2>The checklist</h2>
+      <ol>
+        <li>Sign in to Bing Webmaster Tools with the account you already use.</li>
+        <li>Import every property from Search Console.</li>
+        <li>Confirm each site address matches its canonical.</li>
+        <li>Confirm every sitemap is listed and reading URLs; submit the missing ones.</li>
+        <li>Add a second verification to each important site.</li>
+        <li>Turn on IndexNow and watch one change arrive.</li>
+        <li>Inspect the homepage and a key service page with the live test.</li>
+        <li>Remove stray noarchive tags and check robots.txt and the firewall.</li>
+        <li>Read AI Performance after 48 hours.</li>
+      </ol>
+
+      <section class="faq">
+        <h2>Frequently asked questions</h2>
+        <h3>Does Bing Webmaster Tools cost anything?</h3>
+        <p>No. Bing Webmaster Tools is free, and so are the Search Console import, sitemap submission, URL Inspection, and the AI Performance report.</p>
+        <h3>Does the Search Console import bring over my sitemaps?</h3>
+        <p>Yes. Bing imports the verified sites and the sitemaps you submitted in Search Console. A sitemap that was only listed in robots.txt and never submitted to Google has to be added in Bing by hand.</p>
+        <h3>Why did my imported sites become unverified?</h3>
+        <p>Bing periodically rechecks imported sites against Search Console. If access to that Search Console account is revoked, the sites stop being verified through the import. Rerun the import, and add a meta tag, XML file, or DNS record to the sites you depend on.</p>
+        <h3>Is Bing still worth it if most of my traffic comes from Google?</h3>
+        <p>Yes. Microsoft Copilot answers from the Bing search service, DuckDuckGo sources most of its links from Bing, and ChatGPT search partners with outside search providers. The setup takes minutes and covers answers that Google's tools never report.</p>
+      </section>
+
+      <p><strong>Read next:</strong> <a href="/guides/what-is-indexnow/">What is IndexNow, and does it help AI search?</a>, <a href="/guides/bing-ai-performance-report/">How do you read Bing's AI Performance report?</a>, and <a href="/guides/which-ai-crawlers-should-you-allow/">Which AI crawlers should you allow?</a></p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li><a href="https://blogs.bing.com/webmaster/september-2019/Import-sites-from-Search-Console-to-Bing-Webmaster-Tools">Bing Webmaster Blog: Import sites from Search Console to Bing Webmaster Tools (2019)</a></li>
+        <li><a href="https://blogs.bing.com/webmaster/january-2018/Introducing-Social-Login-for-Bing-Webmaster-Tools">Bing Webmaster Blog: Introducing Social Login for Bing Webmaster Tools (2018)</a></li>
+        <li><a href="https://blogs.bing.com/webmaster/september-2023/Announcing-new-options-for-webmasters-to-control-usage-of-their-content-in-Bing-Chat">Bing Webmaster Blog: New options to control usage of content in Bing Chat (September 22, 2023)</a></li>
+        <li><a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/manage-public-web-access">Microsoft Learn: Web search in Microsoft Copilot and Copilot Chat</a></li>
+        <li><a href="https://learn.microsoft.com/en-us/lifecycle/announcements/bing-search-api-retirement">Microsoft Learn: Bing Search API retirement</a></li>
+        <li><a href="https://help.openai.com/en/articles/9237897">OpenAI Help Center: Searching the web with ChatGPT</a></li>
+        <li><a href="https://help.openai.com/en/articles/12627856">OpenAI Help Center: Publishers and developers FAQ</a></li>
+        <li><a href="https://www.cnbc.com/2023/05/23/microsoft-says-bing-can-be-default-search-engine-for-chatgpt-users.html">CNBC: Microsoft says Bing can be default search engine for ChatGPT users (May 23, 2023)</a></li>
+        <li><a href="https://duckduckgo.com/duckduckgo-help-pages/results/sources">DuckDuckGo Help Pages: Where do DuckDuckGo search results come from?</a></li>
+        <li><a href="https://www.searchenginejournal.com/bing-adds-geo-to-official-guidelines-expands-ai-abuse-definitions/568442/">Search Engine Journal: Bing adds GEO to official guidelines (February 27, 2026)</a></li>
+      </ul>
+    </article>
+  </div>
+  <div class="cta-band">
+    <div class="wrap">
+      <h2>Ask an AI engine about your business.</h2>
+      <p>Then book the call and tell us what it said. Fixing that answer is the work.</p>
+      <p><a class="btn primary" href="https://calendly.com/chrisabraham/30">Book a 30-minute call</a></p>
+    </div>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>Gerris AI</h3>
+        <ul>
+          <li><a href="/services/">Services</a></li>
+          <li><a href="/guides/">Guides</a></li>
+        <li><a href="/blog/">Blog</a></li>
+          <li><a href="/about/">About Chris Abraham</a></li>
+          <li><a href="/llms.txt">llms.txt</a></li>
+          <li><a href="/sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:chris@gerris.ai">chris@gerris.ai</a></li>
+          <li><a href="tel:+12023525051">+1 202-352-5051</a></li>
+          <li><a href="https://calendly.com/chrisabraham/30">Book a call</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Elsewhere</h3>
+        <ul>
+          <li><a href="https://gerriscorp.com/">gerriscorp.com</a></li>
+          <li><a href="https://christopherabraham.com/">christopherabraham.com</a></li>
+          <li><a href="https://gerris.io/">gerris.io</a></li>
+          <li><a href="https://chrisabraham.net/">chrisabraham.net</a></li>
+          <li><a href="https://chrisabraham.com/">chrisabraham.com</a></li>
+          <li><a href="https://thechrisabrahamshow.com/">thechrisabrahamshow.com</a></li>
+          <li><a href="https://objectivedailynews.com/">objectivedailynews.com</a></li>
+          <li><a href="https://chrisabraham.net/">chrisabraham.net, the weblog</a></li>
+          <li><a href="https://chrisabraham.com/">chrisabraham.com</a></li>
+          <li><a href="https://thechrisabrahamshow.com/">The Chris Abraham Show</a></li>
+          <li><a href="https://www.linkedin.com/in/chrisabraham">LinkedIn</a></li>
+          <li><a href="https://github.com/chrisabraham">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">&#169; 2026 Gerris Corp, Arlington, Virginia. Gerris is led by Chris Abraham. This site is a static build on GitHub Pages: no database, no plugin stack, nothing between the page and the reader.</p>
+  </div>
+  <div class="wrap">
+    <div class="ml-embedded" data-form="ElPrLi"></div>
+  </div>
+</footer>
+<!-- MailerLite Universal -->
+<script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2863978');
+</script>
+<!-- End MailerLite Universal -->
+</body>
+</html>

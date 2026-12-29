@@ -1303,6 +1303,98 @@ Read next: How do you read Bing's AI Performance report? (/guides/bing-ai-perfor
 
 ---
 
+# Guide: How do you set up Bing Webmaster Tools for AI search?: https://gerris.ai/guides/bing-webmaster-tools-setup/
+
+Set up Bing Webmaster Tools by importing your sites from Google Search Console, confirming every sitemap came across, giving the important sites a second verification, and turning on IndexNow. It takes about fifteen minutes for a business that already uses Search Console. The reason to do it for AI search is that Microsoft Copilot answers from the Bing search service, Microsoft made Bing the default search engine in ChatGPT in 2023 and OpenAI still says ChatGPT search partners with outside search providers, and DuckDuckGo sources most of its ordinary links from Bing. A site that Bing hasn't indexed is invisible to all of them.
+
+## Which AI answers read Bing?
+
+Microsoft's documentation on web search in Copilot says that when web search is on, Copilot "may fetch information from the Bing search service." Copilot turns the prompt into a short query, sends it to Bing, and grounds its answer in the results. Since Microsoft retired the public Bing Search APIs on August 11, 2025, developers who build assistants on Azure get Bing through Grounding with Bing Search, so every one of those assistants reads Bing too.
+ChatGPT is a mix. OpenAI says ChatGPT search "sometimes partners with other search providers" and also runs its own crawler, OAI-SearchBot. Being indexed by Bing covers the partner side; allowing OAI-SearchBot in robots.txt covers the other. Google's AI Overviews and AI Mode read Google's index, which is why Search Console and Bing Webmaster Tools belong side by side.
+
+## How do you get into Bing Webmaster Tools?
+
+Sign in at Bing Webmaster Tools with a Microsoft, Google, or Facebook account; Bing has accepted all three since 2018. Use the account you already have open. If the business uses Google Workspace, signing in with that Google account keeps the next step to a single authorization.
+Before you add anything, check whether someone at the company already set up Bing. An existing dashboard under a former employee's or an old agency's account is common. Ask for access to it rather than creating a second owner nobody tracks.
+
+## How does the Search Console import work?
+
+Choose to add a site, then pick the import from Google Search Console. Bing sends you to Google to authorize read access, then lists every property that Google account can see, with your role and the number of sitemaps on each. Select the ones you want and confirm.
+Bing's announcement of the import sets the terms:
+
+- Imported sites are verified automatically, with no tag, file, or DNS record.
+- The sitemaps you submitted in Search Console come across with them.
+- You can import up to 100 sites at a time and repeat the import, up to 1,000 sites per account.
+- Data can take up to 48 hours to appear for a newly verified site.
+
+For a business with one site, that is one click. For an agency or a company with a dozen brands, it is the difference between an afternoon of verification files and a few minutes.
+
+## What should you check after the import?
+
+Work through each imported site in this order:
+
+- The site address. It should match the address your canonical tags use: https, with or without www, exactly as the canonical says. If Search Console only had the other version, add the canonical one by hand.
+- The sitemap list. Every sitemap should show a status and a URL count. A site that relied on robots.txt for sitemap discovery arrives with an empty list, because Search Console had no submitted sitemap to hand over. Submit it in Bing.
+- Sitemap health. A sitemap that reads zero URLs after a day points to a redirect on the sitemap address, a blocked fetch, or an index file listing child sitemaps that no longer exist.
+- Duplicates. Leave one entry per sitemap file. A second copy of a sitemap that is already succeeding adds nothing.
+- URL Inspection. Inspect the homepage and your most important service page. The live test tells you whether Bing can fetch the current page; if the page loads in your browser but the live test fails, look at the firewall or bot protection, which can turn Bingbot away even when robots.txt allows it.
+
+## Why add a second verification?
+
+Imported verification lasts only as long as the link to Search Console. Bing says it periodically validates imported sites against Search Console, and if access to that account is revoked, the sites are no longer validated through it. A changed password, a removed user, or an expired authorization can turn every imported site unverified at the same time.
+For every site you depend on, add one manual method as a second anchor:
+
+- XML file: the BingSiteAuth.xml file Bing gives you, uploaded to the site root.
+- Meta tag: the msvalidate.01 tag Bing gives you, in the homepage head.
+- DNS: the CNAME record Bing gives you, at your DNS host.
+
+If a batch of sites ever drops to unverified overnight, rerun the import first. That restores everything still in Search Console, and the manual methods cover the rest.
+
+## Where does IndexNow fit?
+
+The sitemap tells Bing what exists. IndexNow tells Bing, and every engine that shares its submissions, the moment a page is added, changed, or deleted, so a corrected fact reaches the answer sooner. The IndexNow guide (/guides/what-is-indexnow/) covers the key, the key file, the request format, and the response codes. The short version for this setup: publish the key file, turn on IndexNow in your CMS, CDN, or deploy, then edit one page and confirm the URL appears on the IndexNow page in Bing Webmaster Tools within the hour.
+
+## Which settings quietly block AI answers?
+
+Two meta tags carry special meaning at Bing. In September 2023 Bing said content tagged NOARCHIVE will not be included in its chat answers, and content tagged NOCACHE may be included with only the URL, title, and snippet. Search Engine Journal reported in February 2026 that Bing's rewritten webmaster guidelines apply the same rules to Copilot responses and grounding results. Many templates carry a leftover noarchive tag from an old caching concern. Remove it from every page you want cited.
+Then check robots.txt for Bingbot and OAI-SearchBot, and look for a blanket rule in your firewall that challenges crawlers it doesn't recognize.
+
+## What will Bing tell you once you're in?
+
+The AI Performance report (/guides/bing-ai-performance-report/) counts how often Copilot and Bing's AI summaries cite your pages, with sampled grounding queries. Bing Webmaster Tools also reports crawl errors, index coverage, and its own recommendations, which flag problems Google tolerates. Read it beside Search Console (/guides/search-console-for-ai-search/): Google for its demand and clicks, Bing for its citations.
+
+## The checklist
+
+- Sign in to Bing Webmaster Tools with the account you already use.
+- Import every property from Search Console.
+- Confirm each site address matches its canonical.
+- Confirm every sitemap is listed and reading URLs; submit the missing ones.
+- Add a second verification to each important site.
+- Turn on IndexNow and watch one change arrive.
+- Inspect the homepage and a key service page with the live test.
+- Remove stray noarchive tags and check robots.txt and the firewall.
+- Read AI Performance after 48 hours.
+
+## Frequently asked questions
+
+### Does Bing Webmaster Tools cost anything?
+
+No. Bing Webmaster Tools is free, and so are the Search Console import, sitemap submission, URL Inspection, and the AI Performance report.
+
+### Does the Search Console import bring over my sitemaps?
+
+Yes. Bing imports the verified sites and the sitemaps you submitted in Search Console. A sitemap that was only listed in robots.txt and never submitted to Google has to be added in Bing by hand.
+
+### Why did my imported sites become unverified?
+
+Bing periodically rechecks imported sites against Search Console. If access to that Search Console account is revoked, the sites stop being verified through the import. Rerun the import, and add a meta tag, XML file, or DNS record to the sites you depend on.
+
+### Is Bing still worth it if most of my traffic comes from Google?
+
+Yes. Microsoft Copilot answers from the Bing search service, DuckDuckGo sources most of its links from Bing, and ChatGPT search partners with outside search providers. The setup takes minutes and covers answers that Google's tools never report.
+
+---
+
 # Guide: How do AI agents use a business website?: https://gerris.ai/guides/how-ai-agents-use-websites/
 
 An AI agent uses a business website the way a person does, on a person's behalf: it opens the pages in a real browser, reads them, clicks, fills in forms, and reports back or finishes the task. OpenAI introduced ChatGPT agent on July 17, 2025, with a visual browser, a text-based browser, and a terminal. Anthropic's hosted browsers announce themselves with a Claude-Agent token. For a business, the agent is the buyer's errand runner. It arrives with a job to do, such as finding a plumber who can come Thursday or booking a consultation, and it either finishes that job on your site or moves on to a competitor's.
