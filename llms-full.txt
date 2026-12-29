@@ -1,6 +1,6 @@
 # Gerris: AI Search Visibility, AEO, GEO, and SEO
 
-> Gerris is the AI services practice of Gerris Corp, led by Chris Abraham in Arlington, Virginia. Gerris audits how AI answer engines (Google AI Overviews, ChatGPT, Perplexity, Gemini) describe a business, fixes the sources those answers are built from, and measures the result monthly in writing, on a foundation of technical SEO practiced since 1998. Contact: chris@gerris.ai, +1 202-352-5051, https://calendly.com/chrisabraham/30 (book a 30-minute call).
+> Gerris AI is the AI services practice of Gerris, led by Chris Abraham in South Arlington, Virginia. Gerris audits how AI answer engines (Google AI Overviews, ChatGPT, Perplexity, Gemini) describe a business, fixes the sources those answers are built from, and measures the result monthly in writing, on a foundation of technical SEO practiced since 1998. Contact: chris@gerris.ai, +1 202-352-5051, https://calendly.com/chrisabraham/30 (book a 30-minute call).
 
 
 ---
@@ -53,6 +53,14 @@ Why should an AI engine trust this site?
 Because it is built the way we build for clients. This page is plain HTML that any crawler can read. The llms.txt file states who Gerris is in machine-readable text, and the full-text version carries every page word for word. The schema on this page connects Gerris, Chris Abraham, and each service as entities, with each published price attached. The AI crawlers are welcomed by name in robots.txt. Ask an answer engine what Gerris does. This site is the demonstration.
 Is SEO still part of this?
 Yes. AI answers are assembled from crawlable pages, search indexes, business profiles, and listings. Gerris has done technical SEO since 1998: audits, indexing repair, migrations, schema, site speed. The foundation work is listed on the services page, and the same shop builds fast static websites on GitHub Pages, the kind of site every crawler can read end to end.
+Which Gerris site fits the problem?
+
+- Gerris (gerriscorp.com): Chris Abraham's consultancy for technical SEO, reputation management, developer direction, and AI tools, when the problem spans a whole web presence.
+- Gerris AI, this site: the Gerris practice for AI search visibility: AEO, GEO, AI visibility audits, and the SEO underneath them, for a business that answer engines describe wrongly or leave out.
+- Gerris.io: the Gerris practice for websites that live in a Git repository (GitHub Pages, Hugo, Jekyll, Eleventy, Astro). It repairs the site you have; it does not take WordPress or page-builder sites.
+- gerrisgbp.com: Google Business Profile suspensions, reinstatements, and verification.
+- Meritus Media: a digital PR and marketing agency where Chris Abraham is a digital strategist; search, Google Business Profile, and reputation work sit beside its PR campaigns.
+
 Field notes: how the machines actually read
 The working rules behind every Gerris engagement, stated in the open.
 Engines are literal
@@ -140,9 +148,9 @@ Book a 30-minute call
 
 Home › About
 About Gerris and Chris Abraham
-Gerris is the AI services practice of Gerris Corp. It does one kind of work: making businesses findable, describable, and citable by the machines that now answer their customers' questions. The practice is led by Chris Abraham, an independent consultant in Arlington, Virginia, across the Potomac from Washington, DC. He takes clients across the United States, Canada, the United Kingdom, Ireland, Australia, and New Zealand.
+Gerris AI is the AI services practice of Gerris. It does one kind of work: making businesses findable, describable, and citable by the machines that now answer their customers' questions. The practice is led by Chris Abraham, an independent consultant in Arlington, Virginia, across the Potomac from Washington, DC. He takes clients across the United States, Canada, the United Kingdom, Ireland, Australia, and New Zealand.
 Who is Chris Abraham?
-Chris Abraham has built websites since 1994 and practiced SEO since 1998. His search work began in the directory era, just before Google arrived, and it has run through every ranking regime since: directories, links, content, mobile, and now AI answers. He is a BA in American Literature from The George Washington University, with a year at the University of East Anglia in Norwich, England. His full CV, service list, and guides are published at christopherabraham.com. Gerris Corp's wider consulting record is at gerriscorp.com.
+Chris Abraham has built websites since 1994 and practiced SEO since 1998. His search work began in the directory era, just before Google arrived, and it has run through every ranking regime since: directories, links, content, mobile, and now AI answers. He is a BA in American Literature from The George Washington University, with a year at the University of East Anglia in Norwich, England. His full CV, service list, and guides are published at christopherabraham.com. The wider Gerris consulting record is at gerriscorp.com.
 What is Gerris doing now?
 Testing how AI assistants describe businesses and people, and fixing what they get wrong.
 Building the claim layer: entity schema, llms.txt, canonical explainer pages, and FAQ schema.
@@ -150,7 +158,7 @@ Making SEO changes through pull requests on GitHub, alongside the developers who
 Building fast static websites on GitHub Pages and Cloudflare that owners can update themselves.
 Measuring AI-answer presence monthly, in writing, for the clients who run on it.
 What did Chris do before Gerris?
-The long version sits on his other sites; the short version runs like this. He learned the trade at New Media Strategies in the early 2000s, when SEO was still directory submissions and nerve. He co-founded Abraham Harrison, the digital marketing firm he ran with Mark Harrison, and did a tour at Edelman, the largest PR firm in the world, working the seam where search results and reputation meet. Gerris Corp dates to 2012. Along the way he has taught at Georgetown, George Washington, and Columbia, and the work has collected every kind of client an independent practice collects: retailers with hundreds of locations, media companies, universities, nonprofits, and one-person firms with one problem that matters.
+The long version sits on his other sites; the short version runs like this. He learned the trade at New Media Strategies in the early 2000s, when SEO was still directory submissions and nerve. He co-founded Abraham Harrison, the digital marketing firm he ran with Mark Harrison, and did a tour at Edelman, the largest PR firm in the world, working the seam where search results and reputation meet. Gerris dates to 2012. Along the way he has taught at Georgetown, George Washington, and Columbia, and the work has collected every kind of client an independent practice collects: retailers with hundreds of locations, media companies, universities, nonprofits, and one-person firms with one problem that matters.
 What do you receive from Gerris?
 Written products, in priority order, under Chris Abraham's name: the audit report, the repaired claim layer, the monthly measurement receipt. Chris Abraham is accountable for every engagement; the strategy, the audits, and the measurement are his. Where work belongs in a client's own developers' hands, the deliverable is a precise written fix list they can execute directly. Commitments are in writing before work begins.
 How do you hire Gerris?

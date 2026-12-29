@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://gerris.ai/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://gerris.ai/services/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   
@@ -19,7 +19,7 @@
   </url>
   <url>
     <loc>https://gerris.ai/services/github-pages-websites/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://gerris.ai/about/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -36,14 +36,14 @@
   </url>
   <url>
     <loc>https://gerris.ai/about/cv/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://gerris.ai/chris-abraham.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/guides/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -51,7 +51,7 @@
   </url>
   <url>
     <loc>https://gerris.ai/guides/what-is-answer-engine-optimization/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   
@@ -59,7 +59,7 @@
   </url>
   <url>
     <loc>https://gerris.ai/guides/what-is-generative-engine-optimization/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   
@@ -67,7 +67,7 @@
   </url>
   <url>
     <loc>https://gerris.ai/guides/how-ai-answers-choose-businesses/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://gerris.ai/briefing/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   
@@ -83,7 +83,7 @@
   </url>
   <url>
     <loc>https://gerris.ai/briefing/2026-11-07/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   
@@ -91,7 +91,7 @@
   </url>
   <url>
     <loc>https://gerris.ai/blog/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   
@@ -99,7 +99,7 @@
   </url>
   <url>
     <loc>https://gerris.ai/blog/the-machines-found-new-math/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   
@@ -107,7 +107,7 @@
   </url>
   <url>
     <loc>https://gerris.ai/blog/why-gerris-is-called-gerris/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   
@@ -115,7 +115,7 @@
   </url>
   <url>
     <loc>https://gerris.ai/blog/happy-holidays/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   
@@ -124,7 +124,7 @@
   </url>
   <url>
     <loc>https://gerris.ai/blog/write-like-they-search/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   
@@ -132,7 +132,7 @@
   </url>
   <url>
     <loc>https://gerris.ai/blog/how-ai-engines-read-your-business/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   
@@ -140,261 +140,261 @@
   </url>
   <url>
     <loc>https://gerris.ai/guides/ai-search-glossary/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/guides/bing-ai-performance-report/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/guides/jekyll-or-plain-html/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
-  <url><loc>https://gerris.ai/guides/why-chatgpt-doesnt-recommend-your-business/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://gerris.ai/guides/how-to-measure-ai-search-visibility/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://gerris.ai/guides/technical-seo-for-ai-search/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://gerris.ai/guides/how-to-write-content-for-ai-citations/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://gerris.ai/guides/entity-seo-for-ai-search/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://gerris.ai/guides/aeo-geo-audit-checklist/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gerris.ai/guides/why-chatgpt-doesnt-recommend-your-business/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gerris.ai/guides/how-to-measure-ai-search-visibility/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gerris.ai/guides/technical-seo-for-ai-search/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gerris.ai/guides/how-to-write-content-for-ai-citations/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gerris.ai/guides/entity-seo-for-ai-search/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gerris.ai/guides/aeo-geo-audit-checklist/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url>
     <loc>https://gerris.ai/guides/why-is-my-website-not-indexed/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/guides/why-are-pages-in-my-sitemap-not-indexed/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/guides/what-is-llms-txt/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/guides/schema-markup-for-ai-search/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/guides/which-ai-crawlers-should-you-allow/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/guides/the-three-switches/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/guides/dont-spook-google/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/guides/dont-spook-google/card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/guides/search-generative-ai-setting/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/guides/how-to-update-an-ai-optimized-website/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/guides/what-is-query-fan-out/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/guides/how-do-reviews-affect-ai-answers/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/guides/how-to-fix-wrong-information-in-ai-answers/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/guides/google-ai-overviews-sources/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/guides/google-business-profile-ai-answers/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/guides/ai-referral-traffic-ga4/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/guides/what-is-indexnow/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/guides/how-ai-agents-use-websites/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/guides/search-console-for-ai-search/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/guides/how-to-build-programmatic-pages-without-a-flood/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/guides/how-to-audit-a-website-for-duplicate-pages/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/guides/how-to-make-imported-products-different/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
 <url>
     <loc>https://gerris.ai/guides/search-generative-ai-include-or-exclude/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
 <url>
     <loc>https://gerris.ai/guides/knowledge-panels-are-an-ai-source/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
 <url>
     <loc>https://gerris.ai/guides/sentiment-in-ai-answers/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
 <url>
     <loc>https://gerris.ai/guides/after-the-holidays-check-what-ai-answers-say-about-you/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
 <url>
     <loc>https://gerris.ai/guides/seasonal-businesses-in-ai-search/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/case-studies/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/case-studies/theatre-ticketing-page-optimization/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/case-studies/foundation-repair-ai-baseline/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gerris.ai/sitemap/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://gerris.ai/guides/the-seo-guide/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://gerris.ai/guides/the-geo-guide/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://gerris.ai/guides/the-aeo-guide/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://gerris.ai/guides/the-llmo-guide/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

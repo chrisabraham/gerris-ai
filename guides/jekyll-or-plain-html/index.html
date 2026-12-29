@@ -43,144 +43,144 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "TechArticle",
-   "@id": "https://gerris.ai/guides/jekyll-or-plain-html/#article",
-   "headline": "GitHub Pages with Jekyll or plain HTML: which should you choose?",
-   "description": "Jekyll or plain HTML on GitHub Pages, compared across six working sites: what each does well, where they differ, and how the choice gets made.",
-   "url": "https://gerris.ai/guides/jekyll-or-plain-html/",
-   "mainEntityOfPage": "https://gerris.ai/guides/jekyll-or-plain-html/",
-   "datePublished": "2026-11-19",
-   "dateModified": "2026-11-19",
-   "inLanguage": "en",
-   "image": "https://gerris.ai/social-card.png",
-   "author": {
-    "@id": "https://gerris.ai/#chris-abraham"
-   },
-   "publisher": {
-    "@id": "https://gerris.ai/#organization"
-   },
-   "about": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@type": "Thing",
-     "name": "GitHub Pages",
-     "sameAs": "https://en.wikipedia.org/wiki/GitHub#GitHub_Pages"
+      "@type": "TechArticle",
+      "@id": "https://gerris.ai/guides/jekyll-or-plain-html/#article",
+      "headline": "GitHub Pages with Jekyll or plain HTML: which should you choose?",
+      "description": "Jekyll or plain HTML on GitHub Pages, compared across six working sites: what each does well, where they differ, and how the choice gets made.",
+      "url": "https://gerris.ai/guides/jekyll-or-plain-html/",
+      "mainEntityOfPage": "https://gerris.ai/guides/jekyll-or-plain-html/",
+      "datePublished": "2026-11-19",
+      "dateModified": "2026-11-19",
+      "inLanguage": "en",
+      "image": "https://gerris.ai/social-card.png",
+      "author": {
+        "@id": "https://christopherabraham.com/#person"
+      },
+      "publisher": {
+        "@id": "https://gerris.ai/#organization"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "GitHub Pages",
+          "sameAs": "https://en.wikipedia.org/wiki/GitHub#GitHub_Pages"
+        },
+        {
+          "@type": "Thing",
+          "name": "Jekyll",
+          "sameAs": "https://en.wikipedia.org/wiki/Jekyll_(software)"
+        }
+      ],
+      "mentions": [
+        {
+          "@type": "WebSite",
+          "name": "Hill Mole",
+          "url": "https://hillmole.com/"
+        },
+        {
+          "@type": "WebSite",
+          "name": "The Chris Abraham Show",
+          "url": "https://thechrisabrahamshow.com/"
+        },
+        {
+          "@type": "WebSite",
+          "name": "Christopher Abraham",
+          "url": "https://christopherabraham.com/"
+        },
+        {
+          "@type": "WebSite",
+          "name": "Gerris",
+          "url": "https://gerriscorp.com/"
+        },
+        {
+          "@type": "WebSite",
+          "name": "Chris Abraham weblog",
+          "url": "https://chrisabraham.net/"
+        }
+      ],
+      "citation": [
+        "https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/about-github-pages-and-jekyll",
+        "https://github.blog/news-insights/the-library/bypassing-jekyll-on-github-pages/",
+        "https://pages.github.com/versions.json",
+        "https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages",
+        "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+        "https://jekyllrb.com/docs/configuration/front-matter-defaults/",
+        "https://jekyllrb.com/docs/liquid/"
+      ]
     },
     {
-     "@type": "Thing",
-     "name": "Jekyll",
-     "sameAs": "https://en.wikipedia.org/wiki/Jekyll_(software)"
+      "@type": "FAQPage",
+      "@id": "https://gerris.ai/guides/jekyll-or-plain-html/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does GitHub Pages use Jekyll by default?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, for a site published from a branch. GitHub runs its own Jekyll build on the repository unless a file named .nojekyll sits in the root, or the site is published through a custom GitHub Actions workflow."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a .nojekyll file do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It tells GitHub Pages to skip Jekyll and publish the files exactly as they are. GitHub added it in 2009 for sites whose files or folders start with an underscore, which Jekyll treats as its own and does not copy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What skills does each approach take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Jekyll takes Markdown and YAML front matter for the pages, with the layouts written once in Liquid and reused. Plain HTML takes HTML itself, page by page, or a build script you write and maintain. Gerris runs one Jekyll site and five plain HTML sites, all built and kept by Chris, and the working skills are the same in both: writing clean text files, keeping titles and descriptions honest, and checking the output before it publishes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which is better for SEO, Jekyll or plain HTML?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Neither, by itself. Both publish finished HTML that every crawler reads. What decides search and AI visibility is what the build puts in the pages: titles, descriptions, schema, sitemaps, and what it refuses to publish."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I run an online store on GitHub Pages?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. GitHub's terms say Pages is not intended or allowed for running an online business or an e-commerce site, or for sending passwords or card numbers. Brochure sites, guides, portfolios, and archives fit; checkouts belong on a platform built for them."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://gerris.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://gerris.ai/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Jekyll or plain HTML",
+          "item": "https://gerris.ai/guides/jekyll-or-plain-html/"
+        }
+      ]
     }
-   ],
-   "mentions": [
-    {
-     "@type": "WebSite",
-     "name": "Hill Mole",
-     "url": "https://hillmole.com/"
-    },
-    {
-     "@type": "WebSite",
-     "name": "The Chris Abraham Show",
-     "url": "https://thechrisabrahamshow.com/"
-    },
-    {
-     "@type": "WebSite",
-     "name": "Christopher Abraham",
-     "url": "https://christopherabraham.com/"
-    },
-    {
-     "@type": "WebSite",
-     "name": "Gerris Corp",
-     "url": "https://gerriscorp.com/"
-    },
-    {
-     "@type": "WebSite",
-     "name": "Chris Abraham weblog",
-     "url": "https://chrisabraham.net/"
-    }
-   ],
-   "citation": [
-    "https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/about-github-pages-and-jekyll",
-    "https://github.blog/news-insights/the-library/bypassing-jekyll-on-github-pages/",
-    "https://pages.github.com/versions.json",
-    "https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages",
-    "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
-    "https://jekyllrb.com/docs/configuration/front-matter-defaults/",
-    "https://jekyllrb.com/docs/liquid/"
-   ]
-  },
-  {
-   "@type": "FAQPage",
-   "@id": "https://gerris.ai/guides/jekyll-or-plain-html/#faq",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "Does GitHub Pages use Jekyll by default?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes, for a site published from a branch. GitHub runs its own Jekyll build on the repository unless a file named .nojekyll sits in the root, or the site is published through a custom GitHub Actions workflow."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What does a .nojekyll file do?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "It tells GitHub Pages to skip Jekyll and publish the files exactly as they are. GitHub added it in 2009 for sites whose files or folders start with an underscore, which Jekyll treats as its own and does not copy."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What skills does each approach take?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Jekyll takes Markdown and YAML front matter for the pages, with the layouts written once in Liquid and reused. Plain HTML takes HTML itself, page by page, or a build script you write and maintain. Gerris runs one Jekyll site and five plain HTML sites, all built and kept by Chris, and the working skills are the same in both: writing clean text files, keeping titles and descriptions honest, and checking the output before it publishes."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Which is better for SEO, Jekyll or plain HTML?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Neither, by itself. Both publish finished HTML that every crawler reads. What decides search and AI visibility is what the build puts in the pages: titles, descriptions, schema, sitemaps, and what it refuses to publish."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Can I run an online store on GitHub Pages?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. GitHub's terms say Pages is not intended or allowed for running an online business or an e-commerce site, or for sending passwords or card numbers. Brochure sites, guides, portfolios, and archives fit; checkouts belong on a platform built for them."
-     }
-    }
-   ]
-  },
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
-    {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Home",
-     "item": "https://gerris.ai/"
-    },
-    {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Guides",
-     "item": "https://gerris.ai/guides/"
-    },
-    {
-     "@type": "ListItem",
-     "position": 3,
-     "name": "Jekyll or plain HTML",
-     "item": "https://gerris.ai/guides/jekyll-or-plain-html/"
-    }
-   ]
-  }
- ]
+  ]
 }
 </script>
   <link rel="alternate" type="application/rss+xml" title="Gerris AI — Guides and Blog RSS" href="https://gerris.ai/feed.xml">
@@ -326,7 +326,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </ul>
       </div>
     </div>
-    <p class="fine">&#169; 2026 Gerris Corp, Arlington, Virginia. Gerris is led by Chris Abraham. This site is a static build on GitHub Pages: no database, no plugin stack, nothing between the page and the reader.</p>
+    <p class="fine">&#169; 2026 Gerris Corp, South Arlington, Virginia. Gerris is led by Chris Abraham. This site is a static build on GitHub Pages: no database, no plugin stack, nothing between the page and the reader.</p>
   </div>
   <div class="wrap">
     <div class="ml-embedded" data-form="ElPrLi"></div>

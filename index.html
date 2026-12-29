@@ -49,15 +49,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     {
       "@type": "Organization",
       "@id": "https://gerris.ai/#organization",
-      "name": "Gerris",
-      "legalName": "Gerris Corp",
+      "name": "Gerris AI",
       "url": "https://gerris.ai/",
       "logo": "https://gerris.ai/logo.png",
       "email": "chris@gerris.ai",
       "telephone": "+1-202-352-5051",
-      "description": "Gerris is the AI services practice of Gerris Corp: answer engine optimization (AEO), generative engine optimization (GEO), AI visibility audits, and search engine optimization (SEO), led by Chris Abraham in Arlington, Virginia.",
-      "founder": { "@id": "https://gerris.ai/#chris-abraham" },
-      "address": { "@type": "PostalAddress", "addressLocality": "Arlington", "addressRegion": "VA", "addressCountry": "US" },
+      "description": "Gerris AI is the AI services practice of Gerris: answer engine optimization (AEO), generative engine optimization (GEO), AI visibility audits, and search engine optimization (SEO), led by Chris Abraham in South Arlington, Virginia.",
+      "founder": {
+        "@id": "https://christopherabraham.com/#person"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Arlington",
+        "addressRegion": "VA",
+        "addressCountry": "US"
+      },
       "sameAs": [
         "https://gerriscorp.com/",
         "https://christopherabraham.com/",
@@ -69,23 +75,65 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         "https://www.linkedin.com/in/chrisabraham",
         "https://github.com/chrisabraham",
         "https://www.upwork.com/freelancers/chrisjabraham"
-      ]
+      ],
+      "alternateName": "Gerris",
+      "parentOrganization": {
+        "@type": "Organization",
+        "@id": "https://gerriscorp.com/#org",
+        "name": "Gerris",
+        "legalName": "Gerris Corp",
+        "url": "https://gerriscorp.com/"
+      }
     },
     {
       "@type": "Person",
-      "@id": "https://gerris.ai/#chris-abraham",
+      "@id": "https://christopherabraham.com/#person",
       "name": "Chris Abraham",
       "jobTitle": "SEO and AI search consultant",
       "url": "https://christopherabraham.com/",
       "image": "https://gerris.ai/chris-abraham.jpg",
-      "worksFor": { "@id": "https://gerris.ai/#organization" }
+      "worksFor": {
+        "@id": "https://gerris.ai/#organization"
+      },
+      "alternateName": [
+        "Christopher Abraham",
+        "Christopher James Abraham"
+      ],
+      "sameAs": [
+        "https://chrisabraham.com/",
+        "https://christopherabraham.com/",
+        "https://gerriscorp.com/",
+        "https://gerris.ai/",
+        "https://gerris.io/",
+        "https://gerrisgbp.com/",
+        "https://chrisabraham.net/",
+        "https://thechrisabrahamshow.com/",
+        "https://objectivedailynews.com/",
+        "https://www.linkedin.com/in/chrisabraham",
+        "https://x.com/chrisabraham",
+        "https://github.com/chrisabraham",
+        "https://www.upwork.com/freelancers/chrisjabraham",
+        "https://www.youtube.com/@ChrisAbrahamShow",
+        "https://www.youtube.com/chrisabraham",
+        "https://mastodon.social/@chrisa",
+        "https://www.reddit.com/user/chrisabraham/",
+        "https://muckrack.com/chrisabraham",
+        "https://www.huffpost.com/author/chris-abraham",
+        "https://biznology.com/author/chrisabraham/",
+        "https://rheingold.com/Associates/team_abraham.html",
+        "https://www.amazon.com/stores/Chris-Abraham/author/B0GD2HTQYC?tag=gerris-20",
+        "https://chrisabraham.substack.com/",
+        "https://hillmole.com/"
+      ]
     },
     {
       "@type": "WebSite",
       "@id": "https://gerris.ai/#website",
       "url": "https://gerris.ai/",
       "name": "Gerris",
-      "publisher": { "@id": "https://gerris.ai/#organization" },
+      "publisher": {
+        "@id": "https://gerris.ai/#organization"
+      },
       "inLanguage": "en"
     },
     {
@@ -93,30 +141,48 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "@id": "https://gerris.ai/#ai-visibility-audit",
       "name": "AI Visibility Audit",
       "serviceType": "Answer engine optimization audit",
-      "provider": { "@id": "https://gerris.ai/#organization" },
+      "provider": {
+        "@id": "https://gerris.ai/#organization"
+      },
       "areaServed": "Worldwide",
       "description": "A written audit that runs 24 buyer questions across ChatGPT, Perplexity, Google AI Overviews and AI Mode, and Claude, checks the answers' sources against your homepage and up to five money pages, and delivers every fix in priority order.",
-      "offers": { "@type": "Offer", "price": "750", "priceCurrency": "USD" }
+      "offers": {
+        "@type": "Offer",
+        "price": "750",
+        "priceCurrency": "USD"
+      }
     },
     {
       "@type": "Service",
       "@id": "https://gerris.ai/#claim-sprint",
       "name": "Claim Sprint",
       "serviceType": "AI visibility implementation",
-      "provider": { "@id": "https://gerris.ai/#organization" },
+      "provider": {
+        "@id": "https://gerris.ai/#organization"
+      },
       "areaServed": "Worldwide",
       "description": "Implementation of the claim layer AI answers rely on: entity schema with sameAs links, llms.txt, a canonical explainer page, and FAQ schema, on a repaired technical foundation.",
-      "offers": { "@type": "Offer", "price": "1500", "priceCurrency": "USD" }
+      "offers": {
+        "@type": "Offer",
+        "price": "1500",
+        "priceCurrency": "USD"
+      }
     },
     {
       "@type": "Service",
       "@id": "https://gerris.ai/#ai-presence",
       "name": "AI Presence, Measured",
       "serviceType": "AI visibility measurement",
-      "provider": { "@id": "https://gerris.ai/#organization" },
+      "provider": {
+        "@id": "https://gerris.ai/#organization"
+      },
       "areaServed": "Worldwide",
       "description": "A monthly re-run of your money-query set across ChatGPT, Perplexity, Google AI Overviews, Google AI Mode, Claude, Gemini, and Copilot, and across Claude Code and Codex, delivered as a written receipt of what changed and what gets fixed next.",
-      "offers": { "@type": "Offer", "price": "500", "priceCurrency": "USD" }
+      "offers": {
+        "@type": "Offer",
+        "price": "500",
+        "priceCurrency": "USD"
+      }
     }
   ]
 }
@@ -293,6 +359,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <section>
     <div class="wrap">
+      <h2>Which Gerris site fits the problem?</h2>
+      <ul class="sub">
+        <li><strong><a href="https://gerriscorp.com/">Gerris (gerriscorp.com)</a>:</strong> Chris Abraham's consultancy for technical SEO, reputation management, developer direction, and AI tools, when the problem spans a whole web presence.</li>
+        <li><strong>Gerris AI, this site:</strong> the Gerris practice for AI search visibility: AEO, GEO, AI visibility audits, and the SEO underneath them, for a business that answer engines describe wrongly or leave out.</li>
+        <li><strong><a href="https://gerris.io/">Gerris.io</a>:</strong> the Gerris practice for websites that live in a Git repository (GitHub Pages, Hugo, Jekyll, Eleventy, Astro). It repairs the site you have; it does not take WordPress or page-builder sites.</li>
+        <li><strong><a href="https://gerrisgbp.com/">gerrisgbp.com</a>:</strong> Google Business Profile suspensions, reinstatements, and verification.</li>
+        <li><strong><a href="https://meritusmedia.com/">Meritus Media</a>:</strong> a digital PR and marketing agency where Chris Abraham is a digital strategist; search, Google Business Profile, and reputation work sit beside its PR campaigns.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
       <h2>Field notes: how the machines actually read</h2>
       <p class="sub">The working rules behind every Gerris engagement, stated in the open.</p>
       <div class="notes">
@@ -364,7 +443,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </ul>
       </div>
     </div>
-    <p class="fine">&#169; 2026 Gerris Corp, Arlington, Virginia. Gerris is led by Chris Abraham. This site is a static build on GitHub Pages: no database, no plugin stack, nothing between the page and the reader.</p>
+    <p class="fine">&#169; 2026 Gerris Corp, South Arlington, Virginia. Gerris is led by Chris Abraham. This site is a static build on GitHub Pages: no database, no plugin stack, nothing between the page and the reader.</p>
   </div>
   <div class="wrap">
     <div class="ml-embedded" data-form="ElPrLi"></div>
