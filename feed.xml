@@ -5,7 +5,7 @@
 <link>https://gerris.ai/</link>
 <description>Gerris makes AI answers name your business: the $750 AI Visibility Audit, AEO and GEO work, and technical SEO, led by Chris Abraham. Arlington, Virginia.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 09 Dec 2026 14:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 21:00:00 GMT</lastBuildDate>
 <atom:link href="https://gerris.ai/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>The Machines Found New Math</title>
@@ -254,6 +254,14 @@
 <pubDate>Sat, 07 Nov 2026 14:00:00 GMT</pubDate>
 <category>Guides</category>
 <description>Generative engine optimization (GEO) makes a business easy for generative AI systems to find, understand, verify, and cite. This guide explains how GEO works.</description>
+</item>
+<item>
+<title>How Do You Read Google Search Console for AI Search?</title>
+<link>https://gerris.ai/guides/search-console-for-ai-search/</link>
+<guid isPermaLink="true">https://gerris.ai/guides/search-console-for-ai-search/</guid>
+<pubDate>Fri, 27 Nov 2026 14:00:00 GMT</pubDate>
+<category>Guides</category>
+<description>Read Google's dedicated generative AI report, query groups, impression share, platform properties and API. Compare AI clicks and citations without guessing.</description>
 </item>
 </channel>
 </rss>

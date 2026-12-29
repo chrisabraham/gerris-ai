@@ -53,7 +53,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "url": "https://gerris.ai/guides/ai-search-glossary/",
    "mainEntityOfPage": "https://gerris.ai/guides/ai-search-glossary/",
    "datePublished": "2026-11-19",
-   "dateModified": "2026-11-19",
+   "dateModified": "2026-12-29",
    "inLanguage": "en",
    "image": "https://gerris.ai/social-card.png",
    "author": {
@@ -67,7 +67,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "https://arxiv.org/abs/2005.11401",
     "https://arxiv.org/abs/2404.16130",
     "https://www.microsoft.com/en-us/research/blog/lazygraphrag-setting-a-new-standard-for-quality-and-cost/",
-    "https://developers.google.com/search/docs/appearance/ai-features",
+    "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
     "https://blog.google/products/search/google-search-ai-mode-update/",
     "https://developers.google.com/search/docs/appearance/structured-data/faqpage",
     "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers",
@@ -287,7 +287,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
      "@type": "DefinedTerm",
      "@id": "https://gerris.ai/guides/ai-search-glossary/#ai-overviews",
      "name": "AI Overviews and AI Mode",
-     "description": "Google's two generative search surfaces. AI Overviews is the summary at the top of some results pages, the successor to the Search Generative Experience test; AI Mode is the separate conversational search that uses query fan-out. Google says there are no extra requirements to appear in either beyond ordinary SEO, and their traffic is counted in Search Console's regular Performance report under the Web search type.",
+     "description": "Google's two generative search surfaces. AI Overviews is the summary at the top of some results pages, the successor to the Search Generative Experience test; AI Mode is the separate conversational search that uses query fan-out. Google's ordinary Search totals include their traffic; its dedicated Generative AI report now breaks out AI feature impressions, clicks and CTR together. Eligibility depends on indexing, snippet eligibility and the Search generative AI control.",
      "url": "https://gerris.ai/guides/ai-search-glossary/#ai-overviews",
      "inDefinedTermSet": {
       "@id": "https://gerris.ai/guides/ai-search-glossary/#terms"
@@ -682,6 +682,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
      "inDefinedTermSet": {
       "@id": "https://gerris.ai/guides/ai-search-glossary/#terms"
      }
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "AI impression share (Google)",
+     "description": "The proportion of AI responses in a related query group showing a link to a verified property, shown in percentage bands where eligible.",
+     "@id": "https://gerris.ai/guides/ai-search-glossary/#ai-impression-share"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Search Analytics API generative AI scope",
+     "description": "The scope=generativeAi parameter returns supported AI feature clicks, impressions and CTR, without individual AI queries or average position.",
+     "@id": "https://gerris.ai/guides/ai-search-glossary/#search-analytics-api-scope"
+    },
+    {
+     "@type": "DefinedTerm",
+     "@id": "https://gerris.ai/guides/ai-search-glossary/#search-generative-ai",
+     "name": "Search Generative AI",
+     "description": "A Search Console inclusion and grounding control for supported Google Search generative AI features, not a reporting toggle."
     }
    ]
   },
@@ -794,7 +812,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <dt id="ai-crawler">AI crawler</dt>
         <dd>A bot that fetches web pages for an AI company, either to train models or to answer questions live. OpenAI, for example, runs separate bots for each job and treats each robots.txt setting independently: blocking GPTBot (training) does not block OAI-SearchBot (ChatGPT search).</dd>
         <dt id="ai-overviews">AI Overviews and AI Mode</dt>
-        <dd>Google's two generative search surfaces. AI Overviews is the summary at the top of some results pages, the successor to the Search Generative Experience test; AI Mode is the separate conversational search that uses query fan-out. Google says there are no extra requirements to appear in either beyond ordinary SEO, and their traffic is counted in Search Console's regular Performance report under the Web search type.</dd>
+        <dd>Google's two generative search surfaces. AI Overviews is the summary at the top of some results pages, the successor to the Search Generative Experience test; AI Mode is the separate conversational search that uses query fan-out. Google's ordinary Search totals include their traffic; its dedicated Generative AI report now breaks out AI feature impressions, clicks and CTR together. Eligibility depends on indexing, snippet eligibility and the Search generative AI control.</dd>
         <dt id="aipref">AIPREF</dt>
         <dd>An IETF effort to standardize how publishers declare what AI systems may do with their content, separating training use from search and answer use. The preferences are expressed through robots.txt and related signals, so one statement covers the whole site instead of page-by-page negotiation. This site's robots.txt already carries AIPREF lines.</dd>
         <dt id="answer-engine">Answer engine</dt>
@@ -834,7 +852,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <dt id="reranker">Reranker</dt>
         <dd>A second model that rescores the top passages a retriever found and puts the most relevant first, before the answer is written. Passages that answer the question directly tend to survive reranking.</dd>
         <dt id="search-generative-ai">Search Generative AI</dt>
-        <dd>A Search Console setting that includes or excludes a property in Google’s reporting for generative AI features. Gerris checks it on every client property and sets it to Include, because a business that cannot see its AI appearances cannot manage them. The setting governs reporting; citation depends on the pages themselves.</dd>
+        <dd>A Search Console control for whether a property's content and links can appear in or ground Google's supported generative AI features. It is not a reporting toggle and does not change ordinary Search rankings. See <a href="/guides/search-generative-ai-setting/">the setting guide</a>.</dd>
         <dt id="semantic-search">Semantic search</dt>
         <dd>Retrieval by meaning rather than by matching words: the system encodes a question and candidate passages as vectors and returns the passages nearest in meaning. It is why a page can be cited for a question it never phrases in the searcher’s words, and why clear statements beat keyword repetition.</dd>
 
@@ -891,7 +909,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <dd>The questions, and the sources credited on them, where competitors are cited and your business is absent. Mapped out, the gap is the working plan for closing the distance: which questions are worth answering, and which sources are worth being present in.</dd>
                 <dt id="citation-persistence">Citation persistence</dt>
         <dd>Whether a source keeps its citations across repeated runs of the same questions over weeks. A citation that appears once is an accident of sampling; persistence is the sign the source has become the default evidence for that question.</dd>
-<dt id="citation-share">Citation share</dt>
+<dt id="ai-impression-share">AI impression share (Google)</dt>
+        <dd>The proportion of AI responses in a related query group showing at least one link to a verified property, reported in percentage bands where eligible. Not Bing citation share, a rank or traffic share.</dd>
+        <dt id="search-analytics-api-scope">Search Analytics API generative AI scope</dt>
+        <dd>An optional request parameter, <code>scope=generativeAi</code>, that returns supported generative AI feature clicks, impressions and CTR. It does not provide individual AI queries or average position. See <a href="/guides/search-console-for-ai-search/">the Search Console guide</a>.</dd>
+        <dt id="citation-share">Citation share</dt>
         <dd>A site's share of all citations for a given grounding query or set of questions: your citations divided by the citations credited to every site for that query. Bing Webmaster Tools' AI Performance report presents citation share in this form. It measures a share of the evidence an answer was built from, which is related to, but not the same as, ranking.</dd>
         <dt id="cross-model-visibility">Cross-model visibility</dt>
         <dd>How consistently a brand appears across different AI systems, such as ChatGPT, Claude, Gemini, Perplexity, and Copilot. Engines draw on different sources, so a brand can be named by one and missing from another.</dd>
@@ -925,7 +947,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li><a href="https://arxiv.org/abs/2005.11401">Lewis et al., Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (2020)</a></li>
         <li><a href="https://arxiv.org/abs/2404.16130">Edge et al., From Local to Global: A Graph RAG Approach to Query-Focused Summarization (2024)</a></li>
         <li><a href="https://www.microsoft.com/en-us/research/blog/lazygraphrag-setting-a-new-standard-for-quality-and-cost/">Microsoft Research: LazyGraphRAG (November 25, 2024)</a></li>
-        <li><a href="https://developers.google.com/search/docs/appearance/ai-features">Google Search Central: AI features and your website</a></li>
+        <li><a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Google Search Central: AI features and your website</a></li>
         <li><a href="https://blog.google/products/search/google-search-ai-mode-update/">Google: AI Mode update and query fan-out (May 20, 2025)</a></li>
         <li><a href="https://developers.google.com/search/docs/appearance/structured-data/faqpage">Google Search Central: FAQ rich result deprecation (May 2026)</a></li>
         <li><a href="https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers">Google Search Central: Google's common crawlers and Google-Extended</a></li>

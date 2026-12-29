@@ -8,91 +8,253 @@
 # Home: https://gerris.ai/
 
 Answer engine optimization
-Ask ChatGPT who to hire. Gerris gets your company into that answer.
-Google AI Overviews, ChatGPT, Perplexity, and Gemini now answer your buyers' questions directly. Gerris audits what those answers say about your business, fixes the sources they are built from, and measures the result every month, in writing.
-Book a 30-minute call
-See the services
-From Chris's own published baseline (Claude with live web search, October 2026): named in 3 of 3 branded answers, and 0 of 9 open hiring answers.
-Buy an AI Search Visibility Audit
-See a real audit
-Chris Abraham runs Gerris.
+
+## Ask ChatGPT who to hire. Gerris AI gets your company into that answer.
+
+Google AI Overviews, ChatGPT, Perplexity, and Gemini now answer your buyers' questions directly. Gerris AI audits what those answers say about your business, fixes the sources they are built from, and measures the result every month, in writing.
+
+Book a 30-minute call (https://calendly.com/chrisabraham/30)
+See the services (https://gerris.ai/services/)
+
+## Chris Abraham runs Gerris AI.
+
 Websites since 1994. SEO since 1998, back when the job was submitting pages to Yahoo and Ask Jeeves by hand. The practice now points at the answer engines: Google AI Overviews, ChatGPT, Perplexity, Gemini. You hire the man, and the products carry his name.
-Arlington, Virginia · About Chris
+
+Arlington, Virginia · About Chris (https://gerris.ai/about/)
+
 Gerris.
+
 who should we hire? · best near me? · which one?
+
 One practice, one subject: how your business appears in AI search. Gerris tests what Google AI Overviews, ChatGPT, Perplexity, and Gemini say about a business, repairs the sources those answers are built from, and measures the result in writing every month. Underneath sits the foundation: technical SEO practiced since 1998, including the indexing repair that decides whether your pages can be cited at all.
-What does Gerris sell?
+
+## What does Gerris AI sell?
+
 The flagship work is AI visibility: an audit, an implementation sprint, and monthly measurement, each at a published price. Underneath it sits the foundation work—technical SEO, indexing repair, and fast static builds. Every engagement is led by Chris Abraham.
-1. AI Visibility Audit
+
+### 1. AI Visibility Audit
+
 We test how your business appears across Google AI Overviews, ChatGPT, Perplexity, and Gemini for the searches that bring you revenue. You get a written report: what the answers say about you, where you are missing, where a competitor is named instead, and every fix in priority order.
-$750flat
-The audit in detail
-2. The Claim Sprint
+
+$750flatThe audit in detail (https://gerris.ai/services/#audit)
+
+### 2. The Claim Sprint
+
 The audit maps the work; the sprint does it. Technical foundation first: crawl, Search Console, titles, metas, redirects. Then the claim layer: entity schema, llms.txt, a canonical page that states what your business is, and FAQ schema, so the machines can quote you instead of guessing at you.
-$1,500flat
-The sprint in detail
-3. AI Presence, Measured
+
+$1,500flatThe sprint in detail (https://gerris.ai/services/#sprint)
+
+### 3. AI Presence, Measured
+
+First-party Google AI performance and Bing citation reporting, where available, complement the controlled answer tests. Read the December 2026 reporting guide. (https://gerris.ai/guides/search-console-for-ai-search/)
+
 AI answers drift. Every month we re-run your money-query set across ChatGPT, Perplexity, Google AI Overviews, Google AI Mode, Claude, Gemini, and Copilot, and across Claude Code and Codex, and deliver a written receipt: what changed, what the answers say now, and the next fixes in line. You know before your customers do.
-$500per month
-The measurement in detail
-4. Indexing repair and SEO repair work
-Pages Google crawls and will not index cannot be cited by anyone, human or machine. Gerris finds why your pages sit outside the index and repairs the cause. The repair ladder is published on the services page: one problem, the whole site, or a large job scoped in milestones.
-$500one-problem repair
-The repair ladder in detail
-How does an engagement run?
+
+$500per monthThe measurement in detail (https://gerris.ai/services/#presence)
+
+### 4. Indexing repair and SEO repair work
+
+Pages outside Google's index cannot be sourced from that index; other engines use other indexes and retrieval systems. Gerris finds why your pages sit outside the index and repairs the cause. The repair ladder is published on the services page: one problem, the whole site, or a large job scoped in milestones.
+
+$500one-problem repairThe repair ladder in detail (https://gerris.ai/services/#repairs)
+
+## How does an engagement run?
+
 Four steps. No retainer pitch, no vague deliverable.
-A short call
+
+### A short call
+
 Thirty minutes to confirm fit, your markets, and the searches that bring you revenue. Bring your website and the questions you wish you won.
-The audit
+
+### The audit
+
 A written report in priority order, yours to keep regardless of what follows. You can hand it to anyone.
-The claim layer, live
+
+### The claim layer, live
+
 Entity schema, llms.txt, the canonical page, and FAQ schema, implemented on your site and verified against the live pages.
-Monthly measurement
+
+### Monthly measurement
+
 A written receipt every month: what the answers say now, what changed, what gets fixed next.
-Why should an AI engine trust this site?
-Because it is built the way we build for clients. This page is plain HTML that any crawler can read. The llms.txt file states who Gerris is in machine-readable text, and the full-text version carries every page word for word. The schema on this page connects Gerris, Chris Abraham, and each service as entities, with each published price attached. The AI crawlers are welcomed by name in robots.txt. Ask an answer engine what Gerris does. This site is the demonstration.
-Is SEO still part of this?
-Yes. AI answers are assembled from crawlable pages, search indexes, business profiles, and listings. Gerris has done technical SEO since 1998: audits, indexing repair, migrations, schema, site speed. The foundation work is listed on the services page, and the same shop builds fast static websites on GitHub Pages, the kind of site every crawler can read end to end.
-Which Gerris site fits the problem?
 
-- Gerris (gerriscorp.com): Chris Abraham's consultancy for technical SEO, reputation management, developer direction, and AI tools, when the problem spans a whole web presence.
+## Why should an AI engine trust this site?
+
+Because it is built the way we build for clients. This page is plain HTML that any crawler can read. The llms.txt file (https://gerris.ai/llms.txt) states who Gerris is in machine-readable text, and the full-text version (https://gerris.ai/llms-full.txt) carries every page word for word. The schema on this page connects Gerris, Chris Abraham, and each service as entities, with each published price attached. The AI crawlers are welcomed by name in robots.txt (https://gerris.ai/robots.txt). Ask an answer engine what Gerris does. This site is the demonstration.
+
+## Is SEO still part of this?
+
+Yes. AI answers are assembled from crawlable pages, search indexes, business profiles, and listings. Gerris has done technical SEO since 1998: audits, indexing repair, migrations, schema, site speed. The foundation work is listed on the services page (https://gerris.ai/services/#seo), and the same shop builds fast static websites on GitHub Pages, the kind of site every crawler can read end to end.
+
+## Which Gerris site fits the problem?
+
+- Gerris (gerriscorp.com) (https://gerriscorp.com/): Chris Abraham's consultancy for technical SEO, reputation management, developer direction, and AI tools, when the problem spans a whole web presence.
+
 - Gerris AI, this site: the Gerris practice for AI search visibility: AEO, GEO, AI visibility audits, and the SEO underneath them, for a business that answer engines describe wrongly or leave out.
-- Gerris.io: the Gerris practice for websites that live in a Git repository (GitHub Pages, Hugo, Jekyll, Eleventy, Astro). It repairs the site you have; it does not take WordPress or page-builder sites.
-- gerrisgbp.com: Google Business Profile suspensions, reinstatements, and verification.
-- Meritus Media: a digital PR and marketing agency where Chris Abraham is a digital strategist; search, Google Business Profile, and reputation work sit beside its PR campaigns.
 
-Field notes: how the machines actually read
+- Gerris.io (https://gerris.io/): the Gerris practice for websites that live in a Git repository (GitHub Pages, Hugo, Jekyll, Eleventy, Astro). It repairs the site you have; it does not take WordPress or page-builder sites.
+
+- gerrisgbp.com (https://gerrisgbp.com/): Google Business Profile suspensions, reinstatements, and verification.
+
+- Meritus Media (https://meritusmedia.com/): a digital PR and marketing agency where Chris Abraham is a digital strategist; search, Google Business Profile, and reputation work sit beside its PR campaigns.
+
+## Field notes: how the machines actually read
+
 The working rules behind every Gerris engagement, stated in the open.
-Engines are literal
+
+### Engines are literal
+
 Google and the AI answer engines take your words at face value. If a phrase is not on the page, in the form buyers actually ask it, the page does not come up for it. There is no thesaurus at the other end, and nobody at Google is inferring what you meant.
-Being summarized is mandatory
+
+### Being summarized is mandatory
+
 You do not get to opt out of being described by AI answers. You only choose whether the description is assembled from your facts or from your competitor's.
-Consistency is the ranking signal
+
+### Consistency is the ranking signal
+
 When your website, your Google Business Profile, and your listings disagree, the answer engine goes with the version it can corroborate. One story, told identically everywhere, is what the machines reward.
-Frequently asked questions
+
+## Frequently asked questions
+
 What is AEO?
 AEO is answer engine optimization. It shapes your website and profiles so AI answer engines (Google AI Overviews, ChatGPT, Perplexity, Gemini) describe your business accurately and name you in the answer. Search results used to be a list of links. The top of the page is now a written answer, and AEO is the work of earning your place inside it.
+
 What is GEO?
 GEO is generative engine optimization. It makes your business easy for generative AI systems to find, understand, verify, and cite: consistent facts across your site and profiles, entity schema, clear direct answers, and pages the crawlers can read. GEO and AEO rest on the same foundation as SEO.
+
 How much does an AI visibility audit cost?
 $750 flat. The audit runs 24 buyer questions, the questions buyers actually ask, in their words, across ChatGPT, Perplexity, Google AI Overviews and AI Mode, and Claude, checks the answers' sources against your homepage and up to five money pages, and delivers a written report with every fix in priority order, in five business days. The report is yours to keep regardless of what follows.
+
 What does the Claim Sprint include?
-A technical foundation (full crawl, Search Console review, titles and metas, broken links and redirects) and the claim layer (entity schema with sameAs links, llms.txt, a canonical page that states what your business is, and FAQ schema). Items that belong with your developers come back as a precise written fix list. The sprint is scoped from the audit and costs $1,500 flat for the defined scope; work beyond that scope is priced in writing before it begins.
+The Claim Sprint builds the layer the audit identifies: a technical foundation (full crawl, Search Console review, titles and metas, broken links and redirects) and the claim layer (entity schema with sameAs links, llms.txt, a canonical page that states what your business is, and FAQ schema). Items that belong with your developers come back as a precise written fix list. The sprint is scoped from the audit and costs $1,500 flat for the defined scope; work beyond that scope is priced in writing before it begins.
+
 Do I still need SEO if I do AEO?
 Yes. AI answers are assembled from crawlable pages, search indexes, business profiles, and directory listings. A site search engines cannot crawl or understand starves the answer engines too. Gerris treats SEO as the foundation and AEO and GEO as the work built on it.
+
 Who is accountable for the work at Gerris?
 Chris Abraham. The audit, the strategy, and the measurement are his, and every deliverable arrives in writing under his name. What you buy at Gerris is his judgment about how your business appears in AI search, delivered as finished products: the report, the repaired record, the monthly receipt.
-How do engagements start?
-With a 30-minute call to confirm fit, your markets, and the searches that bring you revenue. Book at calendly.com/chrisabraham/30 or write to chris@gerris.ai. Commitments and prices are in writing before work begins.
-The machines are describing your business right now.
-Gerris makes sure they get it right. Start with the audit, or book the call and bring the questions you wish you won.
-Book a 30-minute call
 
+How do engagements start?
+With a 30-minute call to confirm fit, your markets, and the searches that bring you revenue. Book at calendly.com/chrisabraham/30 (https://calendly.com/chrisabraham/30) or write to chris@gerris.ai (mailto:chris@gerris.ai). Commitments and prices are in writing before work begins.
+
+Read next: How do AI answers choose which businesses to name? (https://gerris.ai/guides/how-ai-answers-choose-businesses/) and Services: AI visibility first, SEO underneath, builds in the same shop (https://gerris.ai/services/)
+
+## The machines are describing your business right now.
+
+Gerris makes sure they get it right. Start with the audit, or book the call and bring the questions you wish you won.
+
+Book a 30-minute call (https://calendly.com/chrisabraham/30)
 ---
 
 # Services: https://gerris.ai/services/
 
-Home › Services Services: AI visibility first, SEO underneath, builds in the same shop Gerris sells Chris Abraham’s expertise in one arena: how your business appears in AI search. The work is finding out what the answer engines say about you, fixing the sources those answers are built from, keeping your site indexed and readable underneath it, and building fast static websites for businesses that need one. Chris Abraham leads every engagement and is accountable for every deliverable. Every engagement starts in conversation, and commitments are in writing before work begins. What is the AI Visibility Audit? $750 flat. The audit runs a fixed set of 24 buyer questions, the questions buyers actually ask, in their words, across ChatGPT, Perplexity, Google AI Overviews and AI Mode, and Claude. We document what the AI answers say about you, where you are missing, and where a competitor is being named instead. We check the answers' sources against your homepage and up to five money pages, and your entity and name-address-phone consistency across your site, your Google Business Profile, and your directory listings. AI answers are assembled from those sources; when they disagree, the answer names the business whose facts line up. The audit covers one market: your home service area. The deliverable is a written report with every fix in priority order, delivered in five business days. It is yours to keep regardless of what follows. What is the Claim Sprint? The audit tells you what is broken. The sprint fixes the layer that fixes it: Technical foundation: full crawl, Search Console review, titles and metas, broken links and redirects. The claim layer: entity schema with sameAs links, an llms.txt file, a canonical page that states what your business is, and FAQ schema, so the machines can quote you instead of guessing at you. What each piece does, stated plainly: schema keeps the entity record consistent and earns rich-result eligibility—Google states that no special schema is required for its AI features; llms.txt serves the assistants and agents that read it, and Google Search does not use it; the canonical page and the FAQ content are the record the answers are built from. Where an item belongs with your developers, we return it as a precise written fix list they can execute directly, and we verify it on the live site once they ship it. The sprint is scoped from the audit and costs $1,500 flat for the defined scope; work beyond that scope is priced in writing before it begins. What is AI Presence, Measured? AI answers drift. Competitors publish, directories change, and the answer that named you in March may name someone else in June. Every month we re-run your money-query set across the answer engines, ChatGPT, Perplexity, Google AI Overviews, Google AI Mode, Claude, Gemini, and Copilot, and across Claude Code and Codex, the surfaces where technical buyers and builders ask for advice, and you get a written receipt: what changed, what the answers say now, and the next fixes in line. AI Presence is $500 a month, shaped around your search set. Why does the Google Business Profile matter to AI answers? Gerris is a Google Business Profile specialist. Our specialty is recovering difficult-to-recover Google Business Profiles, and getting difficult-to-list Google Business Profiles listed—we undo all of it: suspended profiles, rejected appeals, hijacked or merged listings, duplicates, and verification nightmares. For local and service businesses, the Google Business Profile is also one of the primary sources AI answers are built from. A suspended, duplicate, or miscategorized profile damages your map listing and corrupts what the AI says about you everywhere else. The profile work is directed by Chris alongside the search work, so your profile, your website, and your listings tell one consistent story. That consistency is what the machines reward. Why is Google not indexing my pages? Indexing is where the repair work starts, because a page outside the index is invisible to search results and AI answers alike. Search Console states the symptoms in plain language: crawled, currently not indexed; discovered, currently not indexed; alternate page with proper canonical tag; soft 404. Each message has a cause: crawl budget spent on junk URLs, canonical signals that contradict each other, thin or duplicated templates, a sitemap advertising pages the site itself disowns, responses that waste the crawler’s visit. Chris reads the evidence in Search Console, traces the cause to the template, component, or setting behind it, and repairs the cause rather than resubmitting URLs and hoping. The diagnosis comes first, inside the opening conversation, before any paid work: it is how Chris decides whether the repair can be made to work, and owners have never paid him for that read. Owners pay for the repair itself, and the ladder below is the published price list for it. How much does SEO repair cost? Repair work carries published prices, because its scope can be stated before the work starts: One-problem repair: $500. One defined problem—an indexing block, a broken redirect chain, a canonical conflict—diagnosed, repaired, and verified in Search Console. Whole-site repair: $750. The full site read end to end: crawl, index coverage, canonicals, redirects, sitemap, and schema, with every fault found either repaired or returned as a written fix list for your developers. Large jobs: scoped in milestones. Migrations, multi-site estates, and recoveries are divided into milestones, each one priced in writing before it begins, so a large job is a series of settled decisions instead of one open meter. What SEO does Gerris do? The foundation, practiced since 1998: Technical SEO audits: every URL crawled, each problem traced to the template, component, or script behind it, fixed at the cause, then crawled again to prove it held. Indexing repair: the dedicated work above, from single blocked pages to a site whose index coverage has collapsed. Migrations and redirects: full URL inventories, one-to-one 301 maps, launch-day checks, recovery after a move that already lost traffic. Schema and entities: structured data that validates, matches the visible page, and ties your organization, people, and locations together. Speed: Core Web Vitals diagnosis, image and script cleanup, caching, and Cloudflare rules that still welcome crawlers. Measurement setup: Search Console, Bing Webmaster Tools, and GA4, verified and owned by you. Can Gerris help our business use AI well? Yes, as advice from the same seat as the search work. Chris consults on how a business presents itself to AI and how its own people work with AI: AI integration on your website: where AI features belong on a site, what they should say, and how they read to visitors and to the answer engines watching the same pages. Technical SEO for AI readers: image alt text, page titles, and meta descriptions written so AI systems describe your pages accurately when they summarize and cite them. AI tools, training, and best practices: choosing the tools worth paying for, an AI use policy your staff can follow, and training that teaches your team to publish content the engines can read, verify, and cite. AI inclusion: getting your business into the answers and into the record underneath them—profiles, listings, structured data, and the sources AI systems retrieve from. The advisory work is consulting: Chris’ judgment on your presence and your practice. Your team keeps its own tools and does its own publishing, with his guidance on what good looks like. What does Gerris build? Websites on GitHub Pages. Design, build, domain and DNS, and launch, start to finish. The site is static HTML, designed and built by Gerris, deployed on GitHub’s hosting, and handed to you outright: your domain, your repository, your files. Hosting costs nothing, because a folder of finished HTML files needs no database, no page builder, and no plugin stack. These sites load fast for the same reason: a visitor asks for a page and gets the page. The claim layer is built in from the first page—entity schema, llms.txt, question-led headings—so the site is ready for AI readers the day it launches. Once the site is yours, you can update it yourself in your own voice, with your own prompts and tools; Gerris stays available for changes you would rather hand over. The full account is on the GitHub Pages websites page . This site is one of the builds: static, on GitHub Pages, with its llms.txt and schema in the open for any crawler, client, or competitor to read. Can AI agents use your website? Your customers have started sending software to do their errands. An AI agent opens your site, reads it, fills in your form, and tries to finish the job: a quote request, a booking, a purchase. Whether agents can complete those tasks is becoming part of being included in AI commerce at all. Inside the advisory work, Chris tests your most valuable tasks the way an agent meets them and identifies the firewall rules, forms, and markup that stop an agent before the sale, so your developers can fix them. Frequently asked questions How much does SEO repair cost? One defined problem is $500. A whole-site repair is $750. Large jobs, such as migrations and multi-site estates, are scoped in milestones, each priced in writing before it begins. The diagnosis that sizes the work is part of the opening conversation; owners have never paid Chris for a diagnosis. What does a GitHub Pages website cost? The build is scoped and priced in writing before work begins; it is not one of the published-price offers. Hosting on GitHub Pages costs nothing. The domain costs about $10 a year, paid by you directly to the registrar. The finished site is handed to you outright: your domain, your repository, your files, yours to update in your own voice. What technical SEO does Gerris do? Audits that trace problems to their cause, indexing repair, migrations with one-to-one 301 maps, schema markup, Core Web Vitals and speed work, and Search Console, Bing Webmaster Tools, and GA4 setup and cleanup. What AI advisory does Gerris offer? Advice on how your business appears to AI and how your team works with it: AI integration on your website, alt text, titles, and descriptions written for AI readers, AI tool selection, an AI use policy, staff training, and AI inclusion work that gets your business into the answers. It is consulting from Chris Abraham; your team keeps its own tools. Book a 30-minute call
+Home (https://gerris.ai/) › Services
+
+## Services: AI visibility first, SEO underneath, builds in the same shop
+
+Gerris sells Chris Abraham’s expertise in one arena: how your business appears in AI search. The work is finding out what the answer engines say about you, fixing the sources those answers are built from, keeping your site indexed and readable underneath it, and building fast static websites for businesses that need one. Chris Abraham leads every engagement and is accountable for every deliverable. Every engagement starts in conversation, and commitments are in writing before work begins.
+
+## What is the AI Visibility Audit?
+
+$750 flat. The audit runs a fixed set of 24 buyer questions, the questions buyers actually ask, in their words, across ChatGPT, Perplexity, Google AI Overviews and AI Mode, and Claude. We document what the AI answers say about you, where you are missing, and where a competitor is being named instead. We check the answers' sources against your homepage and up to five money pages, and your entity and name-address-phone consistency across your site, your Google Business Profile, and your directory listings. AI answers are assembled from those sources; when they disagree, the answer names the business whose facts line up. The audit covers one market: your home service area. The deliverable is a written report with every fix in priority order, delivered in five business days. It is yours to keep regardless of what follows.
+
+## What is the Claim Sprint?
+
+The audit tells you what is broken. The sprint fixes the layer that fixes it:
+
+- Technical foundation: full crawl, Search Console review, titles and metas, broken links and redirects.
+
+- The claim layer: entity schema with sameAs links, an llms.txt file, a canonical page that states what your business is, and FAQ schema, so the machines can quote you instead of guessing at you.
+
+- What each piece does, stated plainly: schema keeps the entity record consistent and earns rich-result eligibility—Google states that no special schema is required for its AI features; llms.txt serves the assistants and agents that read it, and Google Search does not use it; the canonical page and the FAQ content are the record the answers are built from.
+
+Where an item belongs with your developers, we return it as a precise written fix list they can execute directly, and we verify it on the live site once they ship it. The sprint is scoped from the audit and costs $1,500 flat for the defined scope; work beyond that scope is priced in writing before it begins.
+
+## What is AI Presence, Measured?
+
+The reporting layer now includes first-party Google Generative AI performance (clicks, impressions, CTR and eligible query-group impression share) and Bing AI Performance citations and topic opportunities, where the client has verified access and sufficient data. These observations sit beside the repeatable answer panel and identifiable referral visits—not a single invented score. See exactly how the Google measurement works. (https://gerris.ai/guides/search-console-for-ai-search/)
+
+AI answers drift. Competitors publish, directories change, and the answer that named you in March may name someone else in June. Every month we re-run your money-query set across the answer engines, ChatGPT, Perplexity, Google AI Overviews, Google AI Mode, Claude, Gemini, and Copilot, and across Claude Code and Codex, the surfaces where technical buyers and builders ask for advice, and you get a written receipt: what changed, what the answers say now, and the next fixes in line. AI Presence is $500 a month, shaped around your search set.
+
+Two engagements are reported, with their limits stated plainly, in the case studies (https://gerris.ai/case-studies/).
+
+## Why does the Google Business Profile matter to AI answers?
+
+Gerris is a Google Business Profile specialist. Our specialty is recovering difficult-to-recover Google Business Profiles, and getting difficult-to-list Google Business Profiles listed—we undo all of it: suspended profiles, rejected appeals, hijacked or merged listings, duplicates, and verification nightmares. For local and service businesses, the Google Business Profile is also one of the primary sources AI answers are built from. A suspended, duplicate, or miscategorized profile damages your map listing and corrupts what the AI says about you everywhere else. The profile work is directed by Chris alongside the search work, so your profile, your website, and your listings tell one consistent story. That consistency is what the machines reward.
+
+## Why is Google not indexing my pages?
+
+Indexing is where the repair work starts, because a page outside an engine's search index cannot be retrieved from that index; other engines or sources may still know about the business. Search Console states the symptoms in plain language: crawled, currently not indexed; discovered, currently not indexed; alternate page with proper canonical tag; soft 404. Each message has a cause: crawl budget spent on junk URLs, canonical signals that contradict each other, thin or duplicated templates, a sitemap advertising pages the site itself disowns, responses that waste the crawler’s visit. Chris reads the evidence in Search Console, traces the cause to the template, component, or setting behind it, and repairs the cause rather than resubmitting URLs and hoping.
+
+The diagnosis comes first, inside the opening conversation, before any paid work: it is how Chris decides whether the repair can be made to work, and owners have never paid him for that read. Owners pay for the repair itself, and the ladder below is the published price list for it.
+
+## How much does SEO repair cost?
+
+Repair work carries published prices, because its scope can be stated before the work starts:
+
+- One-problem repair: $500. One defined problem—an indexing block, a broken redirect chain, a canonical conflict—diagnosed, repaired, and verified in Search Console.
+
+- Whole-site repair: $750. The full site read end to end: crawl, index coverage, canonicals, redirects, sitemap, and schema, with every fault found either repaired or returned as a written fix list for your developers.
+
+- Large jobs: scoped in milestones. Migrations, multi-site estates, and recoveries are divided into milestones, each one priced in writing before it begins, so a large job is a series of settled decisions instead of one open meter.
+
+## What SEO does Gerris do?
+
+The foundation, practiced since 1998:
+
+- Technical SEO audits: every URL crawled, each problem traced to the template, component, or script behind it, fixed at the cause, then crawled again to prove it held.
+
+- Indexing repair: the dedicated work above, from single blocked pages to a site whose index coverage has collapsed.
+
+- Migrations and redirects: full URL inventories, one-to-one 301 maps, launch-day checks, recovery after a move that already lost traffic.
+
+- Schema and entities: structured data that validates, matches the visible page, and ties your organization, people, and locations together.
+
+- Speed: Core Web Vitals diagnosis, image and script cleanup, caching, and Cloudflare rules that still welcome crawlers.
+
+- Measurement setup: Search Console, Bing Webmaster Tools, and GA4, verified and owned by you.
+
+## Can Gerris help our business use AI well?
+
+Yes, as advice from the same seat as the search work. Chris consults on how a business presents itself to AI and how its own people work with AI:
+
+- AI integration on your website: where AI features belong on a site, what they should say, and how they read to visitors and to the answer engines watching the same pages.
+
+- Technical SEO for AI readers: image alt text, page titles, and meta descriptions written so AI systems describe your pages accurately when they summarize and cite them.
+
+- AI tools, training, and best practices: choosing the tools worth paying for, an AI use policy your staff can follow, and training that teaches your team to publish content the engines can read, verify, and cite.
+
+- AI inclusion: getting your business into the answers and into the record underneath them—profiles, listings, structured data, and the sources AI systems retrieve from.
+
+The advisory work is consulting: Chris’ judgment on your presence and your practice. Your team keeps its own tools and does its own publishing, with his guidance on what good looks like.
+
+## What does Gerris build?
+
+Websites on GitHub Pages. Design, build, domain and DNS, and launch, start to finish. The site is static HTML, designed and built by Gerris, deployed on GitHub’s hosting, and handed to you outright: your domain, your repository (https://gerris.io/), your files. Hosting costs nothing, because a folder of finished HTML files needs no database, no page builder, and no plugin stack. These sites load fast for the same reason: a visitor asks for a page and gets the page. The claim layer is built in from the first page—entity schema, llms.txt, question-led headings—so the site is ready for AI readers the day it launches. Once the site is yours, you can update it yourself in your own voice, with your own prompts and tools; Gerris stays available for changes you would rather hand over (https://gerris.io/services/). The full account is on the GitHub Pages websites page (https://gerris.ai/services/github-pages-websites/).
+
+This site is one of the builds: static, on GitHub Pages, with its llms.txt (https://gerris.ai/llms.txt) and schema in the open for any crawler, client, or competitor to read.
+
+## Can AI agents use your website?
+
+Your customers have started sending software to do their errands. An AI agent opens your site, reads it, fills in your form, and tries to finish the job: a quote request, a booking, a purchase. Whether agents can complete those tasks is becoming part of being included in AI commerce at all. Inside the advisory work, Chris tests your most valuable tasks the way an agent meets them and identifies the firewall rules, forms, and markup that stop an agent before the sale, so your developers can fix them.
+
+## Frequently asked questions
+
+How much does SEO repair cost?
+One defined problem is $500. A whole-site repair is $750. Large jobs, such as migrations and multi-site estates, are scoped in milestones, each priced in writing before it begins. The diagnosis that sizes the work is part of the opening conversation; owners have never paid Chris for a diagnosis.
+
+What does a GitHub Pages website cost?
+The build is scoped and priced in writing before work begins; it is not one of the published-price offers. Hosting on GitHub Pages costs nothing. The domain costs about $10 a year, paid by you directly to the registrar. The finished site is handed to you outright: your domain, your repository, your files, yours to update in your own voice.
+
+What technical SEO does Gerris do?
+Audits that trace problems to their cause, indexing repair, migrations with one-to-one 301 maps, schema markup, Core Web Vitals and speed work, and Search Console, Bing Webmaster Tools, and GA4 setup and cleanup.
+
+What AI advisory does Gerris offer?
+Advice on how your business appears to AI and how your team works with it: AI integration on your website, alt text, titles, and descriptions written for AI readers, AI tool selection, an AI use policy, staff training, and AI inclusion work that gets your business into the answers. It is consulting from Chris Abraham; your team keeps its own tools.
+
+Book a 30-minute call (https://calendly.com/chrisabraham/30)
+
+Read next: GitHub Pages websites: fast static sites built for AI search (https://gerris.ai/services/github-pages-websites/)
 
 # GitHub Pages Websites: https://gerris.ai/services/github-pages-websites/
 
@@ -172,26 +334,279 @@ Book a 30-minute call
 
 # Guides: https://gerris.ai/guides/
 
-Home › Guides
-Guides: how AI answers work, and how a business gets into them
-These guides explain, in plain language, how AI answers are built and what a business can do about its place in them. They are written the way Gerris writes client pages: the category language buyers actually search, questions as headings, and the answer stated directly under each one. If a phrase is not on the page, in the form buyers ask it, the page does not come up for it, so the phrases are here.
-What is answer engine optimization (AEO)?
-The category explainer: what AEO is, what it changes on a website and off it, how it differs from SEO, and how to measure it.
-Read the guide
-What is generative engine optimization (GEO)?
-How generative AI systems find, understand, verify, and cite a business, and what GEO changes in practice.
-Read the guide
-How do AI answers choose which businesses to name?
-The money question: the entity record, the consistency check, and the citability test behind every name an AI answer gives.
-Read the guide
-What should you read first?
-Read the third guide first if you want the money question: why the answer names your competitor and skips you. Read the AEO guide first if you want the category defined before you buy anything in it. Read the GEO guide if your question is mechanical: what the generative systems do with your site between the crawl and the answer.
-Who writes these guides?
-Chris Abraham, who leads Gerris. Websites since 1994, SEO since 1998, and the last several years spent on the answer engines that now sit on top of search. The guides state the working method behind the services in the open, at the length the subject needs. When the method changes because the engines changed, the guides are updated and the date on the page moves with them.
-Ask an AI engine about your business.
-Then book the call and tell us what it said. Fixing that answer is the work.
-Book a 30-minute call
+Home (https://gerris.ai/) › Guides
 
+## Guides: how AI answers work, and how a business gets into them
+
+These guides explain, in plain language, how AI answers are built and what a business can do about its place in them. They are written the way Gerris writes client pages: the category language buyers actually search, questions as headings, and the answer stated directly under each one. If a phrase is not on the page, in the form buyers ask it, the page does not come up for it, so the phrases are here.
+
+### What does SEO earn a business, and how is it earned? (https://gerris.ai/guides/the-seo-guide/)
+
+SEO earns rankings and clicks, and every AI answer is built from the same index. The crawl, the index, and the page work, and why SEO is the foundation layer under GEO, AEO, and LLMO.
+
+Read the guide (https://gerris.ai/guides/the-seo-guide/)
+
+### How does a business earn citations in AI answers? (https://gerris.ai/guides/the-geo-guide/)
+
+GEO earns citations with original research, expert insight, and detailed guides. What engines cite, why comparisons carry the weight they do, and where a smaller brand starts.
+
+Read the guide (https://gerris.ai/guides/the-geo-guide/)
+
+### How does AEO put a business inside the answer? (https://gerris.ai/guides/the-aeo-guide/)
+
+AEO puts direct answers up front: pricing, comparisons, and how it works, stated where buyers ask. How an answer is built to be lifted whole.
+
+Read the guide (https://gerris.ai/guides/the-aeo-guide/)
+
+### How do you keep AI describing your brand accurately? (https://gerris.ai/guides/the-llmo-guide/)
+
+LLMO keeps AI describing your brand accurately and consistently in every engine. Where the description comes from, what goes wrong with it, and how a wrong one gets corrected.
+
+Read the guide (https://gerris.ai/guides/the-llmo-guide/)
+
+### What is answer engine optimization (AEO)? (https://gerris.ai/guides/what-is-answer-engine-optimization/)
+
+The category explainer: what AEO is, what it changes on a website and off it, how it differs from SEO, and how to measure it.
+
+Read the guide (https://gerris.ai/guides/what-is-answer-engine-optimization/)
+
+### What is generative engine optimization (GEO)? (https://gerris.ai/guides/what-is-generative-engine-optimization/)
+
+How generative AI systems find, understand, verify, and cite a business, and what GEO changes in practice.
+
+Read the guide (https://gerris.ai/guides/what-is-generative-engine-optimization/)
+
+### How do AI answers choose which businesses to name? (https://gerris.ai/guides/how-ai-answers-choose-businesses/)
+
+The money question: the entity record, the consistency check, and the citability test behind every name an AI answer gives.
+
+Read the guide (https://gerris.ai/guides/how-ai-answers-choose-businesses/)
+
+### The AI search glossary: every acronym and buzzword, defined (https://gerris.ai/guides/ai-search-glossary/)
+
+GEO, AEO, AIO, LLMO, AXO, and the rest in plain language, with the machinery and metrics behind them and a note on which ones are relabels.
+
+Read the glossary (https://gerris.ai/guides/ai-search-glossary/)
+
+### How do you read Bing’s AI Performance report? (https://gerris.ai/guides/bing-ai-performance-report/)
+
+The citation counts, cited pages, and grounding queries Bing Webmaster Tools reports for Copilot and Bing AI answers, what Topics Portfolio adds, and how to act on them.
+
+Read the guide (https://gerris.ai/guides/bing-ai-performance-report/)
+
+### GitHub Pages with Jekyll or plain HTML: which should you choose? (https://gerris.ai/guides/jekyll-or-plain-html/)
+
+Jekyll and plain HTML compared across six working sites: what each does well, where they differ, GitHub's limits, and how to choose.
+
+Read the guide (https://gerris.ai/guides/jekyll-or-plain-html/)
+
+### Why doesn't ChatGPT recommend my business? (https://gerris.ai/guides/why-chatgpt-doesnt-recommend-your-business/)
+
+Find out why ChatGPT names competitors instead of your business, and how to diagnose missing mentions, weak evidence, and inaccurate AI answers.
+
+Read the guide (https://gerris.ai/guides/why-chatgpt-doesnt-recommend-your-business/)
+
+### How do you measure AI search visibility? (https://gerris.ai/guides/how-to-measure-ai-search-visibility/)
+
+Measure AI mentions, citations, recommendation share, competitors, and referral traffic with a repeatable prompt-testing framework.
+
+Read the guide (https://gerris.ai/guides/how-to-measure-ai-search-visibility/)
+
+### How do you make a website easier for AI search to understand? (https://gerris.ai/guides/technical-seo-for-ai-search/)
+
+A technical AI search checklist covering crawlability, indexing, HTML, canonicals, schema, internal links, and rendering.
+
+Read the guide (https://gerris.ai/guides/technical-seo-for-ai-search/)
+
+### How do you write content AI search engines can cite? (https://gerris.ai/guides/how-to-write-content-for-ai-citations/)
+
+Write citable AI search content with direct answers, original evidence, expert attribution, clear structure, and verifiable claims.
+
+Read the guide (https://gerris.ai/guides/how-to-write-content-for-ai-citations/)
+
+### What is entity SEO, and why does it matter for AI search? (https://gerris.ai/guides/entity-seo-for-ai-search/)
+
+Understand entity SEO for AI search: consistent business identity, structured data, authoritative profiles, and disambiguation.
+
+Read the guide (https://gerris.ai/guides/entity-seo-for-ai-search/)
+
+### What should a professional AEO and GEO audit include? (https://gerris.ai/guides/aeo-geo-audit-checklist/)
+
+Use this AEO and GEO audit checklist to evaluate AI visibility, technical SEO, entities, citations, competitors, and deliverables.
+
+Read the guide (https://gerris.ai/guides/aeo-geo-audit-checklist/)
+
+### Why is my website not indexed by Google? (https://gerris.ai/guides/why-is-my-website-not-indexed/)
+
+Why pages get left out of Google's index, how to check yours in Search Console, and the order of fixes that gets them admitted.
+
+Read the guide (https://gerris.ai/guides/why-is-my-website-not-indexed/)
+
+### What is llms.txt, and does your business need one? (https://gerris.ai/guides/what-is-llms-txt/)
+
+The plain-text file that states what your business is, in your own words, for language models: what goes in it, what llms-full.txt adds, and what it honestly does.
+
+Read the guide (https://gerris.ai/guides/what-is-llms-txt/)
+
+### What schema markup do AI answer engines actually use? (https://gerris.ai/guides/schema-markup-for-ai-search/)
+
+The schema types answer engines actually rely on—entity, service, price, FAQ—and the point where markup that contradicts the visible page stops working.
+
+Read the guide (https://gerris.ai/guides/schema-markup-for-ai-search/)
+
+### Which AI crawlers should your robots.txt allow? (https://gerris.ai/guides/which-ai-crawlers-should-you-allow/)
+
+Search, training, and fetching bots are different crawlers with opposite consequences: which to allow by name, and where blocks hide besides robots.txt.
+
+Read the guide (https://gerris.ai/guides/which-ai-crawlers-should-you-allow/)
+
+### The three switches: what do Google's AI controls actually do? (https://gerris.ai/guides/the-three-switches/)
+
+Google offers three controls for AI use of a site's content—the Search Console generative AI setting, the Google-Extended token, and the snippet controls—and they govern three different things. What each does, what it does not do, and the settings for a business that wants to be cited.
+
+Read the guide (https://gerris.ai/guides/the-three-switches/)
+
+### How do I find the Search generative AI setting in Search Console? (https://gerris.ai/guides/search-generative-ai-setting/)
+
+The setting that decides whether your site may appear in AI Overviews and AI Mode hides in Search Console's Settings, and most owners have never seen it. The exact click path, for domain and URL-prefix properties, and how to confirm it says Include.
+
+Read the guide (https://gerris.ai/guides/search-generative-ai-setting/)
+
+### How do I update a website that was already optimized for AI search? (https://gerris.ai/guides/how-to-update-an-ai-optimized-website/)
+
+llms.txt files, AI schema packages, chunked content: Google's November 2026 documentation now states what the folklore era's work is worth. What to keep, what to correct, and what to remove.
+
+Read the guide (https://gerris.ai/guides/how-to-update-an-ai-optimized-website/)
+
+### What is query fan-out? (https://gerris.ai/guides/what-is-query-fan-out/)
+
+Google's AI runs related searches of its own behind every answer and cites the pages that support each part. How fan-out works in Google's own description, and the pages a business publishes to answer it.
+
+Read the guide (https://gerris.ai/guides/what-is-query-fan-out/)
+
+### How do reviews affect what AI answers say about your business? (https://gerris.ai/guides/how-do-reviews-affect-ai-answers/)
+
+What engines take from your reviews—the rating, the themes, the specifics—and how to build that record honestly, without buying or gating it.
+
+Read the guide (https://gerris.ai/guides/how-do-reviews-affect-ai-answers/)
+
+### How do you fix wrong information about your business in AI answers? (https://gerris.ai/guides/how-to-fix-wrong-information-in-ai-answers/)
+
+The correction sequence for wrong facts in AI answers: record the error, fix it at every source, outvote what will not change, and re-test until it moves.
+
+Read the guide (https://gerris.ai/guides/how-to-fix-wrong-information-in-ai-answers/)
+
+### How do Google AI Overviews and AI Mode pick their sources? (https://gerris.ai/guides/google-ai-overviews-sources/)
+
+What Google says it requires, how query fan-out widens the field, which controls apply, and where the traffic shows up in Search Console.
+
+Read the guide (https://gerris.ai/guides/google-ai-overviews-sources/)
+
+### How does your Google Business Profile shape AI answers? (https://gerris.ai/guides/google-business-profile-ai-answers/)
+
+The profile fields that feed local AI answers, how Google ranks local results, the guidelines that keep a profile standing, and how to bring it into line with the website.
+
+Read the guide (https://gerris.ai/guides/google-business-profile-ai-answers/)
+
+### How do you track AI referral traffic in Google Analytics 4? (https://gerris.ai/guides/ai-referral-traffic-ga4/)
+
+GA4's AI Assistant channel, ChatGPT's utm_source tag, a custom channel group for the rest, and why every count of AI traffic shows only the visible part of AI's effect.
+
+Read the guide (https://gerris.ai/guides/ai-referral-traffic-ga4/)
+
+### What is IndexNow, and does it help AI search? (https://gerris.ai/guides/what-is-indexnow/)
+
+The open protocol that tells Bing and its partners the moment a page changes: how it works, why it matters for Copilot and other AI answers, and how to set it up.
+
+Read the guide (https://gerris.ai/guides/what-is-indexnow/)
+
+### How do you set up Bing Webmaster Tools for AI search? (https://gerris.ai/guides/bing-webmaster-tools-setup/)
+
+Import every site from Search Console in minutes, check the sitemaps that came across, back up verification, and turn on IndexNow so Copilot and other Bing-fed answers can reach you.
+
+Read the guide (https://gerris.ai/guides/bing-webmaster-tools-setup/)
+
+### How do AI agents use a business website? (https://gerris.ai/guides/how-ai-agents-use-websites/)
+
+How browsing agents such as ChatGPT agent and Anthropic's hosted browser open, read, and operate a site for a buyer, how they identify themselves, and what a site needs so the errand finishes.
+
+Read the guide (https://gerris.ai/guides/how-ai-agents-use-websites/)
+
+### How do you read Google Search Console for AI search? (https://gerris.ai/guides/search-console-for-ai-search/)
+
+Read Google's dedicated generative AI report, query groups, impression share, platform properties and API. Compare AI clicks and citations without guessing.
+
+Read the guide (https://gerris.ai/guides/search-console-for-ai-search/)
+
+### How do you build a thousand pages without building a flood? (https://gerris.ai/guides/how-to-build-programmatic-pages-without-a-flood/)
+
+How programmatic page sets are built so the pages stop cannibalizing each other: the question, local facts, proof, and offer that have to differ on every page, and how to tell a craftsman from a flooder before you pay.
+
+Read the guide (https://gerris.ai/guides/how-to-build-programmatic-pages-without-a-flood/)
+
+### How do you keep a website's pages from becoming duplicates? (https://gerris.ai/guides/how-to-audit-a-website-for-duplicate-pages/)
+
+The standing audit that keeps a large site's pages from collapsing into duplicates: what the rounds check on every page, the sibling standard separated pages have to meet, what Google does to a site that floods instead, and what rescuing one flooded site actually took.
+
+Read the guide (https://gerris.ai/guides/how-to-audit-a-website-for-duplicate-pages/)
+
+### How do you turn a manufacturer's feed into premium pages? (https://gerris.ai/guides/how-to-make-imported-products-different/)
+
+What a store adds after it imports a manufacturer's database: bespoke alt text, a title and snippet description of its own, and its own schema for every SKU, and a narrative description—the J. Peterman premium snow job—that takes an identical product out of the price comparison.
+
+Read the guide (https://gerris.ai/guides/how-to-make-imported-products-different/)
+
+### Don't Spook Google: why AI search rewards the website that never moved (https://gerris.ai/guides/dont-spook-google/)
+
+Every AI citation lives at a URL, and a migration restarts that URL's record from zero. What not to change, what each change costs, and how to improve the site you already have.
+
+Read the guide (https://gerris.ai/guides/dont-spook-google/)
+
+### Search Generative AI: Include or Exclude, Decided (https://gerris.ai/guides/search-generative-ai-include-or-exclude/)
+
+The Search Console generative AI setting decides whether a property can be grounded on and cited in AI Overviews and AI Mode. What Include and Exclude each do, what each costs and buys, why the decision is per property, and the setting Gerris runs on its own properties.
+
+Read the guide (https://gerris.ai/guides/search-generative-ai-include-or-exclude/)
+
+### Knowledge Panels Are an AI Source (https://gerris.ai/guides/knowledge-panels-are-an-ai-source/)
+
+The Google knowledge panel, the Wikidata record beneath it, and the AI answer about a business are the same facts in three forms. How engines draw on the knowledge graph, which facts the record carries, and how a business keeps its site, its Wikidata item, its panel, and its profiles stating one set of facts.
+
+Read the guide (https://gerris.ai/guides/knowledge-panels-are-an-ai-source/)
+
+### Sentiment in AI Answers (https://gerris.ai/guides/sentiment-in-ai-answers/)
+
+How to measure whether AI engines describe a business well or badly: a fixed prompt set asked on a schedule, repeated runs, scoring descriptions as favorable, neutral, unfavorable, or wrong, the sources that move the description, and the limit that sentiment follows the underlying record.
+
+Read the guide (https://gerris.ai/guides/sentiment-in-ai-answers/)
+
+### Why are pages in my sitemap not indexed by Google? (https://gerris.ai/guides/why-are-pages-in-my-sitemap-not-indexed/)
+
+A sitemap lists URLs; it does not link them or admit them to the index. What a full crawl of one large site found when its sitemap was set against its link graph, and the fixes that get listed pages indexed.
+
+Read the guide (https://gerris.ai/guides/why-are-pages-in-my-sitemap-not-indexed/)
+
+### After the holidays, check what AI answers say about you (https://gerris.ai/guides/after-the-holidays-check-what-ai-answers-say-about-you/)
+
+The holidays end on a date, but AI answers keep quoting seasonal hours, prices, and offers. The January check: ask the buyer questions, record the stale claims, fix them at the source, and re-test.
+
+Read the guide (https://gerris.ai/guides/after-the-holidays-check-what-ai-answers-say-about-you/)
+
+### How does a seasonal business become the answer AI engines give in winter? (https://gerris.ai/guides/seasonal-businesses-in-ai-search/)
+
+What the engines read before they name a snow removal, plumbing, or HVAC company in winter, and what has to be true and current on the business's own pages and listing.
+
+Read the guide (https://gerris.ai/guides/seasonal-businesses-in-ai-search/)
+
+## What should you read first?
+
+Start with the four discipline guides above—The SEO Guide, The GEO Guide, The AEO Guide, and The LLMO Guide—for what each discipline earns and how. Read the money-question guide first if you want the money question: why the answer names your competitor and skips you. Read the AEO guide first if you want the category defined before you buy anything in it. Read the GEO guide if your question is mechanical: what the generative systems do with your site between the crawl and the answer. Keep the glossary (https://gerris.ai/guides/ai-search-glossary/) open for any acronym a vendor uses on you. When the question is what the work produced, read the Search Console (https://gerris.ai/guides/search-console-for-ai-search/), Google Analytics 4 (https://gerris.ai/guides/ai-referral-traffic-ga4/), and Bing AI Performance (https://gerris.ai/guides/bing-ai-performance-report/) guides together.
+
+## Who writes these guides?
+
+Chris Abraham, who leads Gerris. Websites since 1994, SEO since 1998, and the last several years spent on the answer engines that now sit on top of search. The guides state the working method behind the services (https://gerris.ai/services/) in the open, at the length the subject needs. When the method changes because the engines changed, the guides are updated and the date on the page moves with them.
+
+Read next: What is answer engine optimization (AEO)? (https://gerris.ai/guides/what-is-answer-engine-optimization/)
 ---
 
 # Guide: What is answer engine optimization (AEO)?: https://gerris.ai/guides/what-is-answer-engine-optimization/
@@ -483,225 +898,369 @@ See the AI Visibility Audit Book a call
 
 # The AI search glossary: https://gerris.ai/guides/ai-search-glossary/
 
+Home (https://gerris.ai/) › Guides (https://gerris.ai/guides/) › AI search glossary
+
+## The AI search glossary: every acronym and buzzword, defined
+
 AI search has produced more acronyms in three years than SEO produced in twenty. GEO, AEO, AIO, LLMO, AXO, SXO, GPTO, and a dozen more turn up in agency pitches, often for the same work under a different name. This glossary defines each one in plain language, says which describe a real method and which are relabels, and adds the technical terms and metrics that come with them. The definitions are checked against primary sources where one exists, listed at the end.
+
 The short version: almost every acronym here means making a business easy for AI systems to find, understand, verify, and cite. Google's own documentation says there are no additional requirements or special optimizations needed to appear in AI Overviews or AI Mode, and no new machine-readable files or markup. Ask anyone who sells one of these acronyms to name the tasks, the evidence they will collect, and how the result will be measured. The tasks matter; the acronym does not.
+
+The acronyms (#the-acronyms) · The machinery (#the-machinery) · Content and authority (#content-and-authority) · The metrics (#the-metrics) · Which name real work (#which-matter)
 
 ## The acronyms
 
 Most of these name the same job: getting a business found, described correctly, and cited by AI systems. The differences are usually in who is selling the label.
 
-**AAIO (agentic AI optimization) and AXO (agentic experience optimization)**
+### AAIO (agentic AI optimization) and AXO (agentic experience optimization)
+
 Preparing a website for AI agents that act for a person: comparing options, filling forms, booking, buying. The practical work is old-fashioned: real buttons and links, labeled form fields, prices and stock stated in text, and checkout steps a machine can follow. Accessible sites are already most of the way there.
 
-**AEO (answer engine optimization)**
-Work aimed at being the answer an AI assistant, voice assistant, or answer box gives to a question. Gerris has a full guide: What is answer engine optimization? (/guides/what-is-answer-engine-optimization/)
+### AEO (answer engine optimization)
 
-**AI SEO and AISO (AI search optimization)**
+Work aimed at being the answer an AI assistant, voice assistant, or answer box gives to a question. Gerris has a full guide: What is answer engine optimization? (https://gerris.ai/guides/what-is-answer-engine-optimization/)
+
+### AI SEO and AISO (AI search optimization)
+
 Broad labels for SEO adapted to AI search, or for SEO done with AI tools. The phrase covers both meanings in the wild, so it says little until the seller describes the actual tasks.
 
-**AIO**
+### AIO
+
 Used two ways. Some agencies mean AI optimization, an umbrella for all AI visibility work; others mean AI Overviews optimization, earning citations in Google's AI Overviews specifically. When someone sells AIO, the first question is which one.
 
-**ASO (agentic search optimization)**
+### ASO (agentic search optimization)
+
 Optimizing to be found, evaluated, and acted on by AI agents that research, shortlist, and transact on a person's behalf, not only to be cited in an answer. The agent is the visitor: it compares options, checks prices and terms, and completes steps, so the site has to hold up to a reader that never sees the design. The label collides with App Store Optimization, which has used the same three letters for years, so expect confusion until one usage wins.
 
-**AVO (AI visibility optimization)**
+### AVO (AI visibility optimization)
+
 Another umbrella label for improving how often and how accurately AI answers mention a brand. Functionally the same work as GEO and AEO.
 
-**GAIO (generative AI optimization) and GSO (generative search optimization)**
+### GAIO (generative AI optimization) and GSO (generative search optimization)
+
 Alternate names for GEO, used by agencies that wanted a label of their own.
 
-**GEO (generative engine optimization)**
-Making a business easy for generative AI systems to find, understand, verify, and cite. The term comes from a research paper of that name by Pranjal Aggarwal and colleagues, first posted in November 2023 and accepted to KDD 2024, which reported that some content changes raised visibility in generative engine responses by up to 40 percent. Gerris explains the practice in What is generative engine optimization? (/guides/what-is-generative-engine-optimization/)
+### GEO (generative engine optimization)
 
-**GPTO (ChatGPT optimization)**
+Making a business easy for generative AI systems to find, understand, verify, and cite. The term comes from a research paper of that name by Pranjal Aggarwal and colleagues, first posted in November 2023 and accepted to KDD 2024, which reported that some content changes raised visibility in generative engine responses by up to 40 percent. Gerris explains the practice in What is generative engine optimization? (https://gerris.ai/guides/what-is-generative-engine-optimization/)
+
+### GPTO (ChatGPT optimization)
+
 GEO aimed at one engine. Optimizing for a single assistant is a weak plan when buyers use several, and the underlying work is the same for all of them.
 
-**LLMO (large language model optimization) and LLM SEO**
+### LLMO (large language model optimization) and LLM SEO
+
 Shaping what large language models say about a brand: consistent facts, a clear entity, and outside sources a model will trust. In practice it overlaps GEO almost completely.
 
-**Search everywhere optimization**
+### Search everywhere optimization
+
 The idea that visibility now depends on many platforms at once, including YouTube, Reddit, TikTok, Amazon, and the AI assistants, along with Google. The observation is fair: AI answers draw heavily on forums and video. The label adds no new technique.
 
-**SEO (search engine optimization)**
+### SEO (search engine optimization)
+
 Making a site crawlable, indexable, and worth ranking in search engines. Every AI label above still depends on it, because AI systems retrieve from search indexes and crawled pages.
 
-**SEO 2.0**
+### SEO 2.0
+
 A marketing name for SEO that accounts for AI answers. It describes a sales pitch more than a method.
 
-**SIO (search intent optimization)**
+### SIO (search intent optimization)
+
 Matching pages to what a searcher is trying to do. This has been a core part of SEO for well over a decade under the name search intent.
 
-**SXO (search experience optimization)**
+### SXO (search experience optimization)
+
 Combining search visibility with the experience after the click: speed, clarity, and a page that answers the question. With AI answers, part of that experience now happens before any click, in the summary itself.
 
-**VEO (voice engine optimization)**
+### VEO (voice engine optimization)
+
 Optimizing for spoken answers from voice assistants. The work is the same as AEO: short, direct answers in plain language, attached to a clear entity.
 
 ## The machinery
 
 These terms describe how AI search actually works. They are worth learning, because they explain what a site can and cannot influence.
 
-**Agentic browser**
+### Agentic browser
+
 A browser with an AI agent built in that can carry out multi-step tasks for its user. OpenAI's ChatGPT Atlas and Perplexity's Comet are examples. They read pages through the same structure screen readers use, which is why semantic HTML matters to them.
 
-**Agentic commerce protocols**
+### Agentic commerce protocols
+
 The plumbing that lets AI agents transact: presenting products, taking payment, and completing a checkout inside the conversation. Three open protocols divide the work. ACP (Agentic Commerce Protocol), from OpenAI and Stripe, connects an agent to a merchant's existing commerce systems and sits under instant checkout in ChatGPT. AP2 (Agent Payments Protocol), from Google, covers the payment itself, including proof that the buyer authorized the agent to spend. UCP (Universal Commerce Protocol) is an open standard for the whole transaction between agents, storefronts, and payment providers.
 
-**Agentic RAG**
+### Agentic RAG
+
 Retrieval run by an AI agent that decides for itself when to search again, which tools to use, and when it has enough to answer. Deep research features in the major assistants work this way.
 
-**AI crawler**
+### AI crawler
+
 A bot that fetches web pages for an AI company, either to train models or to answer questions live. OpenAI, for example, runs separate bots for each job and treats each robots.txt setting independently: blocking GPTBot (training) does not block OAI-SearchBot (ChatGPT search).
 
-**AI Overviews and AI Mode**
-Google's two generative search surfaces. AI Overviews is the summary at the top of some results pages, the successor to the Search Generative Experience test; AI Mode is the separate conversational search that uses query fan-out. Google says there are no extra requirements to appear in either beyond ordinary SEO, and their traffic is counted in Search Console's regular Performance report under the Web search type.
+### AI Overviews and AI Mode
 
-**AIPREF**
+Google's two generative search surfaces. AI Overviews is the summary at the top of some results pages, the successor to the Search Generative Experience test; AI Mode is the separate conversational search that uses query fan-out. Google's ordinary Search totals include their traffic; its dedicated Generative AI report now breaks out AI feature impressions, clicks and CTR together. Eligibility depends on indexing, snippet eligibility and the Search generative AI control.
+
+### AIPREF
+
 An IETF effort to standardize how publishers declare what AI systems may do with their content, separating training use from search and answer use. The preferences are expressed through robots.txt and related signals, so one statement covers the whole site instead of page-by-page negotiation. This site's robots.txt already carries AIPREF lines.
 
-**Answer engine**
+### Answer engine
+
 Any system that replies to a question with a written answer instead of a list of links: ChatGPT, Perplexity, Gemini, Copilot, Claude, and Google's AI Mode among them.
 
-**Chunking**
+### Chunking
+
 Splitting a long document into shorter passages so a retrieval system can index and return each one separately. For a website, the lesson is that each section should make sense on its own, with a heading that says what it covers.
 
-**ClaudeBot, Claude-SearchBot, Claude-User, and Claude-Agent**
+### ClaudeBot, Claude-SearchBot, Claude-User, and Claude-Agent
+
 Anthropic's four user agents. ClaudeBot collects content that may be used for training, Claude-SearchBot improves Claude's search results, Claude-User fetches a page when a person's question needs it, and Claude-Agent identifies the browsers Anthropic hosts for Claude to complete tasks for users. Each can be allowed or blocked separately in robots.txt.
 
-**Crawler economics**
+### Context window
+
+The amount of text a model can hold in mind while it composes one answer, measured in tokens. Retrieval exists because the window is finite: the system fetches a few passages that fit, and everything outside them might as well not exist for that answer.
+
+### Crawler economics
+
 The emerging economics of AI crawling: what a site gives up, and what it gets back, when AI bots fetch its pages. Its parts now have names. Pay-per-crawl arrangements charge AI companies for access that used to be free. The crawl-to-referral ratio counts how much crawling a site absorbs for each visit a crawler sends back. RSL (Really Simple Licensing) is a machine-readable license a publisher attaches to content to state the terms of AI use. Cloudflare's Content Signals Policy is a robots.txt extension for declaring whether content may be used for search, for AI answers, and for training. Web Bot Auth lets an agent sign its requests cryptographically, so a site can verify which agent is actually asking.
 
-**Embedding (vector embedding)**
+### Embedding (vector embedding)
+
 A list of numbers that represents the meaning of a passage, so a system can find passages close in meaning to a question even when the words differ. Talk of measuring a brand's semantic distance from a prompt describes this math. No website owner can see or set those numbers directly.
 
-**Google-Extended**
+### Google-Extended
+
 A robots.txt product token Google uses to let publishers decide whether crawled content may be used for training Gemini models and for grounding. Google states that it does not affect a site's inclusion in Google Search and is not a ranking signal.
 
-**GraphRAG**
+### GraphRAG
+
 Retrieval over a knowledge graph of entities and relationships instead of, or alongside, similar text passages. Microsoft Research described it in an April 2024 paper by Darren Edge and colleagues: a language model extracts the entities and relationships from a collection, groups closely related entities into communities, summarizes each community, and builds answers from those summaries. It handles questions that span a whole collection or connect several sources better than passage retrieval, and adds little for single-fact lookups. A lighter variant, LazyGraphRAG (November 2024), brought indexing cost down to that of vector retrieval, 0.1 percent of full GraphRAG. It rewards sites whose facts about people, places, and organizations are stated the same way everywhere, because those facts become the nodes.
 
-**Grounding**
+### Grounding
+
 Anchoring an AI answer in sources retrieved at the time of the question rather than in training memory alone. Grounded answers are the ones that carry citations, which makes grounding the moment a website can earn a link.
 
-**Grounding queries**
+### Grounding queries
+
 The searches an AI system actually ran while assembling an answer, which often differ from what the user typed. Bing Webmaster Tools now shows a sample of them for pages it cited.
 
-**Hybrid retrieval**
+### Hybrid retrieval
+
 Finding passages two ways at once: keyword matching (the classic method, often BM25) and meaning matching through embeddings, then merging the results. It is why both the exact words buyers use and clear, plain explanations help a page get retrieved.
 
-**llms.txt**
-A proposed Markdown file at a site's root that summarizes the site and links its key pages for language models. It is a proposal, and AI companies have not committed to reading it, but it costs little and this site publishes one: gerris.ai/llms.txt (/llms.txt).
+### llms.txt
 
-**MCP (Model Context Protocol)**
+A proposed Markdown file at a site's root that summarizes the site and links its key pages for language models. It is a proposal, and AI companies have not committed to reading it; Google has stated in writing that Google Search does not use it. It costs little, other assistants and agents do read it, and this site publishes one: gerris.ai/llms.txt (https://gerris.ai/llms.txt).
+
+### MCP (Model Context Protocol)
+
 An open protocol, introduced by Anthropic in November 2024, that lets AI assistants connect to outside tools and data sources in a standard way. For a business, MCP matters when it wants assistants to query its own systems, such as inventory or bookings, directly.
 
-**OAI-SearchBot**
+### OAI-SearchBot
+
 OpenAI's crawler for ChatGPT's search features. OpenAI says blocking it keeps a site out of ChatGPT search answers, though the site can still appear as a navigational link.
 
-**Query fan-out**
+### Passage ranking
+
+The ranking of individual passages, not whole pages, for retrieval into an answer. A page can rank modestly in search while one of its passages is the strongest match for a question, which is why answer-shaped sections get cited from pages that never reach the first results page.
+
+### Query fan-out
+
 Google's own term for how AI Mode works: it breaks a question into subtopics and issues many searches at once on the user's behalf, then writes one answer from the results. Google described it in May 2025. A page can be cited for a subquestion the user never typed.
 
-**RAG (retrieval-augmented generation)**
+### RAG (retrieval-augmented generation)
+
 A design in which a system first retrieves relevant passages from an index, then has a language model write its answer from them, usually with citations. The approach was named in a 2020 research paper by Patrick Lewis and colleagues. AI search assistants are RAG systems built on web indexes. Retrieval is the weak point: when the wrong passages come back, the answer is wrong with full confidence, which is why being the clearest, most retrievable source on a question matters more than being one of many.
 
-**Reranker**
+### Reranker
+
 A second model that rescores the top passages a retriever found and puts the most relevant first, before the answer is written. Passages that answer the question directly tend to survive reranking.
+
+### Search Generative AI
+
+A Search Console control for whether a property's content and links can appear in or ground Google's supported generative AI features. It is not a reporting toggle and does not change ordinary Search rankings. See the setting guide (https://gerris.ai/guides/search-generative-ai-setting/).
+
+### Semantic search
+
+Retrieval by meaning rather than by matching words: the system encodes a question and candidate passages as vectors and returns the passages nearest in meaning. It is why a page can be cited for a question it never phrases in the searcher’s words, and why clear statements beat keyword repetition.
 
 ## Content and authority
 
 These describe what makes a source worth citing. Most are new names for what good publishers and good PR have always done.
 
-**Answer blocks and passage-level optimization**
+### Answer blocks and passage-level optimization
+
 Writing each section so it stands alone: a heading phrased as the question, and a direct answer in the first sentence or two beneath it. AI systems lift passages, and a passage that needs the paragraph before it to make sense gets skipped.
 
-**Attribute list**
+### Attribute list
+
 The short set of facts and differentiators a business wants AI answers to repeat about it: what it does, where, for whom, and what sets it apart. Writing one down is useful, because consistency across the web is what lets engines repeat it.
 
-**Brand co-occurrence**
+### Brand mention
+
+A naming of a brand in text a model can read, with or without a link. Mentions are training data and retrieval evidence at once: the engines learn which businesses belong to a market from how often, and in what company, each name appears.
+
+### Brand co-occurrence
+
 How often a brand's name appears near the topics, places, and descriptions it wants to be known for, on sites other than its own. It is the AI-era name for being mentioned in the right company, which is earned through press, reviews, and community, and cannot be faked at scale without risk.
 
-**Claim layer**
+### Claim layer
+
 Gerris' name for the structured statements a business publishes about itself so machines can read them directly: entity schema, FAQ markup, llms.txt, and one canonical description of what the business is.
 
-**Entity**
+### Entity
+
 A specific, identifiable thing, such as a person, business, product, or place, that search engines and AI systems track as one item across many sources. Entity-first SEO means making sure every source describes the same entity the same way.
 
-**FAQ markup**
+### Entity disambiguation
+
+The work of separating one entity from others that share its name, and merging records that describe the same entity under different names. Engines do it with identifiers, addresses, and consistent descriptions; a business helps by stating the same facts the same way everywhere.
+
+### FAQ markup
+
 FAQPage structured data. Google deprecated the FAQ rich result and stopped showing it in Search on May 7, 2026, so the markup no longer earns an expanded listing. It still describes a page's questions and answers in a form any machine can read, and the questions themselves remain useful on the visible page.
 
-**Information gain and non-commodity content**
+### Information gain and non-commodity content
+
 What a page adds that other pages on the topic do not: original data, first-hand experience, a tested method, a named expert. Pages with something new to say have a reason to be cited; pages that restate the consensus do not. Google has described the same quality as content that is original and non-commodity.
 
-**Knowledge graph**
+### Knowledge graph
+
 A database of entities and the relationships between them. Google's Knowledge Graph feeds its knowledge panels, and AI systems build similar structures. Knowledge graph alignment means your schema, profiles, and listings all agree.
 
-**LLM seeding**
+### Knowledge panel
+
+The fact box Google displays for a known entity, assembled from its knowledge graph. The panel matters to AI search because assistants draw on the same graph: an error in the panel tends to reappear, worded differently, inside generated answers.
+
+### LLM seeding
+
 Deliberately placing a brand's facts and presence in the sources models already trust and retrieve: reference works, community forums, review sites, and best-of lists. Answers are synthesized from a consensus of sources, so the work is getting the brand into that consensus, accurately and in the right company, instead of only publishing on its own site.
 
-**Prompt-to-publish loop**
+### NAP consistency
+
+Name, address, and phone number written identically on a website, its Google Business Profile, and its directory listings. Retrieval systems reconcile sources before they cite them, and conflicting NAP data gives them two half-entities instead of one whole one.
+
+### Prompt-to-publish loop
+
 Researching the questions buyers put to AI assistants and publishing pages that answer them. This is keyword research with longer queries, and it works best when each answer lives on one page instead of many near-duplicates.
+
+### Sentiment
+
+The tone of the record an engine retrieves about a brand: the praise and complaints inside reviews, coverage, and forum threads. Answers inherit the sentiment of their sources, so a business with a badly described record is described badly by every assistant that reads it.
+
+### Wikidata
+
+The structured database behind Wikipedia, one record per entity, holding names, dates, places, and external identifiers in machine-readable form. Knowledge graphs ingest it directly, which makes a company’s Wikidata record one of the few entity facts it can help keep accurate.
+
+### Wikipedia
+
+The encyclopedia whose articles feed knowledge graphs and model training corpora. A company cannot write its own article and must not pay for undisclosed editing, but it can flag factual errors on the talk page with sources, which is where corrections legitimately begin.
 
 ## The metrics
 
 Measurement in AI search is young, and every tool measures a sample. These terms are useful when the method behind them is stated.
 
-**AI citation rate**
+### AI citation rate
+
 The share of answers, across a fixed set of questions, that link to or footnote your domain. It only means something when the question set, engines, dates, and location are written down and repeated the same way.
 
-**AI Performance (Bing Webmaster Tools)**
-A report Microsoft introduced in public preview on February 10, 2026. It shows how often a site is cited as a source in Microsoft Copilot and in AI-generated summaries in Bing: total citations, the average number of cited pages, per-URL citation counts, and sampled grounding queries. See how to read Bing’s AI Performance report (/guides/bing-ai-performance-report/).
+### AI Performance (Bing Webmaster Tools)
 
-**Citation gap**
+A report Microsoft introduced in public preview on February 10, 2026. It shows how often a site is cited as a source in Microsoft Copilot and in AI-generated summaries in Bing: total citations, the average number of cited pages, per-URL citation counts, and sampled grounding queries. See how to read Bing’s AI Performance report (https://gerris.ai/guides/bing-ai-performance-report/).
+
+### Citation gap
+
 The questions, and the sources credited on them, where competitors are cited and your business is absent. Mapped out, the gap is the working plan for closing the distance: which questions are worth answering, and which sources are worth being present in.
 
-**Citation share**
+### Citation persistence
+
+Whether a source keeps its citations across repeated runs of the same questions over weeks. A citation that appears once is an accident of sampling; persistence is the sign the source has become the default evidence for that question.
+
+### AI impression share (Google)
+
+The proportion of AI responses in a related query group showing at least one link to a verified property, reported in percentage bands where eligible. Not Bing citation share, a rank or traffic share.
+
+### Search Analytics API generative AI scope
+
+An optional request parameter, scope=generativeAi, that returns supported generative AI feature clicks, impressions and CTR. It does not provide individual AI queries or average position. See the Search Console guide (https://gerris.ai/guides/search-console-for-ai-search/).
+
+### Citation share
+
 A site's share of all citations for a given grounding query or set of questions: your citations divided by the citations credited to every site for that query. Bing Webmaster Tools' AI Performance report presents citation share in this form. It measures a share of the evidence an answer was built from, which is related to, but not the same as, ranking.
 
-**Cross-model visibility**
+### Cross-model visibility
+
 How consistently a brand appears across different AI systems, such as ChatGPT, Claude, Gemini, Perplexity, and Copilot. Engines draw on different sources, so a brand can be named by one and missing from another.
 
-**Ghost citations**
+### First-mention position
+
+Where a brand first appears inside an answer: the opening sentence, the middle list, or the closing aside. Readers and buyers weight the first names most, so position is reported alongside mention rate in a serious visibility audit.
+
+### Ghost citations
+
 Citations to a page that never name the brand in the answer text: the source is credited in the footnotes, and the brand itself stays invisible to the reader. The mirror case is a mention with no citation behind it, where the engine names the brand but credits nothing. Both are counted apart from ordinary citations and mentions, because each is visibility that did not fully land.
 
-**Hallucination rate**
+### Hallucination rate
+
 How often AI answers state something false about a business: wrong prices, closed locations, invented services. Every wrong fact has a source or a gap behind it, and tracing that source is the start of the fix.
 
-**Mention rate**
+### Mention rate
+
 How often an AI answer names a brand, with or without a link. Mentions and citations are separate measures: a brand can be named without its site being cited, and a site can be cited for a fact without the brand being recommended.
 
-**Prompt monitoring, prompt panels, and prompt volume**
+### Model refresh
+
+A new version of a model or a rebuilt index replacing the one that produced last month’s answers. Refreshes are why AI visibility moves without any change on the measured site, and why every report carries the dates and model names it ran against.
+
+### Prompt monitoring, prompt panels, and prompt volume
+
 Tools that run a fixed set of questions through AI assistants on a schedule and record the answers. A prompt panel is that question set; prompt volume is an estimate of how often people ask something similar. Volume figures are modeled estimates, since no AI company publishes query counts the way search engines publish keyword data.
 
-**Recommendation rate and shortlist inclusion**
+### Recommendation rate and shortlist inclusion
+
 How often an answer engine not only mentions a business but recommends it, or includes it in the shortlist of candidates it puts forward. A mention says the engine knows the business exists; a recommendation spends the engine's credibility on it. The rate is tracked separately from mention rate because the two move separately.
 
-**Share of model and share of answer**
+### Share of model and share of answer
+
 The AI version of share of voice: how often an assistant names your brand compared with competitors across a set of prompts. Because answers vary from run to run, a single check proves little; repeated, dated runs show the trend.
 
-**Zero-click visibility**
+### Zero-click visibility
+
 Presence in answers that users read without visiting any website. Rankings and mentions can grow while clicks fall, so reports should track both.
 
 ## Which of these names real work?
 
 Three ideas carry the weight. The first is that AI systems retrieve from search indexes and crawled pages, so technical SEO still decides whether a site can be found at all. The second is that answers are assembled from many sources, so the facts on a business's own site, its Google Business Profile, its listings, and the press about it have to agree. The third is that citations go to pages with something worth citing: original evidence, clear answers, and an identifiable author. Every acronym above is a way of packaging some part of those three.
-For the measurement side, the guide to how AI answers choose which businesses to name (/guides/how-ai-answers-choose-businesses/) walks through the entity record, the consistency check, and the citability test. For definitions of traditional SEO terms, such as canonical tags, crawl budget, and soft 404s, see the glossaries on christopherabraham.com (https://christopherabraham.com/guides/glossary/) and gerriscorp.com (https://gerriscorp.com/guides/glossary/).
+
+For the measurement side, the guide to how AI answers choose which businesses to name (https://gerris.ai/guides/how-ai-answers-choose-businesses/) walks through the entity record, the consistency check, and the citability test. For definitions of traditional SEO terms, such as canonical tags, crawl budget, and soft 404s, see the glossaries on christopherabraham.com (https://christopherabraham.com/guides/glossary/) and gerriscorp.com (https://gerriscorp.com/guides/glossary/).
 
 ## Sources
 
 - Aggarwal et al., GEO: Generative Engine Optimization (arXiv, 2023; KDD 2024) (https://arxiv.org/abs/2311.09735)
+
 - Lewis et al., Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (2020) (https://arxiv.org/abs/2005.11401)
+
 - Edge et al., From Local to Global: A Graph RAG Approach to Query-Focused Summarization (2024) (https://arxiv.org/abs/2404.16130)
+
 - Microsoft Research: LazyGraphRAG (November 25, 2024) (https://www.microsoft.com/en-us/research/blog/lazygraphrag-setting-a-new-standard-for-quality-and-cost/)
-- Google Search Central: AI features and your website (https://developers.google.com/search/docs/appearance/ai-features)
+
+- Google Search Central: AI features and your website (https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+
 - Google: AI Mode update and query fan-out (May 20, 2025) (https://blog.google/products/search/google-search-ai-mode-update/)
+
 - Google Search Central: FAQ rich result deprecation (May 2026) (https://developers.google.com/search/docs/appearance/structured-data/faqpage)
+
 - Google Search Central: Google's common crawlers and Google-Extended (https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers)
+
 - OpenAI: Overview of OpenAI crawlers (https://developers.openai.com/api/docs/bots)
+
 - Anthropic: How Anthropic's crawlers work and how to block them (https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler)
+
 - Bing Webmaster Blog: Introducing AI Performance in Bing Webmaster Tools (February 10, 2026) (https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview)
+
 - The llms.txt proposal (https://llmstxt.org/)
 
+Read next: What is answer engine optimization (AEO)? (https://gerris.ai/guides/what-is-answer-engine-optimization/) and What is generative engine optimization (GEO)? (https://gerris.ai/guides/what-is-generative-engine-optimization/)
 ---
 
 # CV and résumé of Chris Abraham: https://gerris.ai/about/cv/
@@ -769,40 +1328,52 @@ Email chris@gerris.ai (mailto:chris@gerris.ai), or call or text +1 202-352-5051 
 
 # How do you read Bing’s AI Performance report?: https://gerris.ai/guides/bing-ai-performance-report/
 
+Home (https://gerris.ai/) › Guides (https://gerris.ai/guides/) › Bing AI Performance
+
+## How do you read Bing’s AI Performance report?
+
 Bing's AI Performance report shows site owners, in Microsoft's own numbers, how often its AI answers cite their pages. It lives in Bing Webmaster Tools, Microsoft introduced it as a public preview on February 10, 2026, and in October 2026 it gained a beta view called Topics Portfolio. This guide explains what each number means, what Microsoft says the numbers do not mean, and how to turn them into work on a site.
 
 ## What does the AI Performance report measure?
 
-It measures citations: the times a page from your site is shown as a source in an AI-generated answer. Microsoft says the report covers Microsoft Copilot, AI-generated summaries in Bing, and select partner integrations, which it does not name. Microsoft calls the release an early step toward tooling for generative engine optimization.
+It measures citations: the times a page from your site is shown as a source in an AI-generated answer. Microsoft says the report covers Microsoft Copilot, AI-generated summaries in Bing, and select partner integrations, which it does not name. Microsoft calls the release an early step toward tooling for generative engine optimization (https://gerris.ai/guides/what-is-generative-engine-optimization/).
 
 ## What does each number mean?
 
-**Total Citations**
+### Total Citations
+
 The total number of citations shown as sources in AI answers during the time frame you pick. Microsoft counts them without indicating where in an answer they appeared or how they were presented.
 
-**Average Cited Pages**
+### Average Cited Pages
+
 The average number of distinct pages from your site shown as sources per day. Microsoft says it does not indicate ranking, authority, or the role a page played.
 
-**Grounding queries**
+### Grounding queries
+
 The phrases the AI used when it retrieved the content it cited. Microsoft says the data is a sample of overall citation activity.
 
-**Page-level citation activity**
+### Page-level citation activity
+
 Citation counts for specific URLs on your site over the selected dates, reflecting how often each page is cited, not its importance or placement.
 
-**Visibility trends**
+### Visibility trends
+
 A timeline of how citation activity changes over time across the AI experiences the report covers.
 
 ## Why don't grounding queries match my keywords?
 
-A grounding query is the search the AI ran, which is rarely the question a person typed. An assistant breaks a question into smaller searches, the same pattern Google calls query fan-out (/guides/ai-search-glossary/#query-fan-out), and cites whatever answers each piece best. A page about roof repair in Arlington can be cited for a grounding query about permit rules that nobody ever typed into a search box. That makes the list valuable: it shows the subquestions your pages already answer, in the AI's own words, and it is a sample, so read it as evidence of patterns, not a complete log.
+A grounding query is the search the AI ran, which is rarely the question a person typed. An assistant breaks a question into smaller searches, the same pattern Google calls query fan-out (https://gerris.ai/guides/ai-search-glossary/#query-fan-out), and cites whatever answers each piece best. A page about roof repair in Arlington can be cited for a grounding query about permit rules that nobody ever typed into a search box. That makes the list valuable: it shows the subquestions your pages already answer, in the AI's own words, and it is a sample, so read it as evidence of patterns, not a complete log.
 
 ## What does Topics Portfolio add?
 
 Topics Portfolio, introduced as a beta on October 13, 2026, groups the grounding queries where your site appears into broader themes, and shows the market around each one:
 
 - Topic size: the approximate total citations across all sites for that theme, a measure of how much AI search demand it carries.
+
 - Sites cited: how many sites appear for the theme's queries, which shows how crowded it is.
+
 - Queries: the approximate number of distinct grounding queries in the theme.
+
 - Opportunity queries: queries where other sites are cited and yours is not, with citation volumes shown as ranges.
 
 Microsoft is plain about the limits: the topic grouping is AI-generated and can be imperfect, the sizes are approximate, branded queries can show up as opportunities, and the figures are meant as directional signals for planning, not a precise ledger. Topics with too little data are not shown at all.
@@ -812,37 +1383,48 @@ Microsoft is plain about the limits: the topic grouping is AI-generated and can 
 Read it in four passes, month over month, with the same date range each time:
 
 - Which pages are cited, and which are not. Compare the cited pages with the pages you want cited: services, locations, and the canonical statement of what the business is. A blog post cited while the service page is absent is a structure problem, usually fixable.
+
 - What the grounding queries ask. Turn recurring subquestions into headings, and answer each directly in the first sentence under it, so the passage stands on its own.
+
 - Where the opportunities sit. An opportunity query in a crowded topic is a harder win than one in a topic few sites answer. Start where the topic is real and the field is thin.
+
 - Whether the trend moved after the fix. Record the date of every change, then read the timeline against it. A citation count that rises across unrelated pages at once is more likely a change in the engine than in the site.
 
 ## What does Microsoft recommend to earn more citations?
 
-Microsoft's own advice is ordinary good publishing: strengthen depth and expertise, use clear headings, tables, and FAQ sections, support claims with examples, data, and cited sources, keep content fresh and accurate, and reduce ambiguity across formats. It also points site owners to IndexNow, so changed pages reach Bing quickly, and local businesses to Bing Places for Business. Bing says it respects robots.txt and other control mechanisms, so a site that blocks Bingbot will not show up here.
+Microsoft's own advice is ordinary good publishing: strengthen depth and expertise, use clear headings, tables, and FAQ sections, support claims with examples, data, and cited sources, keep content fresh and accurate, and reduce ambiguity across formats. It also points site owners to IndexNow (https://gerris.ai/guides/what-is-indexnow/), so changed pages reach Bing quickly, and local businesses to Bing Places for Business. Bing says it respects robots.txt and other control mechanisms, so a site that blocks Bingbot will not show up here.
 
 ## What can't the report tell you?
 
-It covers Microsoft's experiences only. What ChatGPT, Perplexity, Claude, Gemini, or Google's AI Overviews say about a business needs its own measurement: a fixed set of buyer questions, run on a schedule, with the answers recorded. Google counts AI Overviews and AI Mode traffic inside the ordinary Performance report in Search Console, with no separate citation view. Bing's report shows Microsoft's citations directly, which makes it a useful calibration point for the rest.
+It covers Microsoft's experiences only. What ChatGPT, Perplexity, Claude, Gemini, or Google's AI Overviews (https://christopherabraham.com/guides/missing-from-ai-overviews/) say about a business needs its own measurement: a fixed set of buyer questions, run on a schedule, with the answers recorded. Google's dedicated Generative AI performance report (https://gerris.ai/guides/search-console-for-ai-search/) now measures link impressions, clicks and CTR for AI Overviews and AI Mode together. Bing counts citation appearances instead, not clicks or Google impression share. Keep both datasets in their own units.
 
 ## Frequently asked questions
 
-Is Bing's AI Performance report free?
+### Is Bing's AI Performance report free?
+
 Yes. It sits inside Bing Webmaster Tools, which is free for any site owner who verifies the site. Microsoft introduced it as a public preview on February 10, 2026.
-Does AI Performance show ChatGPT or Google citations?
+
+### Does AI Performance show ChatGPT or Google citations?
+
 No. It covers Microsoft Copilot, AI-generated summaries in Bing, and select partner integrations Microsoft does not name. Citations in ChatGPT, Perplexity, Claude, Gemini, and Google's AI Overviews have to be measured separately, with a fixed set of questions run on a schedule.
-Why does my site not show a Topics Portfolio tab?
+
+### Why does my site not show a Topics Portfolio tab?
+
 Microsoft shows it only when a site has enough data, and topics with too little data are left out. Smaller sites may see a shorter list or none at all.
-Does a higher citation count mean my page ranks better?
+
+### Does a higher citation count mean my page ranks better?
+
 Not by Microsoft's own definitions. Total Citations is counted without placement in the answer, and page-level counts reflect how often a page is cited, not its importance or ranking.
 
-Read next: the guide to how AI answers choose which businesses to name (/guides/how-ai-answers-choose-businesses/), and the AI search glossary (/guides/ai-search-glossary/) for every term used here.
+Read next: the guide to how AI answers choose which businesses to name (https://gerris.ai/guides/how-ai-answers-choose-businesses/), and the AI search glossary (https://gerris.ai/guides/ai-search-glossary/) for every term used here.
 
 ## Sources
 
 - Bing Webmaster Blog: Introducing AI Performance in Bing Webmaster Tools (February 10, 2026) (https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview)
-- Bing Webmaster Blog: Introducing Topics Portfolio (Beta) in AI Performance (October 13, 2026) (https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/)
-- Google Search Central: AI features and your website (https://developers.google.com/search/docs/appearance/ai-features)
 
+- Bing Webmaster Blog: Introducing Topics Portfolio (Beta) in AI Performance (October 13, 2026) (https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/)
+
+- Google Search Central: AI features and your website (https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
 ---
 
 # GitHub Pages with Jekyll or plain HTML: https://gerris.ai/guides/jekyll-or-plain-html/
@@ -1028,7 +1610,105 @@ Book a 30-minute call
 
 # Guide: How do Google AI Overviews and AI Mode pick their sources?: https://gerris.ai/guides/google-ai-overviews-sources/
 
-Home › Guides › Google AI Overviews and AI Mode How do Google AI Overviews and AI Mode pick their sources? Google AI Overviews and AI Mode pick their sources from the Google Search index, under the same eligibility rules as Search. Google states that there are no additional requirements to appear in either feature, and no special optimizations necessary: a page has to be indexed and eligible to show in Search with a snippet. The selection is where the features differ from the old results page. Both may turn one question into many related searches, a technique Google calls query fan-out, and link the pages that answer the pieces. What is the difference between AI Overviews and AI Mode? Google describes AI Overviews as a quick overview of a complicated topic with links for further reading, shown only when its systems judge that the overview adds value beyond the classic results. AI Mode is for questions that need further exploration, reasoning, or comparison, and returns a fuller AI-powered response with links to supporting sites. Google says the two may use different models and techniques, so the same question can produce different links in each. For a business, the practical difference is depth. An AI Overview names a few sources at the top of an ordinary results page. AI Mode holds a conversation, and a buyer comparing vendors can ask follow-up after follow-up, each one a fresh chance to be named or left out. What is query fan-out, and why does it matter? Fan-out is how the features build an answer. Google says AI Overviews and AI Mode may issue multiple related searches across subtopics and data sources, and that while the response is being generated, the systems identify more supporting pages, which lets Google show a wider and more diverse set of links than a classic search. The consequence is that a page is cited for the subquestion it answers, which is often narrower than the question the buyer typed. A roofing contractor's page that states what a permit requires in its county can be the linked source inside an answer about replacing a roof. Bing reports the same pattern in Microsoft's own numbers as grounding queries, which the Bing AI Performance guide explains. Pages that answer the follow-up questions directly, each under its own heading, give fan-out something to find. What does Google tell site owners to do? Google calls these fundamentals, worth doing and no different from good Search practice: Ensuring that crawling is allowed in robots.txt, and by any CDN or hosting infrastructure. Making content easily findable through internal links on the website. Providing a great page experience for users. Making sure that important content is available in textual form. Supporting textual content with high-quality images and videos, when applicable. Making sure structured data matches the visible text on the page. Checking that Merchant Center and Business Profile information is up-to-date. Each line maps to a guide here. The crawl gates are in the AI crawlers guide , the markup in the schema guide , and the profile in the Google Business Profile guide . The line that costs businesses most is the fourth: facts locked in images, scripts, and PDFs are facts the features read poorly or never. How do you control what the features show? With three controls that govern three different uses, set out in full in the three switches guide . The first is the one most site owners have never seen: the Search generative AI control in Search Console settings, which manages whether a site's content is used for grounding or displayed, links included, in generative AI features on Google Search and Discover. A site can be indexed, ranking, and snippet-eligible and still appear nowhere in AI Overviews because that one setting says exclude. Beyond it, Google lists nosnippet, data-nosnippet, max-snippet, and noindex as the ways to limit what is shown from a page, and Googlebot's robots.txt rules govern crawl access. Google-Extended, the token many site owners reach for first, governs whether crawled content is used for Google's Gemini models and their grounding in its other AI systems, and Google has said it does not affect inclusion or ranking in Search. Every one of these controls cuts both ways. A page marked nosnippet cannot be quoted in an AI Overview, and a page that cannot be quoted cannot be the source of the sentence that names your business. A business that wants to be named leaves its snippets on and its text open. Where does AI Overviews traffic show up? Inside the ordinary numbers. Google says sites appearing in AI features are included in the overall search traffic in Search Console, in the Performance report under the Web search type, with no separate filter for AI Overviews or AI Mode. In Google Analytics 4, the clicks land in Organic Search, and the AI Assistant channel GA4 added for chatbots excludes Google's own AI features, as the AI referral traffic guide covers. Google says clicks from results pages with AI Overviews are higher quality, and points site owners to conversions and time on site as the measure. The honest measure of presence is older and simpler: ask the money questions in AI Overviews and AI Mode, in the buyer's words, on a schedule, and write down who was named. That record is what the monthly measurement keeps. How do you check what AI Overviews and AI Mode say about you? By asking, the same way every month, and writing the answers down: List the money questions: twenty questions a buyer asks before hiring, in the buyer's words, with the city where the business works. Ask both features: run each question in Google Search, read the AI Overview when one appears, then run it in AI Mode, from the same location each time. Record three things: whether the business is named, how it is described, and which pages the answer links, yours and everyone else's. Compare the linked pages: read the pages the answer chose over yours, and note what they state plainly that your page leaves implied. Repeat on a schedule: the same questions, the same location, the same record, monthly. Then read the record beside the Search Console numbers for the same questions, using the regex filters the Search Console guide sets out. The record says whether you were named; Search Console says what being named produced. Why is a page that ranks well missing from the AI Overview? Because ranking and citation are decided at different grains. Ranking scores a page against a query. The AI features compose an answer from passages, across the many searches fan-out runs, and link the pages whose passages carried the sentence. A page can rank third for the head term and hold no passage that answers any of the pieces, while a smaller site with one plain, direct paragraph on the right subquestion gets the link. The fixes are textual. State the answer at the top of the section that answers it, under a heading phrased the way buyers ask, in words a model can lift without rewriting. Then make the same facts agree across the website, the Business Profile, and the listings, because the answer repeats the version of a fact the sources corroborate. Frequently asked questions Do I need special markup to appear in AI Overviews? No. Google says there are no additional requirements to appear in AI Overviews or AI Mode, and no special optimizations necessary. A page has to be indexed and eligible to show in Search with a snippet. Structured data helps when it matches the visible text. Can I keep my pages out of AI Overviews? The controls Google documents for its AI features are the Search snippet controls: nosnippet, data-nosnippet, max-snippet, and noindex. They limit what is shown from a page in Search results as well, so using them trades away visibility in both places. Does Search Console report AI Overviews separately? No. Google includes traffic from AI features in the overall search traffic in the Performance report, under the Web search type, with no separate AI Overviews or AI Mode view. Does blocking Google-Extended remove a site from AI Overviews? No. Google-Extended governs whether crawled content is used for Google's Gemini models and their grounding, and Google says it does not affect inclusion or ranking in Search. AI Overviews and AI Mode follow Googlebot's rules and the snippet controls. Read next: How do AI answers choose which businesses to name? , How do you track AI referral traffic in Google Analytics 4? , and the AI search glossary for query fan-out and grounding. Sources Google Search Central: AI features and your website Google Search Central: List of Google's common crawlers Google Analytics Help: Default channel group
+Home (https://gerris.ai/) › Guides (https://gerris.ai/guides/) › Google AI Overviews and AI Mode
+
+## How do Google AI Overviews and AI Mode pick their sources?
+
+Google AI Overviews and AI Mode pick their sources from the Google Search index, under the same eligibility rules as Search. Google states that there are no additional requirements to appear in either feature, and no special optimizations necessary: a page has to be indexed and eligible to show in Search with a snippet. The selection is where the features differ from the old results page. Both may turn one question into many related searches, a technique Google calls query fan-out (https://gerris.ai/guides/what-is-query-fan-out/), and link the pages that answer the pieces.
+
+## What is the difference between AI Overviews and AI Mode?
+
+Google describes AI Overviews as a quick overview of a complicated topic with links for further reading, shown only when its systems judge that the overview adds value beyond the classic results. AI Mode is for questions that need further exploration, reasoning, or comparison, and returns a fuller AI-powered response with links to supporting sites. Google says the two may use different models and techniques, so the same question can produce different links in each.
+
+For a business, the practical difference is depth. An AI Overview names a few sources at the top of an ordinary results page. AI Mode holds a conversation, and a buyer comparing vendors can ask follow-up after follow-up, each one a fresh chance to be named or left out.
+
+## What is query fan-out, and why does it matter?
+
+Fan-out is how the features build an answer. Google says AI Overviews and AI Mode may issue multiple related searches across subtopics and data sources, and that while the response is being generated, the systems identify more supporting pages, which lets Google show a wider and more diverse set of links than a classic search.
+
+The consequence is that a page is cited for the subquestion it answers, which is often narrower than the question the buyer typed. A roofing contractor's page that states what a permit requires in its county can be the linked source inside an answer about replacing a roof. Bing reports the same pattern in Microsoft's own numbers as grounding queries, which the Bing AI Performance guide (https://gerris.ai/guides/bing-ai-performance-report/) explains. Pages that answer the follow-up questions directly, each under its own heading, give fan-out something to find.
+
+## What does Google tell site owners to do?
+
+Google calls these fundamentals, worth doing and no different from good Search practice:
+
+- Ensuring that crawling is allowed in robots.txt, and by any CDN or hosting infrastructure.
+
+- Making content easily findable through internal links on the website.
+
+- Providing a great page experience for users.
+
+- Making sure that important content is available in textual form.
+
+- Supporting textual content with high-quality images and videos, when applicable.
+
+- Making sure structured data (https://christopherabraham.com/guides/small-business-schema/) matches the visible text on the page.
+
+- Checking that Merchant Center (https://christopherabraham.com/guides/merchant-center-free-listings/) and Business Profile information is up-to-date.
+
+Each line maps to a guide here. The crawl gates are in the AI crawlers guide (https://gerris.ai/guides/which-ai-crawlers-should-you-allow/), the markup in the schema guide (https://gerris.ai/guides/schema-markup-for-ai-search/), and the profile in the Google Business Profile guide (https://gerris.ai/guides/google-business-profile-ai-answers/). The line that costs businesses most is the fourth: facts locked in images, scripts, and PDFs are facts the features read poorly or never.
+
+## How do you control what the features show?
+
+With three controls that govern three different uses, set out in full in the three switches guide (https://gerris.ai/guides/the-three-switches/). The first is the one most site owners have never seen: the Search generative AI (https://gerris.ai/guides/search-generative-ai-setting/) control in Search Console (https://christopherabraham.com/services/search-console/) settings, which manages whether a site's content is used for grounding or displayed, links included, in generative AI features on Google Search and Discover. A site can be indexed, ranking, and snippet-eligible and still appear nowhere in AI Overviews because that one setting says exclude. Beyond it, Google lists nosnippet, data-nosnippet, max-snippet, and noindex as the ways to limit what is shown from a page, and Googlebot's robots.txt rules govern crawl access. Google-Extended, the token many site owners reach for first, governs whether crawled content is used for Google's Gemini models and their grounding in its other AI systems, and Google has said it does not affect inclusion or ranking in Search.
+
+Every one of these controls cuts both ways. A page marked nosnippet cannot be quoted in an AI Overview, and a page that cannot be quoted cannot be the source of the sentence that names your business. A business that wants to be named leaves its snippets on and its text open.
+
+## Where does AI Overviews traffic show up?
+
+Use the dedicated Generative AI performance report (https://support.google.com/webmasters/answer/16984139) for clicks, impressions and CTR from AI Overviews and AI Mode combined. Google also includes this traffic in ordinary Search totals, so do not add the reports together. The December 2026 Insights update adds related query groups and impression-share bands where available. In GA4, Google AI Search traffic is still organic search; use the AI referral traffic guide (https://gerris.ai/guides/ai-referral-traffic-ga4/) to interpret other assistants.
+
+Google says clicks from results pages with AI Overviews are higher quality, and points site owners to conversions and time on site as the measure. The honest measure of presence is older and simpler: ask the money questions in AI Overviews and AI Mode, in the buyer's words, on a schedule, and write down who was named. That record is what the monthly measurement (https://gerris.ai/services/#presence) keeps.
+
+## How do you check what AI Overviews and AI Mode say about you?
+
+By asking, the same way every month, and writing the answers down:
+
+- List the money questions: twenty questions a buyer asks before hiring, in the buyer's words, with the city where the business works.
+
+- Ask both features: run each question in Google Search, read the AI Overview when one appears, then run it in AI Mode, from the same location each time.
+
+- Record three things: whether the business is named, how it is described, and which pages the answer links, yours and everyone else's.
+
+- Compare the linked pages: read the pages the answer chose over yours, and note what they state plainly that your page leaves implied.
+
+- Repeat on a schedule: the same questions, the same location, the same record, monthly.
+
+Compare the recorded answers with actual AI impressions and clicks from the dedicated Search Console report (https://gerris.ai/guides/search-console-for-ai-search/). Use ordinary question-query patterns only to discover buyer demand; they do not identify AI feature traffic. Keep what was said and what generated clicks as separate observations.
+
+## Why is a page that ranks well missing from the AI Overview?
+
+Because ranking and citation are decided at different grains. Ranking scores a page against a query. The AI features compose an answer from passages, across the many searches fan-out runs, and link the pages whose passages carried the sentence. A page can rank third for the head term and hold no passage that answers any of the pieces, while a smaller site with one plain, direct paragraph on the right subquestion gets the link.
+
+The fixes are textual. State the answer at the top of the section that answers it, under a heading phrased the way buyers ask, in words a model can lift without rewriting. Then make the same facts agree across the website, the Business Profile, and the listings, because the answer repeats the version of a fact the sources corroborate.
+
+## Frequently asked questions
+
+### Do I need special markup to appear in AI Overviews?
+
+No. Google says there are no additional requirements to appear in AI Overviews or AI Mode, and no special optimizations necessary. A page has to be indexed and eligible to show in Search with a snippet. Structured data helps when it matches the visible text.
+
+### Can I keep my pages out of AI Overviews?
+
+The controls Google documents for its AI features are the Search snippet controls: nosnippet, data-nosnippet, max-snippet, and noindex. They limit what is shown from a page in Search results as well, so using them trades away visibility in both places.
+
+### Does Search Console report AI Overviews separately?
+
+Yes, as a combined AI subset. The dedicated Generative AI performance report shows clicks, impressions and CTR from AI Overviews and AI Mode together. The ordinary Performance report still includes this traffic.
+
+### Does blocking Google-Extended remove a site from AI Overviews?
+
+No. Google-Extended governs whether crawled content is used for Google's Gemini models and their grounding, and Google says it does not affect inclusion or ranking in Search. AI Overviews and AI Mode follow Googlebot's rules and the snippet controls.
+
+Read next: How do AI answers choose which businesses to name? (https://gerris.ai/guides/how-ai-answers-choose-businesses/), How do you track AI referral traffic in Google Analytics 4? (https://gerris.ai/guides/ai-referral-traffic-ga4/), and the AI search glossary (https://gerris.ai/guides/ai-search-glossary/) for query fan-out and grounding.
+
+## Sources
+
+- Google Search Central: AI features and your website (https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+
+- Google Search Central: List of Google's common crawlers (https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers)
+
+- Google Analytics Help: Default channel group (https://support.google.com/analytics/answer/9756891)
 
 # Guide: How does your Google Business Profile shape AI answers?: https://gerris.ai/guides/google-business-profile-ai-answers/
 
@@ -1125,15 +1805,22 @@ Read next: How do AI answers choose which businesses to name? (/guides/how-ai-an
 
 # Guide: How do you track AI referral traffic in Google Analytics 4?: https://gerris.ai/guides/ai-referral-traffic-ga4/
 
-GA4 now sorts visits from the major AI assistants into a default channel called AI Assistant, and a custom channel group catches the rest. Google's documentation describes the channel as users arriving from sources such as ChatGPT, Gemini, Deepseek, Copilot, or Grok, and excludes Google's own AI Overviews and AI Mode. ChatGPT also tags its outbound links with utm_source=chatgpt.com. Between them, a site owner can see which AI engines send visitors and which pages those visitors land on. Read every count as the visible part of a larger effect, because most AI answers name a business without producing a click.
+Home (https://gerris.ai/) › Guides (https://gerris.ai/guides/) › AI referral traffic in GA4
+
+## How do you track AI referral traffic in Google Analytics 4?
+
+GA4 now sorts visits from the major AI assistants (https://gerriscorp.com/guides/ai-assistants/) into a default channel called AI Assistant, and a custom channel group catches the rest. Google's documentation describes the channel as users arriving from sources such as ChatGPT, Gemini, Deepseek, Copilot, or Grok, and excludes Google's own AI Overviews (https://christopherabraham.com/guides/missing-from-ai-overviews/) and AI Mode. ChatGPT also tags its outbound links with utm_source=chatgpt.com. Between them, a site owner can see which AI engines send visitors and which pages those visitors land on. Read every count as the visible part of a larger effect, because most AI answers name a business without producing a click.
 
 ## Where does AI traffic show up in GA4?
 
 In four places, and they overlap:
 
 - The AI Assistant channel: in the default channel group, visible in Reports, Acquisition, Traffic acquisition. Google's rule assigns a session to it when the medium exactly matches ai-assistant, or when the referrer matches Google's list of AI assistants, in which case GA4 sets the medium to ai-assistant and the campaign to (ai-assistant). Google links the full list of recognized sources as a downloadable spreadsheet from the same page.
+
 - The session source: the assistant's own domain, such as chatgpt.com, gemini.google.com, copilot.microsoft.com, perplexity.ai, or claude.ai, recorded as the referrer.
+
 - The utm_source tag: OpenAI says ChatGPT automatically includes utm_source=chatgpt.com in referral URLs, so ChatGPT visits carry a label even when the referrer is lost.
+
 - Organic Search: clicks from Google AI Overviews and AI Mode, which GA4 counts as ordinary Google organic traffic and the AI Assistant channel excludes by definition.
 
 ## How do you catch the assistants the default channel misses?
@@ -1151,19 +1838,25 @@ Keep the pattern exact. A loose fragment such as \.ai matches every site on that
 ## What should you measure besides visits?
 
 - Landing pages: the pages AI sessions arrive on are the pages the engines cite, which makes this the closest thing GA4 offers to a citation report.
+
 - Key events by channel: calls, form submissions, and bookings from AI sessions, compared with organic and referral.
+
 - Engagement: engaged sessions and time on site, which Google itself points to as the measure of clicks from AI Overviews.
+
 - The engine: which assistant sends the visits, read month over month, because each engine's answers move on their own schedule.
 
-Then read GA4 beside the sources that count citations directly. Bing Webmaster Tools reports how often Copilot and Bing AI answers cite your pages, as the Bing AI Performance guide explains, and Search Console holds AI Overviews and AI Mode inside the Web search type.
+Then read GA4 beside the sources that count citations directly. Bing Webmaster Tools reports how often Copilot and Bing AI answers cite your pages, as the Bing AI Performance guide (https://gerris.ai/guides/bing-ai-performance-report/) explains, and Search Console's dedicated AI report (https://gerris.ai/guides/search-console-for-ai-search/) measures the Google AI features together, including clicks, impressions and CTR. GA4 measures visits, not impressions or citations.
 
 ## How do you build a report you will read every month?
 
 In Explore, as a free-form exploration, saved once and reopened each month:
 
 - Dimensions: Session primary channel group, Session source, and Landing page + query string.
+
 - Metrics: Sessions, Engaged sessions, and Key events.
+
 - Rows and filter: Landing page + query string as rows, Session source as columns, filtered to the AI Assistant channel or to your custom channel for AI assistants.
+
 - Date range: the last full month, compared with the month before it.
 
 The finished table answers three questions on one screen: which assistants sent visitors, which pages they landed on, and which of those visits turned into a call, a form, or a booking. Copy the month's rows into the same log that records the changes made to the site, so next month's read starts from last month's numbers.
@@ -1173,10 +1866,12 @@ Landing pages with the query string kept intact carry one more signal. A ChatGPT
 ## Why does GA4 undercount AI's effect?
 
 - Answers without clicks: the buyer reads the name in the answer and calls, or searches the brand later, and the visit arrives as direct or branded organic traffic.
+
 - Lost referrers: some app sessions and copied links arrive with no referrer at all and are counted as Direct.
+
 - Google's AI features: AI Overviews and AI Mode clicks sit inside Organic Search with nothing to separate them.
 
-So the traffic is one signal and the answer is the other. The direct measure of AI visibility is the record of what the answers say: the money questions, asked in the buyer's words across ChatGPT, Perplexity, Google AI Overviews and AI Mode, Claude, Gemini, and Copilot, on a monthly schedule, written down. That record is the monthly measurement Gerris keeps, with GA4 as the check on whether the named business also gets the visit.
+So the traffic is one signal and the answer is the other. The direct measure of AI visibility is the record of what the answers say: the money questions, asked in the buyer's words across ChatGPT, Perplexity, Google AI Overviews and AI Mode, Claude, Gemini, and Copilot, on a monthly schedule, written down. That record is the monthly measurement (https://gerris.ai/services/#presence) Gerris keeps, with GA4 as the check on whether the named business also gets the visit.
 
 ## How do you read the numbers?
 
@@ -1184,24 +1879,33 @@ As a trend, against a log of changes. Record the date of every fix to the websit
 
 ## Frequently asked questions
 
-Does GA4 track ChatGPT traffic automatically?
+### Does GA4 track ChatGPT traffic automatically?
+
 Yes. ChatGPT is one of the sources Google names for the AI Assistant default channel, and OpenAI says ChatGPT adds utm_source=chatgpt.com to referral URLs, so ChatGPT visits are labeled in both the channel and the source reports.
-Is Perplexity in GA4's AI Assistant channel?
+
+### Is Perplexity in GA4's AI Assistant channel?
+
 Check your own property. Google's documentation names ChatGPT, Gemini, Deepseek, Copilot, and Grok as examples and links the full list of recognized sources as a spreadsheet. If perplexity.ai sessions appear under referral, a custom channel group placed above Referral catches them.
-Can GA4 show traffic from Google AI Overviews?
-No. GA4 counts clicks from AI Overviews and AI Mode as Google organic traffic, and the AI Assistant channel excludes them by definition. Search Console includes the same traffic in the Performance report under the Web search type, with no separate filter.
-Why is my AI referral traffic so small?
+
+### Can GA4 show traffic from Google AI Overviews?
+
+No. GA4 counts clicks from AI Overviews and AI Mode as Google organic traffic, and the AI Assistant channel excludes them by definition. Search Console's dedicated Generative AI report separately measures Google AI feature clicks and impressions, while the regular search totals still include them.
+
+### Why is my AI referral traffic so small?
+
 Because most AI answers name a business without producing a click. The buyer reads the answer and calls, or searches the brand later. Measure the answers themselves on a schedule, and use GA4 to see which named businesses also get the visit.
 
-Read next: How do Google AI Overviews and AI Mode pick their sources? (/guides/google-ai-overviews-sources/), How do you read Bing's AI Performance report? (/guides/bing-ai-performance-report/), and the AI search glossary (/guides/ai-search-glossary/) for the metrics.
+Read next: How do Google AI Overviews and AI Mode pick their sources? (https://gerris.ai/guides/google-ai-overviews-sources/), How do you read Bing's AI Performance report? (https://gerris.ai/guides/bing-ai-performance-report/), and the AI search glossary (https://gerris.ai/guides/ai-search-glossary/) for the metrics.
 
 ## Sources
 
 - Google Analytics Help: Default channel group (https://support.google.com/analytics/answer/9756891)
-- Google Analytics Help: Custom channel groups (https://support.google.com/analytics/answer/13051316)
-- OpenAI Help Center: Publishers and developers FAQ (https://help.openai.com/en/articles/12627856-publishers-and-developers-faq)
-- Google Search Central: AI features and your website (https://developers.google.com/search/docs/appearance/ai-features)
 
+- Google Analytics Help: Custom channel groups (https://support.google.com/analytics/answer/13051316)
+
+- OpenAI Help Center: Publishers and developers FAQ (https://help.openai.com/en/articles/12627856-publishers-and-developers-faq)
+
+- Google Search Central: AI features and your website (https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
 ---
 
 # Guide: What is IndexNow, and does it help AI search?: https://gerris.ai/guides/what-is-indexnow/
@@ -1484,87 +2188,112 @@ Read next: Which AI crawlers should your robots.txt allow? (/guides/which-ai-cra
 
 # Guide: How do you read Google Search Console for AI search?: https://gerris.ai/guides/search-console-for-ai-search/
 
-Google counts traffic from AI Overviews and AI Mode inside the ordinary Performance report in Search Console, under the Web search type, with no separate filter. The AI answers are in the numbers, mixed with the classic results. Reading Search Console for AI search means pulling the question-shaped queries, the long conversational queries, and the pages that answer them out of that mix, and reading them month over month against a log of what changed on the site.
+Home (https://gerris.ai/) › Guides (https://gerris.ai/guides/) › Search Console (https://christopherabraham.com/services/search-console/) for AI search
 
-## Where does AI search traffic appear in Search Console?
+## How do you read Google Search Console for AI search?
 
-In the Performance report for search results. Google says sites appearing in its AI features are included in the overall search traffic in Search Console, reported within the Web search type. The report's search type filter now splits Web in two:
+Google now measures generative AI visibility separately from ordinary search performance. Its dedicated Search and Discover generative AI reports launched in June 2026; the December releases added clicks, CTR, query-group insights, cross-property reporting and API access. The ordinary Performance report still includes AI traffic. Here is how to use both views without confusing an impression with a citation, a click with a recommendation, or an observed change with proof of causation.
 
-- Web: text-based: traffic from text queries typed into the standard Google search bar. AI Overviews and AI Mode sit here, inside the totals.
-- Web: multimodal: traffic from searches that use images, such as a search made with a smartphone camera.
-- Image, Video, and News: traffic from the Images tab, the Videos tab, and Google News.
+Updated December 29, 2026.
 
-The four metrics keep their definitions. Clicks are the times a user clicked through to your site from Google Search results. Impressions are how many times your site appeared in the results. CTR is clicks divided by impressions. Average position is the average position of your site's topmost result.
+## Where is the dedicated generative AI report?
 
-## How do you find the queries AI answers serve?
+Sign in to Search Console (https://search.google.com/search-console), select the correct verified property and look for the Generative AI performance report. There is a Search report covering AI Overviews and AI Mode together, and a separate Discover report for its supported AI features. The controls allow you to select dates and inspect clicks, impressions and CTR by dimensions such as page, device or country. The ordinary Performance report remains useful as the whole-search baseline, because it already includes the AI component. Do not add the two together.
 
-With the regular expression filter. Google added regex filters to the Performance report in April 2021 and a does-not-match option in June 2021. In the report, add a Query filter, choose Custom (regex), and paste a pattern. Search Console uses RE2 syntax, matches anywhere in the query unless the pattern is anchored with ^ or $, and ignores case by default; (?-i) at the start makes a pattern case-sensitive.
+If a dedicated report is absent, record that as unavailable, not zero. Google says insufficient impressions can be the reason. Check the property's Search generative AI control (https://gerris.ai/guides/search-generative-ai-setting/), its parent-property inheritance, URL Inspection for the money pages, and snippet eligibility. Include permits consideration; an indexed, eligible page still does not have a guaranteed appearance.
 
-Two patterns do most of the work. The first pulls questions, the queries an answer engine answers in sentences:
+## Which AI queries can you actually see?
+
+In December 2026 Google began rolling out a Generative AI features card in Search Console Insights. Rather than expose individual conversational queries, it groups related queries into themes. Read the leading themes and the ones gaining or losing visibility. Where the feature is available, examine impressions and impression share: the fraction of AI responses for a group that showed a link to the property. Google displays this as five percentage bands for groups above 100 impressions. The bands are useful signals, not precise ranks or a measure of sales.
+
+Suppose a contractor's roof repair group moves from the 0–20% band into 20–40% while its emergency roof service page remains absent. Read the pages Google actually shows, compare the service description against what a buyer needs to know, and inspect the existing landing page. One missing detail may be a better editorial assignment than six new articles. This is an illustrative example, not a reported client result.
+
+## How does the ordinary Performance report fit?
+
+Use the regular Web text and multimodal reports to establish the complete Google footprint, inspect ordinary query data and find pages with established demand. A regular expression such as the following can surface questions within that broader dataset:
 
 ```
 ^(who|what|when|where|why|how|which|is|are|can|does|do|should|best)\b
 ```
 
-The second pulls long queries, eight words or more, the conversational form AI Mode invites and query fan-out breaks into pieces:
+For conversational queries of eight or more words, try:
 
 ```
 ([^ ]+ ){7,}[^ ]+
 ```
 
-Run each one against the last three months and sort by impressions. The list that comes back is the set of questions Google already associates with your site. Read it for the questions your money pages should answer and do not, and for the questions a weak page answers by accident.
+These patterns help with editorial discovery, not AI attribution. The fact that a query is long or starts with a question word does not establish that an AI feature appeared. Do not report those results as AI impressions. The dedicated AI report and query groups are the stronger data sources for that purpose.
 
-## How do you read the pages behind those queries?
+## Can your developer automate AI reporting?
 
-Keep the question filter on and switch to the Pages tab. Every page with impressions for question queries is a page Google considers a candidate answer. Compare that list with the pages you want named: the service pages, the location pages, and the canonical statement of what the business is.
+Google added the scope parameter to the Search Analytics API on December 9, 2026. Use generativeAi to extract the AI subset independently of the normal totals. For example, a reporting integration could request a completed 28-day period by page:
 
-Three patterns show up again and again in the audits:
+```
+{
+"startDate": "2026-11-29",
+"endDate": "2026-12-26",
+"type": "web",
+"scope": "generativeAi",
+"dimensions": ["page"],
+"rowLimit": 250
+}
+```
 
-- The blog post answering the money question: an old article collects impressions for the service query while the service page collects none. The fix is to state the answer on the service page, at the top of a section headed with the question, and link the post to it.
-- The right page at the wrong depth: the service page appears, with an average position deep in the results, for questions it touches only in passing. The fix is a direct answer in the first sentence under a heading phrased the way the query is.
-- The page that never appears: a page with no impressions for any question query. Check it in URL Inspection first, because a page outside the index can answer nothing. The indexing guide covers what keeps a page out.
+Use the authenticated Search Analytics query method for the verified property. Historical AI data goes back to May 18, 2026. The new scope works with supported text, multimodal and Discover types, and returns clicks, impressions and CTR. It does not return average position or individual AI search queries. No returned rows may mean no reported impressions; distinguish that from permission, API error, or absence of a report. Record the date range, property, search type and extraction timestamp.
 
-## How do you track one page after a fix?
+## What about the business's social and video footprint?
 
-Filter the report to the page's exact URL, keep the question filter on, and use comparison mode to set the 28 days after the change beside the 28 days before it. Read three numbers: impressions for question queries, the count of distinct question queries the page appears for, and clicks. A page that starts appearing for questions it never appeared for is now in the running to answer them. Write the date of the change and the three numbers into the log, and check the page again a month later, because Google recrawls and reassesses on its own schedule.
+Verified platform properties for YouTube, TikTok, Instagram and X can now show AI performance as well. Property groups, rolling out gradually, offer combined reporting where Google identifies related verified web and platform properties, including at least one platform property. A business with useful video demonstrations or expert interviews now has another reason to keep captions, descriptions, names and supporting website pages accurate. Inspect the contribution of each property rather than treating the combined totals as unique people. The Sites API can list verified platform properties; the Search Analytics API accepts their returned property identifiers.
 
-## What does a monthly read look like?
+## What does the monthly receipt contain?
 
-The same four passes, on the same date ranges, every month:
+- Google: compare two complete, equivalent date ranges by AI impressions, clicks, CTR and cited landing pages, alongside all-search totals. Document availability of query groups and their impression-share bands.
 
-- Totals: compare the last 28 days with the previous 28 days in comparison mode, for the whole site and for the question filter.
-- Question queries: list the question queries that gained or lost impressions, and mark the ones that belong to a service you sell.
-- Pages: list the pages behind those queries, and check each against the page you want named for it.
-- Changes: read the movement against the dated log of every edit to the website, the Google Business Profile, and the listings.
+- Bing: record page citations, grounding queries, citation share and Topics Portfolio opportunities from Bing AI Performance (https://gerris.ai/guides/bing-ai-performance-report/) where available. Citation counts are not the same unit as Google link impressions.
 
-A rise on the pages you fixed, for the questions you answered, is the result of the fix. A rise across unrelated pages and queries at once points to a change on Google's side. Either way, the log is what makes the difference readable.
+- The answer panel: rerun fixed, commercially relevant questions with consistent location and engine conditions; save full answers, links and the business names recommended. Count failed and unavailable tests separately from observed absences.
 
-## What does Search Console leave out?
+- Business outcomes: compare identifiable AI referral visits (https://gerris.ai/guides/ai-referral-traffic-ga4/), organic traffic and verified inquiries, then review the dated publishing and configuration log.
 
-Two things every reader of these reports needs to hold. Search Console has no view that separates AI Overviews or AI Mode from the classic results, so a click from an AI Overview and a click from the tenth blue link arrive in the same total. And it counts Google only. Bing Webmaster Tools reports Copilot and Bing AI citations directly, as the Bing AI Performance guide explains, and visits from ChatGPT, Perplexity, Claude, and Gemini show up in Google Analytics 4, as the AI referral traffic guide covers.
+Here is the decision rule: high impressions and weak clicks justify reading the cited page, its title, the buyer's question and the offer. Strong ordinary search performance with little AI visibility justifies checking eligibility, relevance and the corroborating sources. A rise in a page's metrics after an edit is a reason to investigate the connection, not proof that the edit caused it. Record seasonality, competitor changes and platform updates before claiming credit.
 
-The direct record of what the answers say is the one Search Console cannot keep: the money questions, put to Google AI Overviews and AI Mode in the buyer's words, with the named businesses written down. Search Console shows what that presence produced in impressions and clicks. The monthly measurement keeps both records side by side.
+## What the report cannot settle
+
+These numbers do not reveal every source passage the system retrieved, an AI answer's full wording, competitor recommendation frequency, or results in the separate Gemini app. Search Labs experiments are excluded. A business can be named without a link, or get a link without a recommendation. That is why Gerris uses a repeatable question panel (https://gerris.ai/guides/how-to-measure-ai-search-visibility/) and provider observations together, not a made-up universal AI visibility number.
 
 ## Frequently asked questions
 
-Does Search Console show AI Overviews separately?
-No. Google includes traffic from AI Overviews and AI Mode in the overall search traffic in the Performance report, under the Web search type, with no separate filter for either feature.
-What is the Web: multimodal search type?
-A split of the Web search type for searches that use images, such as a search made with a smartphone camera. Text searches, including the ones that produce AI Overviews, sit under Web: text-based.
-How do I filter Search Console for question queries?
-Add a Query filter, choose Custom (regex), and use a pattern such as ^(who|what|when|where|why|how|which|is|are|can|does|do|should|best)\b. Search Console uses RE2 syntax, matches anywhere in the query unless the pattern is anchored, and ignores case by default.
-How does Search Console compare with Bing's AI Performance report?
-Bing's report counts citations in Copilot and Bing AI answers directly, page by page, with sampled grounding queries. Search Console counts impressions and clicks with AI Overviews and AI Mode folded into the Web totals. Read them together: Bing for citations, Search Console for Google's demand and clicks.
+### Does Search Console show AI Overviews separately?
 
-Read next: How do Google AI Overviews and AI Mode pick their sources? (/guides/google-ai-overviews-sources/), How do you measure AI search visibility? (/guides/how-to-measure-ai-search-visibility/), and the AI search glossary (/guides/ai-search-glossary/).
+Google now provides a dedicated report for generative AI features, including AI Overviews and AI Mode together. It does not offer separate per-feature or individual AI query rows. The overall Performance report still includes AI traffic.
+
+### What is AI impression share in Search Console?
+
+For a group of related AI queries, it is the proportion of Google AI responses containing at least one link to your property. Eligible groups with over 100 impressions show a band rather than an exact percentage. Availability varies by property.
+
+### Can I export Google AI search performance into a dashboard?
+
+Yes. Since December 9, 2026, Search Analytics API requests with scope set to generativeAi return clicks, impressions and CTR for supported Search and Discover types. Page, country, device and date are useful dimensions; individual queries and average position are not available.
+
+### Does this count mentions in ChatGPT or Gemini?
+
+No. Search Console reports supported Google Search and Discover features, not Gemini's separate app, ChatGPT, Claude, Perplexity or Copilot. Use platform-specific reporting and a controlled answer panel to see what those systems say.
+
+Read next: How Google selects AI sources (https://gerris.ai/guides/google-ai-overviews-sources/), measuring AI search visibility (https://gerris.ai/guides/how-to-measure-ai-search-visibility/) and the monthly measurement service (https://gerris.ai/services/#presence).
 
 ## Sources
 
-- Google Search Central: AI features and your website (https://developers.google.com/search/docs/appearance/ai-features)
-- Search Console Help: Performance report (Search results) (https://support.google.com/webmasters/answer/7576553)
-- Search Console Help: Performance report advanced filtering and comparison (https://support.google.com/webmasters/answer/17011165)
-- Google Search Central Blog: Improved data filtering and comparison on Performance reports (April 2021) (https://developers.google.com/search/blog/2021/04/performance-report-data-filtering)
-- Google Search Central Blog: Regex negative match in Search Console (June 2, 2021) (https://developers.google.com/search/blog/2021/06/regex-negative-match)
+- Google's generative AI optimization guide (https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+
+- Search Console Help: Generative AI performance report (https://support.google.com/webmasters/answer/16984139)
+
+- Google's December 1 reporting announcement (https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)
+
+- Google's December 9 Search Console API announcement (https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms)
+
+- Search Console Help: Search generative AI control (https://support.google.com/webmasters/answer/16908024)
+
+- Search Console Help: Performance report (https://support.google.com/webmasters/answer/7576553)
 
 # Guide: How do you build a thousand pages without building a flood?: https://gerris.ai/guides/how-to-build-programmatic-pages-without-a-flood/
 
@@ -1778,3 +2507,78 @@ Home › Guides › What is query fan-out? What is query fan-out? Query fan-out 
 # Guide: Don't Spook Google: AI Search Rewards the Unmoved Website: https://gerris.ai/guides/dont-spook-google/
 
 Home › Guides › Don't Spook Google: AI Search Rewards the Unmoved Website Don't Spook Google: AI Search Rewards the Unmoved Website AI search did not change the value of an old, stable website. It raised it. ChatGPT, Perplexity, Claude, and Google's AI Overviews and AI Mode all build answers from sources that search indexes and retrieval systems have already found, read, and cited, and every one of those citations lives at a specific URL. A business that keeps its pages at the same addresses, on the same domain, under the same structure, keeps collecting citation history. A business that migrates starts that history over. This guide sets out what not to change, why each change costs more than it appears to, and what to do with the site you already have. What "spooking Google" means Google evaluates a page inside a long record: how long the page has existed at its address, which sites link to it, what queries it has answered, how readers behaved, how often the site is crawled and why. The record belongs to the URL, not to the text. Move the text to a new address, a new platform, or a new domain, and the text arrives with an empty record. The ranking systems then re-evaluate it from the beginning, at crawl speed, which on a large site means months of uneven recovery. Practitioners call the discipline of avoiding that reset "not spooking Google": change as little of the site's identity as possible, as rarely as possible, one piece at a time. The changes that cost the most Changing domains. Domain-level trust, brand entity associations, and crawl budget are earned at the domain. Google's Change of Address tool files a notice of the move; it does not transfer the record. Even well-run domain migrations commonly wobble for months. Changing platforms or software. A new CMS renders different HTML, different internal linking, different schema output, and different response behavior even when the visible page looks identical. Google re-reads the whole site as a new implementation. Changing URL structure. A new slug pattern or folder hierarchy is a migration in everything but name. Every changed URL is a page whose record starts over, connected to its old self only by a redirect. Trusting the 301 to carry it. A permanent redirect passes a location, and much of a page's link equity follows it in time. It does not pass the page's age, click history, or crawl standing, and it forces a full recrawl and re-evaluation. A redirect is damage control for a move that has to happen, not a preservation guarantee for one that doesn't. Flooding the site with new pages. A site that has published steadily for years and suddenly adds thousands of templated or generated pages has changed its character overnight. Google's spam systems treat abrupt scaled content as abuse, and the crawl and quality reassessment reaches the old pages too. Add pages at the pace the site has always published. Redesigning and migrating together. Compound change is the worst case because it is undiagnosable. When traffic falls after a launch that changed the domain, platform, templates, and content at once, no one can say which change caused it, and what cannot be diagnosed cannot be fixed. Why AI answers raise the stakes Traditional rankings live in one index that follows redirects reasonably well. AI answers are assembled from several systems at once: Google's index for its own AI features, Bing's index behind ChatGPT search, and retrieval layers that store sources they have already cited. These systems do not synchronize, and some follow redirects poorly or not at all. A URL that has been cited for two years is an established source in that machinery. Its replacement, however good, is an unknown. Google's own guidance for AI features asks for nothing structural: a page that is indexed and eligible to appear with a snippet is eligible for AI Overviews and AI Mode, with no new platform, file type, or markup required. The entire AI-search discipline can be run on the site a business already has. What to do instead Improve the existing pages at their existing URLs: complete and correct the structured data, deepen the content that already earns rankings, and fix indexing problems where they are found. Add internal links so the pages that matter carry the site's weight. Add new content in steady cohorts on the questions buyers ask, at the site's historical pace. Fix speed, hosting, and security underneath the site, where Google barely prices the change. When a structural change is genuinely forced, by a dead platform, a security failure, an acquisition, or a legal requirement, make one change at a time, keep the old configuration restorable, and allow weeks of measurement between steps. Frequently asked questions Does a 301 redirect preserve my rankings? It preserves the connection between the old and new addresses and passes much of the link equity over time. It does not preserve the page's age, click history, or crawl standing, and rankings commonly fluctuate for weeks or months while Google recrawls and re-evaluates. Treat a redirect as damage control, not as a guarantee. Does Google's Change of Address tool move my rankings to a new domain? No. It tells Google the site has moved and helps it discover the new domain. Trust, entity associations, and crawl patterns are rebuilt at the new domain, and volatility during that rebuild is normal even when the move is done correctly. Do I need a new platform or a special AI file to appear in AI answers? No. Google states that pages indexed and eligible for a snippet are eligible for AI Overviews and AI Mode, with no additional requirements and no special markup. Other engines draw on their own indexes of the same stable web. Work on the pages and their content, not on the platform. How fast can I safely add new pages? There is no published safe number. The working rule is to match the site's established publishing rhythm and grow it gradually, with every new page carrying information the site did not already have. A sudden flood of templated pages is the pattern Google's scaled content abuse policy targets. When is a migration actually worth it? When the current situation is untenable: the platform is unsupported or insecure, the business has been acquired or rebranded by necessity, or a legal requirement forces the change. Then migrate one variable at a time, with a full redirect map, and budget for a season of measurement before judging the result.
+
+
+---
+
+# Guide: How do you measure AI search visibility?: https://gerris.ai/guides/how-to-measure-ai-search-visibility/
+
+Home (https://gerris.ai/) › Guides (https://gerris.ai/guides/) › How do you measure AI search visibility?
+
+## How do you measure AI search visibility?
+
+AI search visibility is not one number. A business can be mentioned without being recommended, cited without being named, and visited without a referrer. Useful measurement separates those events, defines them before the first test, and records exactly how every observation was collected.
+
+## What should the measurement unit be?
+
+The unit is a single documented observation: the exact question, the engine, the model or product surface where it is shown, whether search was on, the date, the region, the full response, and every source the answer cited. A prompt portfolio represents real buying situations, the questions that precede a call or a purchase, rather than hundreds of artificial variations of the brand name. Write the inclusion criteria down before measuring. A portfolio chosen after the results are in measures the chooser's hopes, and the record will show it.
+
+## Which engines belong in the set?
+
+Measure where your buyers ask. The working set for most businesses is ChatGPT, Perplexity, Google AI Overviews, Google AI Mode, Claude, Gemini, and Copilot, and the coding agents, Claude Code and Codex, belong in the set for businesses whose buyers work through them. The Gerris audit covers four engines: ChatGPT, Perplexity, Google AI Overviews and AI Mode, and Claude. The monthly AI Presence measurement covers the wider set. What matters is that the set is fixed in writing at the start, because an engine added in month three makes the first two months incomparable.
+
+## What is mention rate?
+
+Mention rate equals observations containing the target business divided by eligible observations, multiplied by 100. Twelve mentions in 40 observations is 30 percent. Keep the denominator visible in every report. Separate branded questions from unbranded discovery questions and never blend the two into one rate: a mention in an answer to a question that already names your brand is evidence of nothing except that the engine can read. Discovery is measured on the questions where the buyer did not hand the engine your name.
+
+## What is recommendation rate?
+
+A recommendation is an answer that presents the business as a viable choice for the buyer's request. A neutral passing mention is a different event, and a mention inside a warning is a third. Define the coding rule before scoring, write down how ambiguous cases were coded, and preserve the response excerpts so another reader can audit the scores. Track position inside the recommendation as well: named first, named among several, or explicitly ruled out. The ruled-out cases are the most valuable observations in the file, because the answer usually states the reason, and the reason is usually a fact you can fix.
+
+## How do citations differ from mentions?
+
+A citation is a source the answer used, shown as a reference or a link. It may point to your site, a directory, a review profile, or a competitor. Count cited domains and exact URLs separately from whether the company is named in the prose. A citation does not prove the answer endorsed the cited business, and a mention does not prove the engine retrieved your site at all; it may be repeating your listing from a directory. The distinction decides the repair. A business that is mentioned but never cited has a corroboration record and a weak website. A business that is cited but never recommended has pages the engine trusts and a record it cannot settle into a recommendation.
+
+## How do you calculate competitive share?
+
+For a fixed set of unbranded commercial prompts, count how often each eligible competitor is recommended. An answer may recommend several businesses, so recommendation shares need not sum to 100 percent. State the definition in the report: percentage of prompts, percentage of all recommendation slots, or percentage of named companies. Never switch definitions between reports. A share that rises because the definition changed is a fabrication, and it will be found out the first month the numbers are checked against the saved responses.
+
+## How many tests are enough?
+
+Enough is a set you can run identically every month and defend line by line. Gerris runs 24 buyer questions in the audit, stratified by intent, geography, and service, and repeats samples because a single run of an AI answer is one draw from a distribution. The published evidence for the caution: Presscart's November 2026 benchmark of 136 sites ran identical buyer questions on the same day and watched the answers disagree on 19% to 30% of the brands named. Retain the raw outputs. Treat small movements cautiously, especially when the underlying prompts or product versions changed between runs. More prompts do not repair a biased sample; forty questions asked the wrong way are worth less than twenty-four asked the buyer's way.
+
+## Can analytics show AI-driven conversions?
+
+Partly, and the honest report says which part. Some AI products pass referrer information and some visits arrive labeled; others arrive as direct traffic with no source attached. Review referral sources and landing pages, use tagged links where you control the links, and ask new customers how they found you, in a field somebody actually reads. Compare inquiry quality over time. Labeling every direct visit as AI traffic manufactures a channel out of ignorance, and decisions made on manufactured channels are manufactured decisions.
+
+## What belongs in a monthly report?
+
+The fixed prompt portfolio, any methodology change flagged at the top, mentions, recommendations, citations by domain, competitor movements, errors in business facts, landing-page visits where measurable, and the actions completed since the last report. Show counts alongside percentages and attach the source observations. Separate measured results from explanations of why they changed; the explanation is a hypothesis until a retest supports it. The report's job is to let a reader who was not in the room verify every number in it.
+
+## What is a defensible success criterion?
+
+Agree on it before implementation begins: fewer factual errors in the answers, more unbranded recommendations on the questions that precede revenue, more citations of the pages that carry your facts, and better inquiries where attribution permits. A rise in mention rate is a signal. It becomes evidence when it holds across repeated runs, on the fixed portfolio, under the documented conditions. Measurement exists to keep the work honest, and it starts by being honest about itself.
+
+## What should you do next?
+
+Save your baseline and verify the facts before changing the site. For a scoped diagnosis, see the Gerris AI Visibility Audit (https://gerris.ai/services/#audit); for implementation, see the Claim Sprint (https://gerris.ai/services/#sprint). The guides library (https://gerris.ai/guides/) covers related technical and editorial questions.
+
+## What does Search Console's Generative AI report add?
+
+Google's dedicated Generative AI performance report now tracks clicks, impressions and CTR in Search and Discover AI features. As of December 2026, query groups in Insights may also show impression-share bands; verified social/video properties can report AI visibility, and scope=generativeAi in the Search Analytics API enables repeatable exports. The Search Console guide (https://gerris.ai/guides/search-console-for-ai-search/) has the workflow and limitations. Bing AI Performance reports citation appearances and grounding queries. Neither provider's report captures the full answer text, entity mentions without links, or cross-engine recommendation share. The panel still does that work.
+
+## Frequently asked questions
+
+How many questions should I test to measure AI visibility?
+Start with the questions that precede revenue, phrased the way buyers phrase them. Gerris runs 24 in the AI Visibility Audit, spanning branded, category, comparison, problem, and location intent. The set must be small enough to run identically every month and large enough to cover the ways buyers actually ask.
+
+Which AI engines should I measure?
+The engines your buyers use. The standard working set is ChatGPT, Perplexity, Google AI Overviews, Google AI Mode, Claude, Gemini, and Copilot, with Claude Code and Codex added for businesses whose buyers work through coding agents. Fix the set in writing at the start; comparability across months depends on it.
+
+How often should AI visibility be measured?
+Monthly. AI answers drift as competitors publish, directories change, and engines rebuild their indexes, so a single check is a snapshot and a monthly series is a measurement. Gerris sells the monthly cadence as AI Presence, Measured, at $500 a month, with the fixed question set run and reported the same way each time.
+
+Can I measure AI search visibility myself?
+Yes, with discipline. Fix a set of buyer questions, run them on the same engines under the same conditions, save the full answers and cited sources, and score mentions, recommendations, and citations as separate events. The failure mode is casual sampling: a few screenshots, no denominators, and definitions that change between checks.
+
+Read next: Why doesn't ChatGPT recommend my business? (https://gerris.ai/guides/why-chatgpt-doesnt-recommend-your-business/) and How to Make a Website Easier for AI Search to Understand (https://gerris.ai/guides/technical-seo-for-ai-search/)

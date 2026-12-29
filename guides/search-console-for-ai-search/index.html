@@ -19,23 +19,23 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How Do You Read Google Search Console for AI Search?</title>
-<meta name="description" content="Google counts AI Overviews and AI Mode traffic inside Search Console's Web search type. Where it sits, regex filters for question queries, and a monthly read.">
+<meta name="description" content="Read Google's dedicated generative AI report, query groups, impression share, platform properties and API. Compare AI clicks and citations without guessing.">
 <link rel="canonical" href="https://gerris.ai/guides/search-console-for-ai-search/">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Gerris">
 <meta property="og:title" content="How Do You Read Google Search Console for AI Search?">
-<meta property="og:description" content="Google counts AI Overviews and AI Mode traffic inside Search Console's Web search type. Where it sits, regex filters for question queries, and a monthly read.">
+<meta property="og:description" content="Read Google's dedicated generative AI report, query groups, impression share, platform properties and API. Compare AI clicks and citations without guessing.">
 <meta property="og:url" content="https://gerris.ai/guides/search-console-for-ai-search/">
 <meta property="og:image" content="https://gerris.ai/social-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Gerris: AI search visibility. AEO, GEO, and SEO.">
 <meta property="article:published_time" content="2026-11-27">
-<meta property="article:modified_time" content="2026-11-27">
+<meta property="article:modified_time" content="2026-12-29">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="How Do You Read Google Search Console for AI Search?">
-<meta name="twitter:description" content="Google counts AI Overviews and AI Mode traffic inside Search Console's Web search type. Where it sits, regex filters for question queries, and a monthly read.">
+<meta name="twitter:description" content="Read Google's dedicated generative AI report, query groups, impression share, platform properties and API. Compare AI clicks and citations without guessing.">
 <meta name="twitter:image" content="https://gerris.ai/social-card.png">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/logo.png" type="image/png">
@@ -51,11 +51,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "@type": "Article",
    "@id": "https://gerris.ai/guides/search-console-for-ai-search/#article",
    "headline": "How do you read Google Search Console for AI search?",
-   "description": "Google counts AI Overviews and AI Mode traffic inside Search Console's Web search type. Where it sits, regex filters for question queries, and a monthly read.",
+   "description": "Read Google's dedicated generative AI report, query groups, impression share, platform properties and API. Compare AI clicks and citations without guessing.",
    "url": "https://gerris.ai/guides/search-console-for-ai-search/",
    "mainEntityOfPage": "https://gerris.ai/guides/search-console-for-ai-search/",
    "datePublished": "2026-11-27",
-   "dateModified": "2026-11-27",
+   "dateModified": "2026-12-29",
    "inLanguage": "en",
    "image": "https://gerris.ai/social-card.png",
    "author": {
@@ -80,11 +80,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     }
    ],
    "citation": [
-    "https://developers.google.com/search/docs/appearance/ai-features",
-    "https://support.google.com/webmasters/answer/7576553",
-    "https://support.google.com/webmasters/answer/17011165",
-    "https://developers.google.com/search/blog/2021/04/performance-report-data-filtering",
-    "https://developers.google.com/search/blog/2021/06/regex-negative-match"
+    "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+    "https://support.google.com/webmasters/answer/16984139",
+    "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+    "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+    "https://support.google.com/webmasters/answer/16908024",
+    "https://support.google.com/webmasters/answer/7576553"
    ]
   },
   {
@@ -96,31 +97,31 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
      "name": "Does Search Console show AI Overviews separately?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. Google includes traffic from AI Overviews and AI Mode in the overall search traffic in the Performance report, under the Web search type, with no separate filter for either feature."
+      "text": "Google now provides a dedicated report for generative AI features, including AI Overviews and AI Mode together. It does not offer separate per-feature or individual AI query rows. The overall Performance report still includes AI traffic."
      }
     },
     {
      "@type": "Question",
-     "name": "What is the Web: multimodal search type?",
+     "name": "What is AI impression share in Search Console?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "A split of the Web search type for searches that use images, such as a search made with a smartphone camera. Text searches, including the ones that produce AI Overviews, sit under Web: text-based."
+      "text": "For a group of related AI queries, it is the proportion of Google AI responses containing at least one link to your property. Eligible groups with over 100 impressions show a band rather than an exact percentage. Availability varies by property."
      }
     },
     {
      "@type": "Question",
-     "name": "How do I filter Search Console for question queries?",
+     "name": "Can I export Google AI search performance into a dashboard?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Add a Query filter, choose Custom (regex), and use a pattern such as ^(who|what|when|where|why|how|which|is|are|can|does|do|should|best)\\b. Search Console uses RE2 syntax, matches anywhere in the query unless the pattern is anchored, and ignores case by default."
+      "text": "Yes. Since December 9, 2026, Search Analytics API requests with scope set to generativeAi return clicks, impressions and CTR for supported Search and Discover types. Page, country, device and date are useful dimensions; individual queries and average position are not available."
      }
     },
     {
      "@type": "Question",
-     "name": "How does Search Console compare with Bing's AI Performance report?",
+     "name": "Does this count mentions in ChatGPT or Gemini?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Bing's report counts citations in Copilot and Bing AI answers directly, page by page, with sampled grounding queries. Search Console counts impressions and clicks with AI Overviews and AI Mode folded into the Web totals. Read them together: Bing for citations, Search Console for Google's demand and clicks."
+      "text": "No. Search Console reports supported Google Search and Discover features, not Gemini's separate app, ChatGPT, Claude, Perplexity or Copilot. Use platform-specific reporting and a controlled answer panel to see what those systems say."
      }
     }
    ]
@@ -180,72 +181,63 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <article class="page">
       <p class="crumbs"><a href="/">Home</a> &#8250; <a href="/guides/">Guides</a> &#8250; <a href="https://christopherabraham.com/services/search-console/">Search Console</a> for AI search</p>
       <h1>How do you read Google Search Console for AI search?</h1>
-      <p><strong>Google counts traffic from <a href="https://christopherabraham.com/guides/missing-from-ai-overviews/">AI Overviews</a> and AI Mode inside the ordinary Performance report in Search Console, under the Web search type, with no separate filter.</strong> The AI answers are in the numbers, mixed with the classic results. Reading Search Console for AI search means pulling the question-shaped queries, the long conversational queries, and the pages that answer them out of that mix, and reading them month over month against a log of what changed on the site.</p>
-
-      <h2>Where does AI search traffic appear in Search Console?</h2>
-      <p>In the Performance report for search results. Google says sites appearing in its AI features are included in the overall search traffic in Search Console, reported within the Web search type. The report's search type filter now splits Web in two:</p>
-      <ul>
-        <li><strong>Web: text-based:</strong> traffic from text queries typed into the standard Google search bar. AI Overviews and AI Mode sit here, inside the totals.</li>
-        <li><strong>Web: multimodal:</strong> traffic from searches that use images, such as a search made with a smartphone camera.</li>
-        <li><strong>Image, Video, and News:</strong> traffic from the Images tab, the Videos tab, and Google News.</li>
-      </ul>
-      <p>The four metrics keep their definitions. Clicks are the times a user clicked through to your site from Google Search results. Impressions are how many times your site appeared in the results. CTR is clicks divided by impressions. Average position is the average position of your site's topmost result.</p>
-
-      <h2>How do you find the queries AI answers serve?</h2>
-      <p>With the regular expression filter. Google added regex filters to the Performance report in April 2021 and a does-not-match option in June 2021. In the report, add a Query filter, choose Custom (regex), and paste a pattern. Search Console uses RE2 syntax, matches anywhere in the query unless the pattern is anchored with ^ or $, and ignores case by default; (?-i) at the start makes a pattern case-sensitive.</p>
-      <p>Two patterns do most of the work. The first pulls questions, the queries an answer engine answers in sentences:</p>
+      <p><strong>Google now measures generative AI visibility separately from ordinary search performance.</strong> Its dedicated Search and Discover generative AI reports launched in June 2026; the December releases added clicks, CTR, query-group insights, cross-property reporting and API access. The ordinary Performance report still includes AI traffic. Here is how to use both views without confusing an impression with a citation, a click with a recommendation, or an observed change with proof of causation.</p>
+      <p><small>Updated December 29, 2026.</small></p>
+      <h2>Where is the dedicated generative AI report?</h2>
+      <p>Sign in to <a href="https://search.google.com/search-console">Search Console</a>, select the correct verified property and look for the Generative AI performance report. There is a Search report covering AI Overviews and AI Mode together, and a separate Discover report for its supported AI features. The controls allow you to select dates and inspect clicks, impressions and CTR by dimensions such as page, device or country. The ordinary Performance report remains useful as the whole-search baseline, because it already includes the AI component. Do not add the two together.</p>
+      <p>If a dedicated report is absent, record that as unavailable, not zero. Google says insufficient impressions can be the reason. Check the property's <a href="/guides/search-generative-ai-setting/">Search generative AI control</a>, its parent-property inheritance, URL Inspection for the money pages, and snippet eligibility. Include permits consideration; an indexed, eligible page still does not have a guaranteed appearance.</p>
+      <h2>Which AI queries can you actually see?</h2>
+      <p>In December 2026 Google began rolling out a Generative AI features card in Search Console Insights. Rather than expose individual conversational queries, it groups related queries into themes. Read the leading themes and the ones gaining or losing visibility. Where the feature is available, examine impressions and impression share: the fraction of AI responses for a group that showed a link to the property. Google displays this as five percentage bands for groups above 100 impressions. The bands are useful signals, not precise ranks or a measure of sales.</p>
+      <p>Suppose a contractor's roof repair group moves from the 0–20% band into 20–40% while its emergency roof service page remains absent. Read the pages Google actually shows, compare the service description against what a buyer needs to know, and inspect the existing landing page. One missing detail may be a better editorial assignment than six new articles. This is an illustrative example, not a reported client result.</p>
+      <h2>How does the ordinary Performance report fit?</h2>
+      <p>Use the regular Web text and multimodal reports to establish the complete Google footprint, inspect ordinary query data and find pages with established demand. A regular expression such as the following can surface questions within that broader dataset:</p>
       <pre><code>^(who|what|when|where|why|how|which|is|are|can|does|do|should|best)\b</code></pre>
-      <p>The second pulls long queries, eight words or more, the conversational form AI Mode invites and <a href="https://gerris.ai/guides/what-is-query-fan-out/">query fan-out</a> breaks into pieces:</p>
+      <p>For conversational queries of eight or more words, try:</p>
       <pre><code>([^ ]+ ){7,}[^ ]+</code></pre>
-      <p>Run each one against the last three months and sort by impressions. The list that comes back is the set of questions Google already associates with your site. Read it for the questions your money pages should answer and do not, and for the questions a weak page answers by accident.</p>
-
-      <h2>How do you read the pages behind those queries?</h2>
-      <p>Keep the question filter on and switch to the Pages tab. Every page with impressions for question queries is a page Google considers a candidate answer. Compare that list with the pages you want named: the service pages, the location pages, and the canonical statement of what the business is.</p>
-      <p>Three patterns show up again and again in the audits:</p>
-      <ul>
-        <li><strong>The blog post answering the money question:</strong> an old article collects impressions for the service query while the service page collects none. The fix is to state the answer on the service page, at the top of a section headed with the question, and link the post to it.</li>
-        <li><strong>The right page at the wrong depth:</strong> the service page appears, with an average position deep in the results, for questions it touches only in passing. The fix is a direct answer in the first sentence under a heading phrased the way the query is.</li>
-        <li><strong>The page that never appears:</strong> a page with no impressions for any question query. Check it in URL Inspection first, because a page outside the index can answer nothing. The <a href="/guides/why-is-my-website-not-indexed/">indexing guide</a> covers what keeps a page out.</li>
-      </ul>
-
-      <h2>How do you track one page after a fix?</h2>
-      <p>Filter the report to the page's exact URL, keep the question filter on, and use comparison mode to set the 28 days after the change beside the 28 days before it. Read three numbers: impressions for question queries, the count of distinct question queries the page appears for, and clicks. A page that starts appearing for questions it never appeared for is now in the running to answer them. Write the date of the change and the three numbers into the log, and check the page again a month later, because Google recrawls and reassesses on its own schedule.</p>
-
-      <h2>What does a monthly read look like?</h2>
-      <p>The same four passes, on the same date ranges, every month:</p>
-      <ul>
-        <li><strong>Totals:</strong> compare the last 28 days with the previous 28 days in comparison mode, for the whole site and for the question filter.</li>
-        <li><strong>Question queries:</strong> list the question queries that gained or lost impressions, and mark the ones that belong to a service you sell.</li>
-        <li><strong>Pages:</strong> list the pages behind those queries, and check each against the page you want named for it.</li>
-        <li><strong>Changes:</strong> read the movement against the dated log of every edit to the website, the <a href="https://gerriscorp.com/services/google-business-profile/">Google Business Profile</a>, and the listings.</li>
-      </ul>
-      <p>A rise on the pages you fixed, for the questions you answered, is the result of the fix. A rise across unrelated pages and queries at once points to a change on Google's side. Either way, the log is what makes the difference readable.</p>
-
-      <h2>What does Search Console leave out?</h2>
-      <p>Two things every reader of these reports needs to hold. Search Console has no view that separates AI Overviews or AI Mode from the classic results, so a click from an AI Overview and a click from the tenth blue link arrive in the same total. And it counts Google only. Bing Webmaster Tools reports Copilot and Bing <a href="https://gerris.ai/guides/how-to-write-content-for-ai-citations/">AI citations</a> directly, as the <a href="/guides/bing-ai-performance-report/">Bing AI Performance guide</a> explains, and visits from ChatGPT, Perplexity, Claude, and Gemini show up in Google Analytics 4, as <a href="/guides/ai-referral-traffic-ga4/">the AI referral traffic guide</a> covers.</p>
-      <p>The direct record of what the answers say is the one Search Console cannot keep: the money questions, put to Google AI Overviews and AI Mode in the buyer's words, with the named businesses written down. Search Console shows what that presence produced in impressions and clicks. The <a href="/services/#presence">monthly measurement</a> keeps both records side by side.</p>
-
+      <p>These patterns help with editorial discovery, not AI attribution. The fact that a query is long or starts with a question word does not establish that an AI feature appeared. Do not report those results as AI impressions. The dedicated AI report and query groups are the stronger data sources for that purpose.</p>
+      <h2>Can your developer automate AI reporting?</h2>
+      <p>Google added the <code>scope</code> parameter to the Search Analytics API on December 9, 2026. Use <code>generativeAi</code> to extract the AI subset independently of the normal totals. For example, a reporting integration could request a completed 28-day period by page:</p>
+      <pre><code>{
+  "startDate": "2026-11-29",
+  "endDate": "2026-12-26",
+  "type": "web",
+  "scope": "generativeAi",
+  "dimensions": ["page"],
+  "rowLimit": 250
+}</code></pre>
+      <p>Use the authenticated Search Analytics query method for the verified property. Historical AI data goes back to May 18, 2026. The new scope works with supported text, multimodal and Discover types, and returns clicks, impressions and CTR. It does not return average position or individual AI search queries. No returned rows may mean no reported impressions; distinguish that from permission, API error, or absence of a report. Record the date range, property, search type and extraction timestamp.</p>
+      <h2>What about the business's social and video footprint?</h2>
+      <p>Verified platform properties for YouTube, TikTok, Instagram and X can now show AI performance as well. Property groups, rolling out gradually, offer combined reporting where Google identifies related verified web and platform properties, including at least one platform property. A business with useful video demonstrations or expert interviews now has another reason to keep captions, descriptions, names and supporting website pages accurate. Inspect the contribution of each property rather than treating the combined totals as unique people. The Sites API can list verified platform properties; the Search Analytics API accepts their returned property identifiers.</p>
+      <h2>What does the monthly receipt contain?</h2>
+      <ol>
+        <li><strong>Google:</strong> compare two complete, equivalent date ranges by AI impressions, clicks, CTR and cited landing pages, alongside all-search totals. Document availability of query groups and their impression-share bands.</li>
+        <li><strong>Bing:</strong> record page citations, grounding queries, citation share and Topics Portfolio opportunities from <a href="/guides/bing-ai-performance-report/">Bing AI Performance</a> where available. Citation counts are not the same unit as Google link impressions.</li>
+        <li><strong>The answer panel:</strong> rerun fixed, commercially relevant questions with consistent location and engine conditions; save full answers, links and the business names recommended. Count failed and unavailable tests separately from observed absences.</li>
+        <li><strong>Business outcomes:</strong> compare identifiable <a href="/guides/ai-referral-traffic-ga4/">AI referral visits</a>, organic traffic and verified inquiries, then review the dated publishing and configuration log.</li>
+      </ol>
+      <p>Here is the decision rule: high impressions and weak clicks justify reading the cited page, its title, the buyer's question and the offer. Strong ordinary search performance with little AI visibility justifies checking eligibility, relevance and the corroborating sources. A rise in a page's metrics after an edit is a reason to investigate the connection, not proof that the edit caused it. Record seasonality, competitor changes and platform updates before claiming credit.</p>
+      <h2>What the report cannot settle</h2>
+      <p>These numbers do not reveal every source passage the system retrieved, an AI answer's full wording, competitor recommendation frequency, or results in the separate Gemini app. Search Labs experiments are excluded. A business can be named without a link, or get a link without a recommendation. That is why Gerris uses a <a href="/guides/how-to-measure-ai-search-visibility/">repeatable question panel</a> and provider observations together, not a made-up universal AI visibility number.</p>
       <section class="faq">
         <h2>Frequently asked questions</h2>
         <h3>Does Search Console show AI Overviews separately?</h3>
-        <p>No. Google includes traffic from AI Overviews and AI Mode in the overall search traffic in the Performance report, under the Web search type, with no separate filter for either feature.</p>
-        <h3>What is the Web: multimodal search type?</h3>
-        <p>A split of the Web search type for searches that use images, such as a search made with a smartphone camera. Text searches, including the ones that produce AI Overviews, sit under Web: text-based.</p>
-        <h3>How do I filter Search Console for question queries?</h3>
-        <p>Add a Query filter, choose Custom (regex), and use a pattern such as ^(who|what|when|where|why|how|which|is|are|can|does|do|should|best)\b. Search Console uses RE2 syntax, matches anywhere in the query unless the pattern is anchored, and ignores case by default.</p>
-        <h3>How does Search Console compare with Bing's AI Performance report?</h3>
-        <p>Bing's report counts citations in Copilot and Bing AI answers directly, page by page, with sampled grounding queries. Search Console counts impressions and clicks with AI Overviews and AI Mode folded into the Web totals. Read them together: Bing for citations, Search Console for Google's demand and clicks.</p>
+        <p>Google now provides a dedicated report for generative AI features, including AI Overviews and AI Mode together. It does not offer separate per-feature or individual AI query rows. The overall Performance report still includes AI traffic.</p>
+        <h3>What is AI impression share in Search Console?</h3>
+        <p>For a group of related AI queries, it is the proportion of Google AI responses containing at least one link to your property. Eligible groups with over 100 impressions show a band rather than an exact percentage. Availability varies by property.</p>
+        <h3>Can I export Google AI search performance into a dashboard?</h3>
+        <p>Yes. Since December 9, 2026, Search Analytics API requests with scope set to generativeAi return clicks, impressions and CTR for supported Search and Discover types. Page, country, device and date are useful dimensions; individual queries and average position are not available.</p>
+        <h3>Does this count mentions in ChatGPT or Gemini?</h3>
+        <p>No. Search Console reports supported Google Search and Discover features, not Gemini's separate app, ChatGPT, Claude, Perplexity or Copilot. Use platform-specific reporting and a controlled answer panel to see what those systems say.</p>
       </section>
-
-      <p><strong>Read next:</strong> <a href="/guides/google-ai-overviews-sources/">How do Google AI Overviews and AI Mode pick their sources?</a>, <a href="/guides/how-to-measure-ai-search-visibility/">How do you measure AI search visibility?</a>, and the <a href="/guides/ai-search-glossary/">AI search glossary</a>.</p>
-
+      <p><strong>Read next:</strong> <a href="/guides/google-ai-overviews-sources/">How Google selects AI sources</a>, <a href="/guides/how-to-measure-ai-search-visibility/">measuring AI search visibility</a> and the <a href="/services/#presence">monthly measurement service</a>.</p>
       <h2 id="sources">Sources</h2>
       <ul>
-        <li><a href="https://developers.google.com/search/docs/appearance/ai-features">Google Search Central: AI features and your website</a></li>
-        <li><a href="https://support.google.com/webmasters/answer/7576553">Search Console Help: Performance report (Search results)</a></li>
-        <li><a href="https://support.google.com/webmasters/answer/17011165">Search Console Help: Performance report advanced filtering and comparison</a></li>
-        <li><a href="https://developers.google.com/search/blog/2021/04/performance-report-data-filtering">Google Search Central Blog: Improved data filtering and comparison on Performance reports (April 2021)</a></li>
-        <li><a href="https://developers.google.com/search/blog/2021/06/regex-negative-match">Google Search Central Blog: Regex negative match in Search Console (June 2, 2021)</a></li>
+        <li><a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Google's generative AI optimization guide</a></li>
+        <li><a href="https://support.google.com/webmasters/answer/16984139">Search Console Help: Generative AI performance report</a></li>
+        <li><a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights">Google's December 1 reporting announcement</a></li>
+        <li><a href="https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms">Google's December 9 Search Console API announcement</a></li>
+        <li><a href="https://support.google.com/webmasters/answer/16908024">Search Console Help: Search generative AI control</a></li>
+        <li><a href="https://support.google.com/webmasters/answer/7576553">Search Console Help: Performance report</a></li>
       </ul>
     </article>
   </div>
