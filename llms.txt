@@ -70,7 +70,7 @@
 ## Key facts
 
 - The AI Visibility Audit costs $750 flat and is delivered as a written report. Its scope is fixed before anyone sees your site.
-- SEO repair work is priced in the open: a one-problem repair is $500, a whole-site repair is $750, and large jobs are scoped in milestones, each priced in writing before it begins.
+- SEO repair work is priced in the open: a whole-site repair is $750, and large jobs are scoped in milestones, each priced in writing before it begins.
 - The Claim Sprint costs $1,500 flat for the scope the audit defines. AI Presence, Measured costs $500 a month. Work beyond a published scope is priced in writing before it begins.
 - A website on GitHub Pages is designed and built by Gerris and handed to the owner outright; hosting is free, and the build is priced in writing before work begins.
 - Repo-native website operations—content management, duplication repair, holistic revisions, and stewardship for websites that live in Git repositories—are the practice at https://gerris.io/.
