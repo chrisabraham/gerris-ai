@@ -1305,7 +1305,7 @@ Read next: How do you read Bing's AI Performance report? (/guides/bing-ai-perfor
 
 # Guide: How do you set up Bing Webmaster Tools for AI search?: https://gerris.ai/guides/bing-webmaster-tools-setup/
 
-Set up Bing Webmaster Tools by importing your sites from Google Search Console, confirming every sitemap came across, giving the important sites a second verification, and turning on IndexNow. It takes about fifteen minutes for a business that already uses Search Console. The reason to do it for AI search is that Microsoft Copilot answers from the Bing search service, Microsoft made Bing the default search engine in ChatGPT in 2023 and OpenAI still says ChatGPT search partners with outside search providers, and DuckDuckGo sources most of its ordinary links from Bing. A site that Bing hasn't indexed is missing from Copilot and DuckDuckGo, and from every ChatGPT answer that leans on those partners.
+Set up Bing Webmaster Tools by importing your sites from Google Search Console, confirming every sitemap came across, giving the important sites a second verification, and turning on IndexNow. It takes about fifteen minutes for a business that already uses Search Console. The reason to do it for AI search is that Microsoft Copilot answers from the Bing search service, Microsoft made Bing the default search engine in ChatGPT in 2023 and OpenAI still says ChatGPT search partners with outside search providers, and DuckDuckGo sources most of its ordinary links from Bing. A site that Bing hasn't indexed is missing from Copilot and DuckDuckGo, and from the ChatGPT answers that lean on its outside search partners.
 
 ## Which AI answers read Bing?
 
