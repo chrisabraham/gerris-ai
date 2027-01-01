@@ -23,6 +23,7 @@
 - [CV and résumé of Chris Abraham](https://gerris.ai/about/cv/): Career record, teaching and speaking, and education, with a PDF download.
 - [Family](https://gerris.ai/family/): Every service the family offers on one page—traditional SEO at abrahamseo.com, AI search visibility here, Google Business Profile services at gerrisgbp.com, reputation and technical consulting at gerriscorp.com, Git and repository repair at gerris.io, hiring and pricing at christopherabraham.com, partner firms Meritus Media and Stainless Communications for branding, PR, design, and go-to-market work, and the weblog at chrisabraham.net.
 - [Book a Call](https://gerris.ai/book/): Book a call with Chris Abraham. The free 30-minute call covers fit and scope; the paid 60-minute consultation is the working session itself, paid when you book.
+- [Paid Consultation](https://gerris.ai/paid-consultation/): One hour with Chris Abraham on AI search visibility, $250 paid at booking. Materials are sent in advance and reviewed before the call; a follow-up document in PDF and DOCX follows, with the record of the call, an edited transcript, recommendations, next steps, and a priced proposal for the work.
 
 - [Guides](https://gerris.ai/guides/): Plain language guides to AI search: the categories, the machinery, and the selection behind every AI answer.
 - [The SEO Guide](https://gerris.ai/guides/the-seo-guide/): SEO earns rankings and clicks, and every AI answer is built from the same index SEO feeds. The crawl, the index, and the page work that make a business findable.
