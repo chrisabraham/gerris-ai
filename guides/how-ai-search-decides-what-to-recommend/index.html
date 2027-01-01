@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KSHZ35VB');</script>
+<!-- End Google Tag Manager -->
+<!-- Google Analytics (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PKWTJ2ER1K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PKWTJ2ER1K');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Does AI Search Decide What to Recommend?</title>
+<meta name="description" content="How AI search decides what to recommend: retrieval, query fan-out, third-party citations, extractable passages, and the entity record, in plain language.">
+<link rel="canonical" href="https://gerris.ai/guides/how-ai-search-decides-what-to-recommend/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Gerris">
+<meta property="og:title" content="How Does AI Search Decide What to Recommend?">
+<meta property="og:description" content="How AI search decides what to recommend: retrieval, query fan-out, third-party citations, extractable passages, and the entity record, in plain language.">
+<meta property="og:url" content="https://gerris.ai/guides/how-ai-search-decides-what-to-recommend/">
+<meta property="og:image" content="https://gerris.ai/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gerris: AI search visibility. AEO, GEO, and SEO.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How Does AI Search Decide What to Recommend?">
+<meta name="twitter:description" content="How AI search decides what to recommend: retrieval, query fan-out, third-party citations, extractable passages, and the entity record, in plain language.">
+<meta name="twitter:image" content="https://gerris.ai/social-card.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#c75000">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://gerris.ai/guides/how-ai-search-decides-what-to-recommend/#article",
+  "headline": "How does AI search decide what to recommend?",
+  "description": "AI answers name the businesses they can find, verify, and describe with confidence. This guide explains the entity record behind the choice, and its fixes.",
+  "url": "https://gerris.ai/guides/how-ai-search-decides-what-to-recommend/",
+  "mainEntityOfPage": "https://gerris.ai/guides/how-ai-search-decides-what-to-recommend/",
+  "datePublished": "2027-01-01",
+  "dateModified": "2027-01-01",
+  "inLanguage": "en",
+  "image": "https://gerris.ai/social-card.png",
+  "author": {
+    "@id": "https://abrahamseo.com/#person"
+  },
+  "publisher": {
+    "@id": "https://gerris.ai/#organization"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is AI search just SEO with a new name?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The foundation is the same: crawlable pages, a sound index, consistent facts. The unit of work changes. SEO optimizes a page for a query. AI search is decided one level up, in the record the answer is assembled from and in the individual passages the engine can lift from your pages."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a business pay to be recommended in an AI answer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not in the organic answers this guide describes. There is no placement to buy inside the written answer. A business can fix the record the answer is built from: retrievable pages, extractable passages, consistent facts, and third-party sources that repeat them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does the same question get a different answer next week?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Because retrieval is live. The engine fetches current sources each time, competitors publish and correct their records, directories change, and the fan-out varies with the phrasing. Answers drift, which is why visibility is measured on a monthly schedule instead of from a single screenshot."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where does a business start with AI search?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "By asking. Put your buyers' questions to ChatGPT, Perplexity, Gemini, and Google AI Overviews, write down what the answers say and what they cite, and compare it against your own record. That test, run properly across 24 buyer questions and written up with every fix in priority order, is the Gerris AI Visibility Audit, $750 flat."
+      }
+    }
+  ]
+}
+</script>
+  <link rel="alternate" type="application/rss+xml" title="Gerris AI — Guides and Blog RSS" href="https://gerris.ai/feed.xml">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KSHZ35VB"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap hwrap">
+    <a href="/" aria-label="Gerris home"><svg width="34" height="34" viewBox="0 0 100 100" role="img" aria-label="Gerris logo"><circle cx="30" cy="32" r="15" fill="#b0dde3"/><circle cx="66" cy="24" r="11" fill="#1e9cd5"/><circle cx="52" cy="62" r="17" fill="#f3b842"/><path d="M30 32 Q48 12 66 24 M40 46 Q46 58 52 62" stroke="#211f1e" stroke-width="4" fill="none" stroke-linecap="round"/></svg></a>
+    <a class="brand" href="/"><span class="brandname">Gerris AI</span><small>AI search visibility, AEO, GEO, and SEO</small></a>
+    <nav class="site" aria-label="Main">
+      <ul>
+        <li><a href="/services/">Services</a></li>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/blog/">Blog</a></li>
+          <li><a href="/briefing/">The AI Search Briefing</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+        <li><a href="https://abrahamseo.com/family/">Family</a></li>
+        <li><a class="cta" href="https://calendly.com/chrisabraham/30">Book a call</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+    <article class="page">
+      <p class="crumbs"><a href="/">Home</a> &#8250; <a href="/guides/">Guides</a> &#8250; How does AI search decide what to recommend?</p>
+      <h1>How does AI search decide what to recommend?</h1>
+      <p><strong>An AI search engine recommends the businesses its retrieval can find, its sources can corroborate, and its model can quote.</strong> The answer is not ranked into place the way a list of links was. It is assembled, in seconds, from retrieved passages and a resolved record of each candidate business, then written in the engine&#8217;s own words. Every step of that assembly is a place a business can be lost, and every step has a fix. This guide walks the assembly in order, in plain language. The work itself is sold on the <a href="/services/geo-services/">GEO services page</a>.</p>
+
+      <h2>What happens when a buyer asks an AI for a recommendation?</h2>
+      <p>Two different machines take turns. First, retrieval: the engine searches its indexes and the live web and fetches a set of candidate sources, pages and profiles that bear on the question. Second, generation: a language model reads those sources and writes the answer, naming the businesses the sources support. The trade name for the combination is retrieval-augmented generation, and the plain version is simpler: the model writes from what retrieval hands it. A business absent from the retrieved set is not being judged and rejected. It was never in the room. Most invisibility in AI search is decided at this first step, before any question of quality is reached.</p>
+
+      <h2>What is query fan-out?</h2>
+      <p>The buyer asks one question. The engine runs many. A request for the best foundation repair company in Dallas is silently split into sub-questions about price, reviews, service area, warranty, comparisons with named competitors, and complaints, and each sub-question gets its own retrieval. This is <a href="/guides/what-is-query-fan-out/">query fan-out</a>, and it changes what &#8220;being findable&#8221; means. A business whose site answers the headline question but says nothing about price, nothing about warranty, and nothing about how it compares is present for one retrieval and absent from the five that carried the answer. The recommendation is built at the intersection of the sub-questions, and the names in it are the businesses that kept showing up across the fan-out.</p>
+
+      <h2>Why do pages on other sites outweigh your own website?</h2>
+      <p>Because the engine treats your website the way a careful reader treats any interested party: as one witness. Analyses of live AI answers consistently find the large majority of citations pointing at third-party pages, review sites, directories, trade publications, forums, and news, not at the sites of the businesses being recommended. The mechanism is corroboration. A claim your site makes about you is a claim. The same claim repeated by a directory, a review profile, and a trade article is a fact the engine can defend. This is why two businesses with equal websites get unequal answers: one has a citation set behind it and the other has only its own say-so. The fix is not volume. It is getting your facts, corrected and complete, into the specific sources your niche&#8217;s answers actually cite.</p>
+
+      <h2>What is a passage, and why does its shape matter?</h2>
+      <p>Retrieval does not carry pages into the answer. It carries passages: self-contained chunks of roughly 130 to 170 words, cut from pages at headings and paragraph breaks. A passage is lifted whole or not at all, and it has to survive the cut. A paragraph that begins &#8220;it also comes with a ten-year warranty&#8221; names nothing, and once separated from the text above it, the engine cannot tell whose warranty it is. A passage that names the business, states the service and the place, and answers its question in the first two sentences can be quoted as-is. That shape, a question for a heading, a direct answer up front, the subject named instead of pronouned, facts given as numbers and dates, is what makes a page extractable. Engines quote what they can quote. Everything else is summarized from whoever stated it clearly, and the summary names them.</p>
+
+      <h2>How does the engine know your pages are one business?</h2>
+      <p>It resolves them, the way a researcher reconciles a pile of clippings into one file. Your website, your Google Business Profile, your listings, your reviews, and other sites&#8217; mentions are gathered and merged into a single entity record, and the facts that survive the merge are the ones the sources agree on. Consistency is therefore not neatness; it is the voting system by which a fact becomes usable. A business can help the merge along with entity schema: a stable identifier and sameAs links declaring that this site, this profile, and this listing are the same business, with the schema stating the same facts the visible page states. The companion guide covers the record itself: <a href="/guides/how-ai-answers-choose-businesses/">how AI answers choose which businesses to name</a>. When the record is blurred, the answer does not accuse you of anything. It names the business whose record assembled cleanly, and moves on.</p>
+
+      <h2>Why do comparisons and lists get cited so often?</h2>
+      <p>A comparison page is a recommendation with the work already done: the candidates named, the criteria stated, the trade-offs laid out in a table. Industry analyses of cited content keep finding ranked lists and comparisons making up roughly a fifth of the editorial material AI answers rest on, far beyond their share of the web. The engine is under pressure to answer defensibly, and a structured comparison is the most defensible source it can quote. The practical consequence is blunt. If the &#8220;best&#8221; and &#8220;versus&#8221; pages in your category never mention you, the answers built from them will not either, no matter how good your own site is. Being honestly compared, with your real strengths and stated limits, beats being absent from the comparison entirely.</p>
+
+      <h2>What do reviews and profiles do in the decision?</h2>
+      <p>They verify. Retrieval finds candidates; reviews and profiles are where the engine checks whether the candidate is real, current, and as described. Recent reviews that name the specific service and the specific job carry weight that a bare star average does not, because they corroborate the details the answer wants to repeat. For local and service businesses the Google Business Profile is a primary source in its own right, feeding the map and the answer from the same record. And the verification cuts both ways: a profile that contradicts the website, an old address still circulating, a category chosen a decade ago for a service no longer sold, each one lowers the engine&#8217;s confidence in the whole record. Verification failure is the quietest way to be skipped.</p>
+
+      <h2>What can a business actually change?</h2>
+      <p>More than the fatalism suggests, because every step of the assembly runs on inputs the business controls or can earn:</p>
+      <ul>
+        <li><strong>Retrieval:</strong> pages the crawlers can fetch, in an index free of blocks and conflicts, so the business is in the room.</li>
+        <li><strong>Fan-out coverage:</strong> pages that answer the sub-questions, price, warranty, comparisons, complaints, in the buyer&#8217;s words.</li>
+        <li><strong>Passages:</strong> money pages written in extractable shape, question headings, direct answers, named subjects, dated facts.</li>
+        <li><strong>The record:</strong> one entity, consistently described, with schema that ties the site to its profiles and listings.</li>
+        <li><strong>Citations:</strong> corrected, complete presence in the third-party sources the niche&#8217;s answers cite.</li>
+        <li><strong>Measurement:</strong> the same questions re-asked monthly, so drift is caught instead of discovered by accident.</li>
+      </ul>
+      <p>That list, worked in order, is the <a href="/services/geo-services/">GEO service</a> Gerris sells: the audit finds where the assembly loses you, the sprint fixes the record and the pages, and the monthly measurement proves whether the answers moved. None of it is a trick played on the engine. It is the paperwork of being recommendable, done properly.</p>
+
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details><summary>Is AI search just SEO with a new name?</summary><p>The foundation is the same: crawlable pages, a sound index, consistent facts. The unit of work changes. SEO optimizes a page for a query. AI search is decided one level up, in the record the answer is assembled from and in the individual passages the engine can lift from your pages.</p></details>
+        <details><summary>Can a business pay to be recommended in an AI answer?</summary><p>Not in the organic answers this guide describes. There is no placement to buy inside the written answer. A business can fix the record the answer is built from: retrievable pages, extractable passages, consistent facts, and third-party sources that repeat them.</p></details>
+        <details><summary>Why does the same question get a different answer next week?</summary><p>Because retrieval is live. The engine fetches current sources each time, competitors publish and correct their records, directories change, and the fan-out varies with the phrasing. Answers drift, which is why visibility is measured on a monthly schedule instead of from a single screenshot.</p></details>
+        <details><summary>Where does a business start with AI search?</summary><p>By asking. Put your buyers&#8217; questions to ChatGPT, Perplexity, Gemini, and Google AI Overviews, write down what the answers say and what they cite, and compare it against your own record. That test, run properly across 24 buyer questions and written up with every fix in priority order, is the Gerris AI Visibility Audit, $750 flat.</p></details>
+      </div>
+
+      <p><strong>Read next:</strong> <a href="/services/geo-services/">GEO services</a>, <a href="/guides/what-is-query-fan-out/">what is query fan-out?</a>, and <a href="/guides/how-ai-answers-choose-businesses/">how AI answers choose which businesses to name</a>.</p>
+    </article>
+  </div>
+  <div class="cta-band">
+    <div class="wrap">
+      <h2>Ask an AI engine about your business.</h2>
+      <p>Then book the call and tell us what it said. Fixing that answer is the work.</p>
+      <p><a class="btn primary" href="https://calendly.com/chrisabraham/30">Book a 30-minute call</a></p>
+    </div>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>Gerris AI</h3>
+        <ul>
+          <li><a href="/services/">Services</a></li>
+          <li><a href="/guides/">Guides</a></li>
+        <li><a href="/blog/">Blog</a></li>
+          <li><a href="/about/">About Chris Abraham</a></li>
+          <li><a href="/llms.txt">llms.txt</a></li>
+          <li><a href="/sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:chris@gerris.ai">chris@gerris.ai</a></li>
+          <li><a href="tel:+12023525051">+1 202-352-5051</a></li>
+          <li><a href="https://calendly.com/chrisabraham/30">Book a call</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Elsewhere</h3>
+        <ul>
+          <li><a href="https://gerriscorp.com/">gerriscorp.com</a></li>
+          <li><a href="https://christopherabraham.com/">christopherabraham.com</a></li>
+          <li><a href="https://gerris.io/">gerris.io</a></li>
+          <li><a href="https://chrisabraham.net/">chrisabraham.net</a></li>
+          <li><a href="https://chrisabraham.com/">chrisabraham.com</a></li>
+          <li><a href="https://objectivedailynews.com/">objectivedailynews.com</a></li>
+          <li><a href="https://chrisabraham.net/">chrisabraham.net, the weblog</a></li>
+          <li><a href="https://chrisabraham.com/">chrisabraham.com</a></li>
+          <li><a href="https://www.linkedin.com/in/chrisabraham">LinkedIn</a></li>
+          <li><a href="https://github.com/chrisabraham">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">&#169; 2026 Gerris Corp, South Arlington, Virginia. Gerris is led by Chris Abraham. This site is a static build on GitHub Pages: no database, no plugin stack, nothing between the page and the reader.</p>
+  </div>
+  <div class="wrap">
+    <div class="ml-embedded" data-form="ElPrLi"></div>
+  </div>
+</footer>
+<!-- MailerLite Universal -->
+<script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2863978');
+</script>
+<!-- End MailerLite Universal -->
+</body>
+</html>
+

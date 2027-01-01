@@ -26,6 +26,14 @@
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
   <url>
+    <loc>https://gerris.ai/services/geo-services/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  
+    <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://gerris.ai/about/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -68,6 +76,14 @@
   <url>
     <loc>https://gerris.ai/guides/how-ai-answers-choose-businesses/</loc>
     <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  
+    <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gerris.ai/guides/how-ai-search-decides-what-to-recommend/</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   
@@ -414,3 +430,4 @@
     <image:image><image:loc>https://gerris.ai/social-card.png</image:loc></image:image>
   </url>
 </urlset>
+
