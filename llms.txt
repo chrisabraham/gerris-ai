@@ -21,6 +21,7 @@
 - [Foundation Repair AI Baseline](https://gerris.ai/case-studies/foundation-repair-ai-baseline/): Eight buyer questions, four engines, 24 answers: a Dallas-Fort Worth foundation repair company was named in 3. The baseline is the deliverable, reported as one.
 - [About](https://gerris.ai/about/): The about page of gerris.ai in HTML. Full text of every page is in llms-full.txt.
 - [CV and résumé of Chris Abraham](https://gerris.ai/about/cv/): Career record, teaching and speaking, and education, with a PDF download.
+- [Family](https://gerris.ai/family/): Every service the family offers on one page—traditional SEO at abrahamseo.com, AI search visibility here, Google Business Profile services at gerrisgbp.com, reputation and technical consulting at gerriscorp.com, Git and repository repair at gerris.io, hiring and pricing at christopherabraham.com, partner firms Meritus Media and Stainless Communications for branding, PR, design, and go-to-market work, and the weblog at chrisabraham.net.
 
 - [Guides](https://gerris.ai/guides/): Plain language guides to AI search: the categories, the machinery, and the selection behind every AI answer.
 - [The SEO Guide](https://gerris.ai/guides/the-seo-guide/): SEO earns rankings and clicks, and every AI answer is built from the same index SEO feeds. The crawl, the index, and the page work that make a business findable.

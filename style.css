@@ -108,6 +108,7 @@ article.page h2{margin-top:2.2rem}
 article.page p,article.page li{max-width:66ch}
 .crumbs{color:var(--muted);font-size:.9rem}
 .crumbs a{color:var(--muted)}
+.updated{color:var(--muted);font-size:.9rem}
 /* footer */
 footer.site{background:var(--ink);color:#c8d3d8;padding:2.6rem 0 2rem;margin-top:0}
 footer.site a{color:var(--pale)}
